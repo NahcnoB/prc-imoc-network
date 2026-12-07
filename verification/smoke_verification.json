@@ -1,0 +1,267 @@
+{
+  "status": "passed",
+  "tested_on": "Darwin",
+  "linux_execution": "untested",
+  "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)",
+  "build_flags": [
+    "-O3",
+    "-DNDEBUG",
+    "-std=c++17",
+    "-DEIGEN_DONT_PARALLELIZE"
+  ],
+  "python_selection": "active export interpreter directory prepended to process PATH",
+  "clean_scratch": true,
+  "commands": [
+    [
+      "sh",
+      "scripts/build.sh"
+    ],
+    [
+      "python3",
+      "scripts/smoke.py"
+    ]
+  ],
+  "source_only_export": true,
+  "output_scan": {
+    "files_scanned": 50,
+    "findings": 0,
+    "categories": [
+      "personal_absolute_path",
+      "private_key",
+      "github_credential",
+      "aws_access_key",
+      "api_credential"
+    ],
+    "scope": "selected patterns, not a guarantee that all sensitive information was detected"
+  },
+  "smoke_summary": {
+    "status": "passed",
+    "scope": "four synthetic constant-susceptibility frictionless smoke runs",
+    "not_claimed": [
+      "full paper reproduction",
+      "nonlinear real-gas validation",
+      "convergence order",
+      "runtime speedup"
+    ],
+    "environment": {
+      "system": "Darwin",
+      "release": "25.6.0",
+      "machine": "arm64",
+      "python": "3.9.6"
+    },
+    "synthetic_eos": {
+      "formula": "rho=p/c^2",
+      "c_m_s": 400,
+      "pressure_range_pa": [
+        1000000,
+        10000000
+      ],
+      "spacing_pa": 500000,
+      "sha256": "48b0ccd66e9b2df77d5fca7fd6d4737b2b8567ec4808f7c2fb93e3737d090869"
+    },
+    "commands": [
+      [
+        "./build/network_runner",
+        "--out",
+        "build/smoke/star_pc",
+        "--table",
+        "build/smoke/synthetic_linear_eos.csv",
+        "--fluid",
+        "ng",
+        "--topology",
+        "star",
+        "--friction",
+        "0",
+        "--cfl",
+        "1",
+        "--m",
+        "1",
+        "--mode",
+        "pc",
+        "--end-tau",
+        "4",
+        "--output-tau",
+        "2,4"
+      ],
+      [
+        "./build/network_runner",
+        "--out",
+        "build/smoke/star_prc",
+        "--table",
+        "build/smoke/synthetic_linear_eos.csv",
+        "--fluid",
+        "ng",
+        "--topology",
+        "star",
+        "--friction",
+        "0",
+        "--cfl",
+        "1",
+        "--m",
+        "1",
+        "--mode",
+        "prc",
+        "--end-tau",
+        "4",
+        "--output-tau",
+        "2,4"
+      ],
+      [
+        "./build/network_runner",
+        "--out",
+        "build/smoke/loop_pc",
+        "--table",
+        "build/smoke/synthetic_linear_eos.csv",
+        "--fluid",
+        "ng",
+        "--topology",
+        "loop",
+        "--friction",
+        "0",
+        "--cfl",
+        "1",
+        "--m",
+        "1",
+        "--mode",
+        "pc",
+        "--end-tau",
+        "4",
+        "--output-tau",
+        "2,4"
+      ],
+      [
+        "./build/network_runner",
+        "--out",
+        "build/smoke/loop_prc",
+        "--table",
+        "build/smoke/synthetic_linear_eos.csv",
+        "--fluid",
+        "ng",
+        "--topology",
+        "loop",
+        "--friction",
+        "0",
+        "--cfl",
+        "1",
+        "--m",
+        "1",
+        "--mode",
+        "prc",
+        "--end-tau",
+        "4",
+        "--output-tau",
+        "2,4"
+      ]
+    ],
+    "cases": [
+      {
+        "case": "star_pc",
+        "steps": 40,
+        "total_property_stages": 80,
+        "max_boundary_error_pa": 0,
+        "max_junction_balance_kg_s": 9.663381206337363e-13,
+        "max_global_step_crosscheck_kg": 2.1387364421933973e-13,
+        "elapsed_with_output_s": 0.007757666
+      },
+      {
+        "case": "star_prc",
+        "steps": 40,
+        "total_property_stages": 0,
+        "max_boundary_error_pa": 0,
+        "max_junction_balance_kg_s": 9.663381206337363e-13,
+        "max_global_step_crosscheck_kg": 2.1387364421933973e-13,
+        "elapsed_with_output_s": 0.004646791
+      },
+      {
+        "case": "loop_pc",
+        "steps": 40,
+        "total_property_stages": 80,
+        "max_boundary_error_pa": 0,
+        "max_junction_balance_kg_s": 8.810729923425242e-13,
+        "max_global_step_crosscheck_kg": 3.8092533990341185e-13,
+        "elapsed_with_output_s": 0.014913333
+      },
+      {
+        "case": "loop_prc",
+        "steps": 40,
+        "total_property_stages": 0,
+        "max_boundary_error_pa": 0,
+        "max_junction_balance_kg_s": 8.810729923425242e-13,
+        "max_global_step_crosscheck_kg": 3.8092533990341185e-13,
+        "elapsed_with_output_s": 0.005390458
+      }
+    ],
+    "pc_prc_comparison": [
+      {
+        "topology": "star",
+        "max_pressure_difference_pa": 0.0,
+        "max_mass_flow_difference_kg_s": 0.0
+      },
+      {
+        "topology": "loop",
+        "max_pressure_difference_pa": 0.0,
+        "max_mass_flow_difference_kg_s": 0.0
+      }
+    ],
+    "tolerances": {
+      "boundary_pa": 1e-05,
+      "junction_kg_s": 1e-07,
+      "audit_crosscheck_kg": 1e-08,
+      "pc_prc_pressure_pa": 1e-05,
+      "pc_prc_mass_flow_kg_s": 1e-07
+    },
+    "tolerance_basis": "loose floating-point smoke thresholds for this linear case; not a physical uncertainty estimate"
+  },
+  "output_sha256": {
+    "loop_pc/boundaries.csv": "c6f8f607a59ca1f634844a06dd150485f1db61e52356bdd4e68b0cbdef8eefaf",
+    "loop_pc/cell_mass_summary.csv": "d75a773e84b3d8fe48c23d4b513a366b02f8353cc1791a2601b466274eb46ef7",
+    "loop_pc/diagnostics.csv": "c70e22ee27db0a04a17d4223d04bd7f6131f0e3e4fcff571ad90d0153ee67028",
+    "loop_pc/fields.csv": "3babc381bdae57d0ec930ab63fe1c74a49d5f1a2db9c1c64740abbffc9bee9c7",
+    "loop_pc/mass_audit_check.json": "ed40caf288b39e64c5655cf72ecb8d0881f6dfef642c99a4a938b68280dde49f",
+    "loop_pc/mass_history.csv": "fdb75731a36d509a58cad1374bef918a3b1a6546e178e2d9c50319212cc4ccda",
+    "loop_pc/nodes.csv": "50cb8c58dd08ecef707b53138358678ea296f036350ff1471a5bcef322a58e68",
+    "loop_pc/pipe_mass_summary.csv": "6fbd6fcd3a3aacd2415215dda3cfce3f4255717e136693afedb47ab145db9a24",
+    "loop_pc/pipes.csv": "466a02c13bd54f1ba4320d6f967ff66c900de01b362ace1c4932675cf9db82e5",
+    "loop_pc/run.json": "71952c2b5255106fae0fb3d35840d3cadca7568f741f8ce705c1f7eeb87fe343",
+    "loop_pc/stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "loop_pc/stdout.txt": "1719b1436136f2d0e2ec57c6e790e3c4cd3add2b0f1556a3f9f1933682ec982a",
+    "loop_prc/boundaries.csv": "c6f8f607a59ca1f634844a06dd150485f1db61e52356bdd4e68b0cbdef8eefaf",
+    "loop_prc/cell_mass_summary.csv": "d75a773e84b3d8fe48c23d4b513a366b02f8353cc1791a2601b466274eb46ef7",
+    "loop_prc/diagnostics.csv": "552b1c06c706fb17bb175c1785e381fcfa35da77939d8bbb15ba48ce3b8f876e",
+    "loop_prc/fields.csv": "3babc381bdae57d0ec930ab63fe1c74a49d5f1a2db9c1c64740abbffc9bee9c7",
+    "loop_prc/mass_audit_check.json": "ed40caf288b39e64c5655cf72ecb8d0881f6dfef642c99a4a938b68280dde49f",
+    "loop_prc/mass_history.csv": "fdb75731a36d509a58cad1374bef918a3b1a6546e178e2d9c50319212cc4ccda",
+    "loop_prc/nodes.csv": "50cb8c58dd08ecef707b53138358678ea296f036350ff1471a5bcef322a58e68",
+    "loop_prc/pipe_mass_summary.csv": "6fbd6fcd3a3aacd2415215dda3cfce3f4255717e136693afedb47ab145db9a24",
+    "loop_prc/pipes.csv": "466a02c13bd54f1ba4320d6f967ff66c900de01b362ace1c4932675cf9db82e5",
+    "loop_prc/run.json": "2310268b03150b549a78dc5ad5be15240798d242235a1156efafbb1df41c1bc1",
+    "loop_prc/stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "loop_prc/stdout.txt": "295d6186db4dd3c47b5db898686157421b2e6b10481e0140340241f87f894b91",
+    "star_pc/boundaries.csv": "c6f8f607a59ca1f634844a06dd150485f1db61e52356bdd4e68b0cbdef8eefaf",
+    "star_pc/cell_mass_summary.csv": "2dc80a6cfbaf4dd81112eee9e2e7f8deee7b1fc00b59140355174251c9c7ae26",
+    "star_pc/diagnostics.csv": "29a8c32cafa0df9b014d18df5b36d11812d3d14962944ce3b1a574dfacf15fb7",
+    "star_pc/fields.csv": "d58030025558241bd2cb9649e0aef2371e18b11bf2a75813d736859e0801ecab",
+    "star_pc/mass_audit_check.json": "0b3ea8cf629e73f9967d4790ff6aec533a9d78982d28e5c7d75683d31d95c996",
+    "star_pc/mass_history.csv": "76414217883569ef72750509513f99a75744888384e1c26e7f694b1835f36d14",
+    "star_pc/nodes.csv": "a0d316c81cea255a14d3fe47db5f9f0cb00a6d8186c1ac0f2d19af334824db8d",
+    "star_pc/pipe_mass_summary.csv": "5697269a8e9281be2d41ba92d43b47e1fb3155d1500a06b0bac6149e38c400f3",
+    "star_pc/pipes.csv": "c863509c76b3a390d5c4498261ea513427913512d50ba14aaef59be80907557c",
+    "star_pc/run.json": "e373c0f85999b114d7e13e9b4490d5cbd4b6420c3d2f7367304284a4fa1df0fb",
+    "star_pc/stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "star_pc/stdout.txt": "78bcf821f92460c8163f992359c8a3a0177b6b379a82a63ca67eadb3e03d3599",
+    "star_prc/boundaries.csv": "c6f8f607a59ca1f634844a06dd150485f1db61e52356bdd4e68b0cbdef8eefaf",
+    "star_prc/cell_mass_summary.csv": "2dc80a6cfbaf4dd81112eee9e2e7f8deee7b1fc00b59140355174251c9c7ae26",
+    "star_prc/diagnostics.csv": "95050490c6b95ff7a93a749692040bf3a2b5ee9940413f2232b4c9b46dac9bab",
+    "star_prc/fields.csv": "d58030025558241bd2cb9649e0aef2371e18b11bf2a75813d736859e0801ecab",
+    "star_prc/mass_audit_check.json": "0b3ea8cf629e73f9967d4790ff6aec533a9d78982d28e5c7d75683d31d95c996",
+    "star_prc/mass_history.csv": "76414217883569ef72750509513f99a75744888384e1c26e7f694b1835f36d14",
+    "star_prc/nodes.csv": "a0d316c81cea255a14d3fe47db5f9f0cb00a6d8186c1ac0f2d19af334824db8d",
+    "star_prc/pipe_mass_summary.csv": "5697269a8e9281be2d41ba92d43b47e1fb3155d1500a06b0bac6149e38c400f3",
+    "star_prc/pipes.csv": "c863509c76b3a390d5c4498261ea513427913512d50ba14aaef59be80907557c",
+    "star_prc/run.json": "875da68d7cf7887aee9b9a3b6527c2e67bc87fb95ea011499f7ed2234975db45",
+    "star_prc/stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "star_prc/stdout.txt": "f792977fbb2c80ff650509bac818652a886ad3dc4d8f5bbf2d6f2d03a3a4d6c8",
+    "summary.json": "8bee670f8a99671425a35bb1857f520f3d5dd93d9252aece812c41f6ccdd9c91",
+    "synthetic_linear_eos.csv": "48b0ccd66e9b2df77d5fca7fd6d4737b2b8567ec4808f7c2fb93e3737d090869"
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "candidate": "synthetic constant-EOS network smoke",
+  "created_date": "2026-12-07",
+  "publication_status": "staging candidate; not a public release",
+  "license_status": "pending review",
+  "export_recipe_sha256": "d449ccf90bdde06f8fc12a74d7b851075af30d147f8d3efa31eedccc46044ba0",
+  "allowlist_policy": "explicit individual files only",
+  "frozen_solver_files_checked": 8,
+  "source_provenance": [
+    {
+      "path": "solver/include/v50/gas.hpp",
+      "origin": "frozen research solver",
+      "source_sha256": "cba238fc52d621ea9fd85ba240ae36cd770ae75e91ea4d3c1d9ee283b8a6d135",
+      "modified": false
+    },
+    {
+      "path": "solver/include/v50/gas_properties.hpp",
+      "origin": "frozen research solver",
+      "source_sha256": "14766666f54a50c4e01f82868ee91b284ca5c1fce5699b1fb371b8515db98f5c",
+      "modified": false
+    },
+    {
+      "path": "solver/include/v50/gas_mixture_properties.hpp",
+      "origin": "frozen research solver",
+      "source_sha256": "64fbfd3584a171f4560e81398196945eede9f2082e96fe3cf1ae9d1a6d16a17c",
+      "modified": false
+    },
+    {
+      "path": "solver/include/v50/gas_composition.hpp",
+      "origin": "frozen research solver",
+      "source_sha256": "40c380cded9cc50d0c8f456ce666cf6f8cbc2af95ab59a1e973cc025d6f75f71",
+      "modified": false
+    },
+    {
+      "path": "solver/src/gas.cpp",
+      "origin": "frozen research solver",
+      "source_sha256": "1e6e1d0903658d1313b00d7a442d940988d38f6987fe160f1135e3ee7ed8ef71",
+      "modified": false
+    },
+    {
+      "path": "solver/src/gas_properties.cpp",
+      "origin": "frozen research solver",
+      "source_sha256": "99677d9ed962177fc3fdbcc6c388414a85b3b59aefc2aa7e00be8d9854742d39",
+      "modified": false
+    },
+    {
+      "path": "solver/src/gas_mixture_properties.cpp",
+      "origin": "frozen research solver",
+      "source_sha256": "fe74409eeaff4d84a3f79aa1cfc3f9f97193d944fc37356309c079c9d6c57f66",
+      "modified": false
+    },
+    {
+      "path": "solver/src/gas_composition.cpp",
+      "origin": "frozen research solver",
+      "source_sha256": "25745f40b3277b729681220ddbbb57c3220fa245d70be4fc212fcc3ed9e6b3e2",
+      "modified": false
+    },
+    {
+      "path": "harness/network_runner.cpp",
+      "origin": "network star/loop accuracy harness with mass observer",
+      "source_sha256": "72bf245593cfd1c3107f0ac4ad4cbfe3f59383dd33edffe95a10a943801dafc7",
+      "modified": true,
+      "changes": [
+        "Synthetic EOS metadata label",
+        "Synthetic input provenance label",
+        "Preserve caller-provided relative table path in run metadata"
+      ],
+      "numerical_algorithm_changed": false
+    },
+    {
+      "path": "harness/mass_audit.hpp",
+      "origin": "read-only mass observer",
+      "source_sha256": "d0ef73d29903b951c4854572e4fbc7a400321ee1e2d8b74306f601ac94046e56",
+      "modified": false
+    }
+  ],
+  "scan": {
+    "files_scanned": 17,
+    "findings": 0,
+    "categories": [
+      "personal_absolute_path",
+      "private_key",
+      "github_credential",
+      "aws_access_key",
+      "api_credential"
+    ],
+    "scope": "selected patterns, not a guarantee that all sensitive information was detected"
+  },
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "6b8cbf2363e3526a56f11d80d567508525b85f714672aae2838496a301845d0b",
+      "bytes": 36
+    },
+    {
+      "path": "LICENSE_STATUS.md",
+      "sha256": "2e99922a782f92e3f3bd25ce79696b6c1d1d3acb0285dd8ac9a0e5e276643797",
+      "bytes": 689
+    },
+    {
+      "path": "README.md",
+      "sha256": "1623a23d18de65e46740a4acfe9164e2dcfd5a15ea2a26dce88f81c2fee6c2bb",
+      "bytes": 4679
+    },
+    {
+      "path": "harness/mass_audit.hpp",
+      "sha256": "d0ef73d29903b951c4854572e4fbc7a400321ee1e2d8b74306f601ac94046e56",
+      "bytes": 6892
+    },
+    {
+      "path": "harness/network_runner.cpp",
+      "sha256": "07456f953d9bf62cc1e91d79aaf412aa4a65e56702536dd9773ae940309a2992",
+      "bytes": 12116
+    },
+    {
+      "path": "scripts/build.sh",
+      "sha256": "fd990a82097ba22e0c360c617eec23faf66317de6c49f4935db72e341ef40f6c",
+      "bytes": 1163
+    },
+    {
+      "path": "scripts/smoke.py",
+      "sha256": "3889805ab8b73c7587f9b8ffcae9f5e76328e5084eb5086181e5d4410ead7b66",
+      "bytes": 6920
+    },
+    {
+      "path": "scripts/verify_package.py",
+      "sha256": "7f339ab746e9253bfaaa333ad73286b871b9d8c5fccc0517364b69719e215d8c",
+      "bytes": 877
+    },
+    {
+      "path": "solver/include/v50/gas.hpp",
+      "sha256": "cba238fc52d621ea9fd85ba240ae36cd770ae75e91ea4d3c1d9ee283b8a6d135",
+      "bytes": 6418
+    },
+    {
+      "path": "solver/include/v50/gas_composition.hpp",
+      "sha256": "40c380cded9cc50d0c8f456ce666cf6f8cbc2af95ab59a1e973cc025d6f75f71",
+      "bytes": 1050
+    },
+    {
+      "path": "solver/include/v50/gas_mixture_properties.hpp",
+      "sha256": "64fbfd3584a171f4560e81398196945eede9f2082e96fe3cf1ae9d1a6d16a17c",
+      "bytes": 1312
+    },
+    {
+      "path": "solver/include/v50/gas_properties.hpp",
+      "sha256": "14766666f54a50c4e01f82868ee91b284ca5c1fce5699b1fb371b8515db98f5c",
+      "bytes": 2187
+    },
+    {
+      "path": "solver/src/gas.cpp",
+      "sha256": "1e6e1d0903658d1313b00d7a442d940988d38f6987fe160f1135e3ee7ed8ef71",
+      "bytes": 69698
+    },
+    {
+      "path": "solver/src/gas_composition.cpp",
+      "sha256": "25745f40b3277b729681220ddbbb57c3220fa245d70be4fc212fcc3ed9e6b3e2",
+      "bytes": 7815
+    },
+    {
+      "path": "solver/src/gas_mixture_properties.cpp",
+      "sha256": "fe74409eeaff4d84a3f79aa1cfc3f9f97193d944fc37356309c079c9d6c57f66",
+      "bytes": 3207
+    },
+    {
+      "path": "solver/src/gas_properties.cpp",
+      "sha256": "99677d9ed962177fc3fdbcc6c388414a85b3b59aefc2aa7e00be8d9854742d39",
+      "bytes": 7076
+    },
+    {
+      "path": "verification/smoke_verification.json",
+      "sha256": "c88a8174fba098e96762bd2eda82898d9ac70a563578170e05d9298bcfffff50",
+      "bytes": 10059
+    }
+  ]
+}
