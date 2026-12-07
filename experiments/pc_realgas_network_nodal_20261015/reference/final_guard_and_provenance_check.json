@@ -1,0 +1,33 @@
+{
+  "all_active_run_hashes_match_frozen_source": true,
+  "frozen_source_sha256": "360909ad92379394501049a610001e21996a0d92eb4e65f97160c180a4017fc2",
+  "active_runs": 28,
+  "valid_grid_comparisons": [
+    {
+      "fluid": "ng",
+      "topology": "star",
+      "m": 8,
+      "rhs_bitwise_equal": true
+    },
+    {
+      "fluid": "ng",
+      "topology": "loop",
+      "m": 8,
+      "rhs_bitwise_equal": true
+    },
+    {
+      "fluid": "h2",
+      "topology": "star",
+      "m": 8,
+      "rhs_bitwise_equal": true
+    },
+    {
+      "fluid": "h2",
+      "topology": "loop",
+      "m": 8,
+      "rhs_bitwise_equal": true
+    }
+  ],
+  "overlapping_closure_grid_rejected": true,
+  "error": "SBP(4,2) reference requires at least 8 reaches per pipe; boundary closures must not overlap"
+}

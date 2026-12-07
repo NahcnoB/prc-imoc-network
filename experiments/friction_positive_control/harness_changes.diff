@@ -1,0 +1,33 @@
+--- existing_periodic_harness
++++ observed_periodic_harness
+@@ -110,10 +110,18 @@
+  nodes<<std::setprecision(17)<<"tau,time_s,node,p_pa,mass_balance_kg_s\n";
+  diagnostics<<std::setprecision(17)<<"tau,time_s,dt_s,max_cfl,max_mach,max_characteristic_residual_kg_s,max_endpoint_residual_kg_s,property_stages,total_property_stages,gas_mass_kg,physical_mass_residual_kg,corrected_mass_residual_kg\n";
+  boundaries<<std::setprecision(17)<<"tau,time_s,node,p_pa\n";
+- for(double t:step_times)boundaries<<t/time_scale<<','<<t<<",B0,"<<driver(t/time_scale)<<'\n';
++ if(topology!="periodic")for(double t:step_times)boundaries<<t/time_scale<<','<<t<<",B0,"<<driver(t/time_scale)<<'\n';
+  Solver solver(n);
+- std::ofstream extrema(out/"flow_extrema.csv");extrema<<std::setprecision(17)<<"tau,min_M,max_M\n";
+- auto save_extrema=[&](double tau) {double lo=std::numeric_limits<double>::infinity(),hi=-lo;for(const auto& state:solver.state())for(double M:state.mass_flow){lo=std::min(lo,M);hi=std::max(hi,M);}extrema<<tau<<','<<lo<<','<<hi<<'\n';};
++ std::ofstream extrema(out/"flow_extrema.csv");extrema<<std::setprecision(17)<<"tau,min_M,max_M,min_p_pa,max_p_pa,max_Mach\n";
++ auto save_extrema=[&](double tau) {
++  double lo=std::numeric_limits<double>::infinity(),hi=-lo,plo=lo,phi=-lo,mach=0;
++  for(const auto& state:solver.state())for(std::size_t j=0;j<state.mass_flow.size();++j){
++   double M=state.mass_flow[j],p=state.pressure[j];const auto ep=n.eos->evaluate(p);
++   lo=std::min(lo,M);hi=std::max(hi,M);plo=std::min(plo,p);phi=std::max(phi,p);
++   mach=std::max(mach,std::abs(M)/(state.area*ep.density*std::sqrt(ep.isothermal_speed_squared)));
++  }
++  extrema<<tau<<','<<lo<<','<<hi<<','<<plo<<','<<phi<<','<<mach<<'\n';
++ };
+  save_extrema(0);
+  double max_boundary_error=0,max_junction_balance=0,min_dt=nominal_dt,max_dt=0;
+  auto save=[&](double tau) {
+@@ -146,7 +154,7 @@
+   <<"  \"fluid\": "<<quote(fluid)<<",\n  \"topology\": "<<quote(topology)<<",\n  \"mode\": "<<quote(mode)<<",\n"
+   <<"  \"eos_table\": "<<quote(std::filesystem::absolute(table).string())<<",\n"
+   <<"  \"m\": "<<m<<",\n  \"nominal_cfl\": "<<cfl<<",\n  \"c0_m_s\": "<<c0<<",\n"
+-  <<"  \"p0_pa\": "<<p0<<",\n  \"amplitude_pa\": "<<amplitude<<",\n  \"temperature_k\": "<<temperature<<",\n"
++  <<"  \"p0_pa\": "<<p0<<",\n  \"amplitude_pa\": "<<(topology=="periodic"?std::stod(args.at("--initial-amplitude")):amplitude)<<",\n  \"temperature_k\": "<<temperature<<",\n"
+   <<"  \"molar_mass_kg_mol\": "<<n.options.molar_mass<<",\n  \"duration_s\": "<<d.time<<",\n"
+   <<"  \"end_tau\": "<<end_tau<<",\n  \"nominal_dt_s\": "<<nominal_dt<<",\n  \"min_dt_s\": "<<min_dt<<",\n  \"max_dt_s\": "<<max_dt<<",\n"
+   <<"  \"steps\": "<<d.steps<<",\n  \"snapshot_count_including_initial\": "<<snapshots.size()<<",\n"

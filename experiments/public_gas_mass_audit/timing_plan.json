@@ -1,0 +1,357 @@
+{
+  "created_utc": "2026-12-07T08:50:47.315244+00:00",
+  "scope": "Fastest measured median only among pressure+worst-pipe0.1% passing dt values in the declared fixed 5km sweep. Historical global PM and historical timings unchanged.",
+  "blocks": 30,
+  "untimed_full_run_warmups_per_config": 1,
+  "seed": 20261207,
+  "orders": [
+    [
+      "h2_prc_local_dt5p5",
+      "ng_prc_local_dt17p5",
+      "ng_prc_local_dt15",
+      "ng_prc_local_dt18",
+      "h2_prc_local_dt6",
+      "ng_moc",
+      "h2_moc"
+    ],
+    [
+      "h2_prc_local_dt5p5",
+      "h2_moc",
+      "ng_prc_local_dt17p5",
+      "ng_prc_local_dt18",
+      "ng_moc",
+      "h2_prc_local_dt6",
+      "ng_prc_local_dt15"
+    ],
+    [
+      "ng_prc_local_dt17p5",
+      "ng_prc_local_dt15",
+      "ng_moc",
+      "h2_prc_local_dt6",
+      "ng_prc_local_dt18",
+      "h2_moc",
+      "h2_prc_local_dt5p5"
+    ],
+    [
+      "h2_prc_local_dt5p5",
+      "ng_prc_local_dt15",
+      "ng_moc",
+      "ng_prc_local_dt18",
+      "h2_moc",
+      "h2_prc_local_dt6",
+      "ng_prc_local_dt17p5"
+    ],
+    [
+      "ng_moc",
+      "h2_moc",
+      "ng_prc_local_dt15",
+      "h2_prc_local_dt6",
+      "h2_prc_local_dt5p5",
+      "ng_prc_local_dt18",
+      "ng_prc_local_dt17p5"
+    ],
+    [
+      "ng_moc",
+      "ng_prc_local_dt18",
+      "h2_prc_local_dt5p5",
+      "h2_prc_local_dt6",
+      "h2_moc",
+      "ng_prc_local_dt17p5",
+      "ng_prc_local_dt15"
+    ],
+    [
+      "h2_moc",
+      "ng_prc_local_dt17p5",
+      "h2_prc_local_dt6",
+      "ng_prc_local_dt18",
+      "ng_moc",
+      "ng_prc_local_dt15",
+      "h2_prc_local_dt5p5"
+    ],
+    [
+      "ng_prc_local_dt15",
+      "h2_prc_local_dt5p5",
+      "ng_prc_local_dt17p5",
+      "h2_prc_local_dt6",
+      "ng_moc",
+      "h2_moc",
+      "ng_prc_local_dt18"
+    ],
+    [
+      "ng_prc_local_dt17p5",
+      "h2_moc",
+      "ng_prc_local_dt15",
+      "h2_prc_local_dt6",
+      "ng_prc_local_dt18",
+      "h2_prc_local_dt5p5",
+      "ng_moc"
+    ],
+    [
+      "h2_moc",
+      "ng_prc_local_dt15",
+      "ng_prc_local_dt18",
+      "ng_moc",
+      "ng_prc_local_dt17p5",
+      "h2_prc_local_dt6",
+      "h2_prc_local_dt5p5"
+    ],
+    [
+      "ng_prc_local_dt15",
+      "h2_prc_local_dt5p5",
+      "ng_moc",
+      "h2_moc",
+      "ng_prc_local_dt17p5",
+      "ng_prc_local_dt18",
+      "h2_prc_local_dt6"
+    ],
+    [
+      "ng_prc_local_dt18",
+      "h2_prc_local_dt5p5",
+      "ng_moc",
+      "h2_moc",
+      "h2_prc_local_dt6",
+      "ng_prc_local_dt15",
+      "ng_prc_local_dt17p5"
+    ],
+    [
+      "ng_moc",
+      "ng_prc_local_dt17p5",
+      "h2_prc_local_dt5p5",
+      "h2_moc",
+      "h2_prc_local_dt6",
+      "ng_prc_local_dt15",
+      "ng_prc_local_dt18"
+    ],
+    [
+      "ng_prc_local_dt18",
+      "h2_prc_local_dt5p5",
+      "ng_prc_local_dt17p5",
+      "ng_prc_local_dt15",
+      "h2_moc",
+      "ng_moc",
+      "h2_prc_local_dt6"
+    ],
+    [
+      "ng_prc_local_dt18",
+      "h2_prc_local_dt6",
+      "ng_moc",
+      "h2_moc",
+      "ng_prc_local_dt15",
+      "ng_prc_local_dt17p5",
+      "h2_prc_local_dt5p5"
+    ],
+    [
+      "h2_moc",
+      "ng_prc_local_dt18",
+      "ng_prc_local_dt15",
+      "h2_prc_local_dt5p5",
+      "h2_prc_local_dt6",
+      "ng_prc_local_dt17p5",
+      "ng_moc"
+    ],
+    [
+      "ng_prc_local_dt17p5",
+      "ng_moc",
+      "h2_prc_local_dt5p5",
+      "h2_moc",
+      "ng_prc_local_dt18",
+      "ng_prc_local_dt15",
+      "h2_prc_local_dt6"
+    ],
+    [
+      "ng_prc_local_dt17p5",
+      "ng_moc",
+      "ng_prc_local_dt15",
+      "ng_prc_local_dt18",
+      "h2_moc",
+      "h2_prc_local_dt6",
+      "h2_prc_local_dt5p5"
+    ],
+    [
+      "ng_prc_local_dt18",
+      "ng_moc",
+      "ng_prc_local_dt15",
+      "h2_moc",
+      "ng_prc_local_dt17p5",
+      "h2_prc_local_dt6",
+      "h2_prc_local_dt5p5"
+    ],
+    [
+      "ng_moc",
+      "h2_prc_local_dt6",
+      "ng_prc_local_dt17p5",
+      "h2_prc_local_dt5p5",
+      "ng_prc_local_dt15",
+      "ng_prc_local_dt18",
+      "h2_moc"
+    ],
+    [
+      "ng_prc_local_dt17p5",
+      "h2_prc_local_dt6",
+      "h2_moc",
+      "h2_prc_local_dt5p5",
+      "ng_prc_local_dt15",
+      "ng_prc_local_dt18",
+      "ng_moc"
+    ],
+    [
+      "h2_moc",
+      "ng_prc_local_dt18",
+      "ng_prc_local_dt15",
+      "ng_moc",
+      "h2_prc_local_dt6",
+      "ng_prc_local_dt17p5",
+      "h2_prc_local_dt5p5"
+    ],
+    [
+      "h2_prc_local_dt6",
+      "h2_prc_local_dt5p5",
+      "ng_prc_local_dt17p5",
+      "ng_prc_local_dt18",
+      "ng_moc",
+      "h2_moc",
+      "ng_prc_local_dt15"
+    ],
+    [
+      "ng_moc",
+      "h2_prc_local_dt5p5",
+      "h2_moc",
+      "ng_prc_local_dt17p5",
+      "ng_prc_local_dt15",
+      "h2_prc_local_dt6",
+      "ng_prc_local_dt18"
+    ],
+    [
+      "ng_moc",
+      "ng_prc_local_dt18",
+      "ng_prc_local_dt15",
+      "h2_moc",
+      "ng_prc_local_dt17p5",
+      "h2_prc_local_dt6",
+      "h2_prc_local_dt5p5"
+    ],
+    [
+      "ng_prc_local_dt18",
+      "ng_prc_local_dt15",
+      "h2_prc_local_dt6",
+      "h2_moc",
+      "ng_prc_local_dt17p5",
+      "ng_moc",
+      "h2_prc_local_dt5p5"
+    ],
+    [
+      "ng_prc_local_dt15",
+      "ng_prc_local_dt17p5",
+      "ng_moc",
+      "h2_prc_local_dt5p5",
+      "h2_moc",
+      "ng_prc_local_dt18",
+      "h2_prc_local_dt6"
+    ],
+    [
+      "ng_prc_local_dt17p5",
+      "ng_moc",
+      "h2_prc_local_dt6",
+      "h2_prc_local_dt5p5",
+      "h2_moc",
+      "ng_prc_local_dt15",
+      "ng_prc_local_dt18"
+    ],
+    [
+      "ng_prc_local_dt17p5",
+      "h2_moc",
+      "h2_prc_local_dt5p5",
+      "h2_prc_local_dt6",
+      "ng_prc_local_dt15",
+      "ng_prc_local_dt18",
+      "ng_moc"
+    ],
+    [
+      "ng_moc",
+      "h2_moc",
+      "ng_prc_local_dt17p5",
+      "ng_prc_local_dt18",
+      "h2_prc_local_dt5p5",
+      "h2_prc_local_dt6",
+      "ng_prc_local_dt15"
+    ]
+  ],
+  "configs": [
+    {
+      "name": "ng_moc",
+      "fluid": "ng",
+      "method": "moc",
+      "dt": 13.452778555299957,
+      "pressure_rms_pct": 0.21754986493769465,
+      "pressure_max_pct": 0.6403743624517843,
+      "worst_pipe_initial_pct": 0.0540390510149306
+    },
+    {
+      "name": "h2_moc",
+      "fluid": "h2",
+      "method": "moc",
+      "dt": 4.582151323765369,
+      "pressure_rms_pct": 0.2566392671729384,
+      "pressure_max_pct": 1.058963689724394,
+      "worst_pipe_initial_pct": 0.05792392629830873
+    },
+    {
+      "name": "ng_prc_local_dt15",
+      "fluid": "ng",
+      "method": "prc",
+      "dt": 15,
+      "pressure_rms_pct": 0.21856996745281226,
+      "pressure_max_pct": 0.6591681569332383,
+      "worst_pipe_initial_pct": 0.06719084228999385
+    },
+    {
+      "name": "ng_prc_local_dt17p5",
+      "fluid": "ng",
+      "method": "prc",
+      "dt": 17.5,
+      "pressure_rms_pct": 0.22081814102620761,
+      "pressure_max_pct": 0.6942627359772452,
+      "worst_pipe_initial_pct": 0.09140248829536823
+    },
+    {
+      "name": "ng_prc_local_dt18",
+      "fluid": "ng",
+      "method": "prc",
+      "dt": 18,
+      "pressure_rms_pct": 0.2215298883577297,
+      "pressure_max_pct": 0.7020315321030124,
+      "worst_pipe_initial_pct": 0.09668834903858908
+    },
+    {
+      "name": "h2_prc_local_dt5p5",
+      "fluid": "h2",
+      "method": "prc",
+      "dt": 5.5,
+      "pressure_rms_pct": 0.25841677003599817,
+      "pressure_max_pct": 1.0767231899484302,
+      "worst_pipe_initial_pct": 0.08345673455678605
+    },
+    {
+      "name": "h2_prc_local_dt6",
+      "fluid": "h2",
+      "method": "prc",
+      "dt": 6,
+      "pressure_rms_pct": 0.25966456906232666,
+      "pressure_max_pct": 1.0887392404721887,
+      "worst_pipe_initial_pct": 0.0993228221970908
+    }
+  ],
+  "binary_sha256": "53478029c373285493b2fbba8dd6b90011a575ce29b10930420b31cc982394ce",
+  "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)\nTarget: arm64-apple-darwin25.6.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin\n",
+  "flags": "-O3 -DNDEBUG -std=c++17 -DEIGEN_DONT_PARALLELIZE",
+  "thread_environment": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1"
+  },
+  "timing_scope": "Original frozen benchmark integration timer: original every-step residual checks and in-memory native node recording included. Additional pipewise observer absent. Parsing, solver initialization, output alignment and disk I/O excluded. Original and MOC same executable.",
+  "summary": "median, inclusive IQR, min/max; within-block MOC/PRC ratios; retain all runs without exclusion or bootstrap",
+  "quiet_window": "Root confirms no heavy numerical tasks; independent auditor finished before start; general OS activity not removed"
+}

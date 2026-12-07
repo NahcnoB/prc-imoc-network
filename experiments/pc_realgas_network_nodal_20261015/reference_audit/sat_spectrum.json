@@ -1,0 +1,85 @@
+{
+  "reference_sha256": "360909ad92379394501049a610001e21996a0d92eb4e65f97160c180a4017fc2",
+  "sbp_stencil": [
+    {
+      "reaches": 6,
+      "residual": 0.08333333333333331
+    },
+    {
+      "reaches": 7,
+      "residual": 2.220446049250313e-16
+    },
+    {
+      "reaches": 8,
+      "residual": 2.220446049250313e-16
+    },
+    {
+      "reaches": 9,
+      "residual": 2.220446049250313e-16
+    },
+    {
+      "reaches": 10,
+      "residual": 2.220446049250313e-16
+    },
+    {
+      "reaches": 11,
+      "residual": 2.220446049250313e-16
+    }
+  ],
+  "sat_spectrum": [
+    {
+      "topology": "star",
+      "m": 1,
+      "variables": 66,
+      "min_reaches": 8,
+      "max_eigen_real": 1.3479635745276304e-15,
+      "max_weighted_energy_eigen": 8.329292594633446e-14,
+      "max_RK4_modulus_CFL04": 1.0
+    },
+    {
+      "topology": "star",
+      "m": 2,
+      "variables": 126,
+      "min_reaches": 16,
+      "max_eigen_real": 1.2931961425143673e-14,
+      "max_weighted_energy_eigen": 4.55225886073358e-14,
+      "max_RK4_modulus_CFL04": 1.0000000000000002
+    },
+    {
+      "topology": "star",
+      "m": 4,
+      "variables": 246,
+      "min_reaches": 32,
+      "max_eigen_real": 1.484933947290691e-14,
+      "max_weighted_energy_eigen": 4.481943672074045e-14,
+      "max_RK4_modulus_CFL04": 1.0000000000000002
+    },
+    {
+      "topology": "loop",
+      "m": 1,
+      "variables": 132,
+      "min_reaches": 6,
+      "max_eigen_real": 1.130115049914102e-05,
+      "max_weighted_energy_eigen": 9.900007752200183,
+      "max_RK4_modulus_CFL04": 1.0000004453929554
+    },
+    {
+      "topology": "loop",
+      "m": 2,
+      "variables": 252,
+      "min_reaches": 12,
+      "max_eigen_real": 6.615894254453858e-15,
+      "max_weighted_energy_eigen": 5.769627070614923e-14,
+      "max_RK4_modulus_CFL04": 1.0000000000000002
+    },
+    {
+      "topology": "loop",
+      "m": 4,
+      "variables": 492,
+      "min_reaches": 24,
+      "max_eigen_real": 2.5180600578079265e-15,
+      "max_weighted_energy_eigen": 5.744973979524646e-14,
+      "max_RK4_modulus_CFL04": 1.0
+    }
+  ]
+}

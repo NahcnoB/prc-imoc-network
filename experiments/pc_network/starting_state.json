@@ -1,0 +1,14 @@
+{
+  "source_path": "ORIGINAL_SOURCE/manuscript/overleaf/imoc-network-draft.tex",
+  "source_sha256": "902384f4390fc549f7997cc6ae08ac36ce57cdfaa523b1275652b0258fc45f85",
+  "previous_delivery": "ECM_Final_20261015_v8_pc_network",
+  "production_sources": {
+    "ORIGINAL_SOURCE/src/gas_main.cpp": "81e801e4807d6270d5978826f57ae08df0b1cca9ffefbfc349b0e3b124a1ad69",
+    "ORIGINAL_SOURCE/src/gas_initial.cpp": "2d3d0ea78be9dc787db608c6e74e4acac529957b66d52cb25c08491d216fc52f",
+    "ORIGINAL_SOURCE/src/gas_mixture_properties.cpp": "fe74409eeaff4d84a3f79aa1cfc3f9f97193d944fc37356309c079c9d6c57f66",
+    "ORIGINAL_SOURCE/src/gas_properties.cpp": "99677d9ed962177fc3fdbcc6c388414a85b3b59aefc2aa7e00be8d9854742d39",
+    "ORIGINAL_SOURCE/src/gas.cpp": "4b0002663aa64b6777245654fec3eb50e743107d457ddcd5a7edd84220300d1f",
+    "ORIGINAL_SOURCE/src/gas_io.cpp": "150992bb9e4edede25f67c8d7b422b84cee583d5ce1922619ea6226aefc5b75a",
+    "ORIGINAL_SOURCE/src/gas_composition.cpp": "25745f40b3277b729681220ddbbb57c3220fa245d70be4fc212fcc3ed9e6b3e2"
+  }
+}

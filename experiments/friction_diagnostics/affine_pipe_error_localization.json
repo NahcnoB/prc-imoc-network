@@ -1,0 +1,90 @@
+[
+  {
+    "tau": 2,
+    "variable": "p_pa",
+    "max_error": 45.24054880999029,
+    "x_m": 557.8125,
+    "boundary_distance_cells": 283.0,
+    "flow_at_max": 78.9533258449326,
+    "flow_fraction": 0.15388930883510304,
+    "nearest_zero_m": 68.13224237890228,
+    "nearest_zero_cells": 43.604635122497456
+  },
+  {
+    "tau": 2,
+    "variable": "m_kg_s",
+    "max_error": 0.022754241370051886,
+    "x_m": 557.8125,
+    "boundary_distance_cells": 283.0,
+    "flow_at_max": 78.9533258449326,
+    "flow_fraction": 0.15388930883510304,
+    "nearest_zero_m": 68.13224237890228,
+    "nearest_zero_cells": 43.604635122497456
+  },
+  {
+    "tau": 4,
+    "variable": "p_pa",
+    "max_error": 125.04745244793594,
+    "x_m": 576.5625,
+    "boundary_distance_cells": 271.0,
+    "flow_at_max": 35.46513671182064,
+    "flow_fraction": 0.18206659613045206,
+    "nearest_zero_m": 44.9595004893514,
+    "nearest_zero_cells": 28.774080313184896
+  },
+  {
+    "tau": 4,
+    "variable": "m_kg_s",
+    "max_error": 0.060314644897207614,
+    "x_m": 546.875,
+    "boundary_distance_cells": 290.0,
+    "flow_at_max": 11.43601336803814,
+    "flow_fraction": 0.058708811533414305,
+    "nearest_zero_m": 15.272000489351399,
+    "nearest_zero_cells": 9.774080313184895
+  },
+  {
+    "tau": 6,
+    "variable": "p_pa",
+    "max_error": 187.88323132041842,
+    "x_m": 575.0,
+    "boundary_distance_cells": 272.0,
+    "flow_at_max": 18.766381925206268,
+    "flow_fraction": 0.1524493781791866,
+    "nearest_zero_m": 31.978746903365845,
+    "nearest_zero_cells": 20.46639801815414
+  },
+  {
+    "tau": 6,
+    "variable": "m_kg_s",
+    "max_error": 0.08779622441707602,
+    "x_m": 573.4375,
+    "boundary_distance_cells": 273.0,
+    "flow_at_max": 17.820084828579198,
+    "flow_fraction": 0.14476209969745651,
+    "nearest_zero_m": 30.416246903365845,
+    "nearest_zero_cells": 19.46639801815414
+  },
+  {
+    "tau": 8,
+    "variable": "p_pa",
+    "max_error": 239.85985204856843,
+    "x_m": 578.125,
+    "boundary_distance_cells": 270.0,
+    "flow_at_max": 13.92657425105434,
+    "flow_fraction": 0.15374033099660003,
+    "nearest_zero_m": 29.589088126761908,
+    "nearest_zero_cells": 18.93701640112762
+  },
+  {
+    "tau": 8,
+    "variable": "m_kg_s",
+    "max_error": 0.11272682133594003,
+    "x_m": 575.0,
+    "boundary_distance_cells": 272.0,
+    "flow_at_max": 12.42223952157163,
+    "flow_fraction": 0.1371334530184897,
+    "nearest_zero_m": 26.464088126761908,
+    "nearest_zero_cells": 16.93701640112762
+  }
+]

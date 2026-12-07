@@ -1,0 +1,12 @@
+{
+  "base_source": "ARCHIVED_WORK/pc_network_accuracy_20261015/reference/reference_v2_sat_frozen.py",
+  "base_sha256": "360909ad92379394501049a610001e21996a0d92eb4e65f97160c180a4017fc2",
+  "modified_source_sha256": "137b3aa788a48bf871dcab285b0185c554288853c4d1948ebe4dcbe7a5e77725",
+  "changes": [
+    "fixed Darcy source in both invariants",
+    "all-stage diagnostics and source stability/provenance guards",
+    "local exact-copy EOS files",
+    "minimum eight reaches guard"
+  ],
+  "Darcy_f": 0.01
+}

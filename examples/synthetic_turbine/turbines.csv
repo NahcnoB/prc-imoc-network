@@ -1,0 +1,2 @@
+turbine_id,epanet_equivalent_link_id,runner_diameter_m,inlet_area_m2,outlet_area_m2,inertia_kg_m2,initial_rpm,viscous_drag_nm_s
+1,T-equivalent,1,0.78539816339744828,0.78539816339744828,100000,95.4929658551372,0

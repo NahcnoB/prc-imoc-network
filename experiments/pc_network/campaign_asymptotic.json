@@ -1,0 +1,482 @@
+[
+  {
+    "id": "ng_star_pc_m32_cfl0.5",
+    "command": [
+      "ARCHIVED_WORK/pc_network_friction_20261015/harness/network_runner",
+      "--fluid",
+      "ng",
+      "--topology",
+      "star",
+      "--mode",
+      "pc",
+      "--m",
+      "32",
+      "--cfl",
+      "0.5",
+      "--out",
+      "ARCHIVED_WORK/pc_network_friction_20261015/runs/ng_star_pc_m32_cfl0.5"
+    ],
+    "returncode": 0,
+    "elapsed_wall_s_not_performance_measurement": 11.77487475000089
+  },
+  {
+    "id": "ng_star_pc_m32_cfl1",
+    "command": [
+      "ARCHIVED_WORK/pc_network_friction_20261015/harness/network_runner",
+      "--fluid",
+      "ng",
+      "--topology",
+      "star",
+      "--mode",
+      "pc",
+      "--m",
+      "32",
+      "--cfl",
+      "1",
+      "--out",
+      "ARCHIVED_WORK/pc_network_friction_20261015/runs/ng_star_pc_m32_cfl1"
+    ],
+    "returncode": 0,
+    "elapsed_wall_s_not_performance_measurement": 5.758447541971691
+  },
+  {
+    "id": "ng_star_pc_m32_cfl2",
+    "command": [
+      "ARCHIVED_WORK/pc_network_friction_20261015/harness/network_runner",
+      "--fluid",
+      "ng",
+      "--topology",
+      "star",
+      "--mode",
+      "pc",
+      "--m",
+      "32",
+      "--cfl",
+      "2",
+      "--out",
+      "ARCHIVED_WORK/pc_network_friction_20261015/runs/ng_star_pc_m32_cfl2"
+    ],
+    "returncode": 0,
+    "elapsed_wall_s_not_performance_measurement": 2.963352540973574
+  },
+  {
+    "id": "ng_star_pc_m32_cfl4",
+    "command": [
+      "ARCHIVED_WORK/pc_network_friction_20261015/harness/network_runner",
+      "--fluid",
+      "ng",
+      "--topology",
+      "star",
+      "--mode",
+      "pc",
+      "--m",
+      "32",
+      "--cfl",
+      "4",
+      "--out",
+      "ARCHIVED_WORK/pc_network_friction_20261015/runs/ng_star_pc_m32_cfl4"
+    ],
+    "returncode": 0,
+    "elapsed_wall_s_not_performance_measurement": 1.4940533749759197
+  },
+  {
+    "id": "ng_star_pc_m64_cfl2",
+    "command": [
+      "ARCHIVED_WORK/pc_network_friction_20261015/harness/network_runner",
+      "--fluid",
+      "ng",
+      "--topology",
+      "star",
+      "--mode",
+      "pc",
+      "--m",
+      "64",
+      "--cfl",
+      "2",
+      "--out",
+      "ARCHIVED_WORK/pc_network_friction_20261015/runs/ng_star_pc_m64_cfl2"
+    ],
+    "returncode": 0,
+    "elapsed_wall_s_not_performance_measurement": 11.610823083959986
+  },
+  {
+    "id": "ng_star_pc_m64_cfl4",
+    "command": [
+      "ARCHIVED_WORK/pc_network_friction_20261015/harness/network_runner",
+      "--fluid",
+      "ng",
+      "--topology",
+      "star",
+      "--mode",
+      "pc",
+      "--m",
+      "64",
+      "--cfl",
+      "4",
+      "--out",
+      "ARCHIVED_WORK/pc_network_friction_20261015/runs/ng_star_pc_m64_cfl4"
+    ],
+    "returncode": 0,
+    "elapsed_wall_s_not_performance_measurement": 5.684009583026636
+  },
+  {
+    "id": "ng_loop_pc_m32_cfl0.5",
+    "command": [
+      "ARCHIVED_WORK/pc_network_friction_20261015/harness/network_runner",
+      "--fluid",
+      "ng",
+      "--topology",
+      "loop",
+      "--mode",
+      "pc",
+      "--m",
+      "32",
+      "--cfl",
+      "0.5",
+      "--out",
+      "ARCHIVED_WORK/pc_network_friction_20261015/runs/ng_loop_pc_m32_cfl0.5"
+    ],
+    "returncode": 0,
+    "elapsed_wall_s_not_performance_measurement": 23.494138583017047
+  },
+  {
+    "id": "ng_loop_pc_m32_cfl1",
+    "command": [
+      "ARCHIVED_WORK/pc_network_friction_20261015/harness/network_runner",
+      "--fluid",
+      "ng",
+      "--topology",
+      "loop",
+      "--mode",
+      "pc",
+      "--m",
+      "32",
+      "--cfl",
+      "1",
+      "--out",
+      "ARCHIVED_WORK/pc_network_friction_20261015/runs/ng_loop_pc_m32_cfl1"
+    ],
+    "returncode": 0,
+    "elapsed_wall_s_not_performance_measurement": 11.682709874992725
+  },
+  {
+    "id": "ng_loop_pc_m32_cfl2",
+    "command": [
+      "ARCHIVED_WORK/pc_network_friction_20261015/harness/network_runner",
+      "--fluid",
+      "ng",
+      "--topology",
+      "loop",
+      "--mode",
+      "pc",
+      "--m",
+      "32",
+      "--cfl",
+      "2",
+      "--out",
+      "ARCHIVED_WORK/pc_network_friction_20261015/runs/ng_loop_pc_m32_cfl2"
+    ],
+    "returncode": 0,
+    "elapsed_wall_s_not_performance_measurement": 5.833770124998409
+  },
+  {
+    "id": "ng_loop_pc_m32_cfl4",
+    "command": [
+      "ARCHIVED_WORK/pc_network_friction_20261015/harness/network_runner",
+      "--fluid",
+      "ng",
+      "--topology",
+      "loop",
+      "--mode",
+      "pc",
+      "--m",
+      "32",
+      "--cfl",
+      "4",
+      "--out",
+      "ARCHIVED_WORK/pc_network_friction_20261015/runs/ng_loop_pc_m32_cfl4"
+    ],
+    "returncode": 0,
+    "elapsed_wall_s_not_performance_measurement": 2.9082024579984136
+  },
+  {
+    "id": "ng_loop_pc_m64_cfl2",
+    "command": [
+      "ARCHIVED_WORK/pc_network_friction_20261015/harness/network_runner",
+      "--fluid",
+      "ng",
+      "--topology",
+      "loop",
+      "--mode",
+      "pc",
+      "--m",
+      "64",
+      "--cfl",
+      "2",
+      "--out",
+      "ARCHIVED_WORK/pc_network_friction_20261015/runs/ng_loop_pc_m64_cfl2"
+    ],
+    "returncode": 0,
+    "elapsed_wall_s_not_performance_measurement": 23.101681041996926
+  },
+  {
+    "id": "ng_loop_pc_m64_cfl4",
+    "command": [
+      "ARCHIVED_WORK/pc_network_friction_20261015/harness/network_runner",
+      "--fluid",
+      "ng",
+      "--topology",
+      "loop",
+      "--mode",
+      "pc",
+      "--m",
+      "64",
+      "--cfl",
+      "4",
+      "--out",
+      "ARCHIVED_WORK/pc_network_friction_20261015/runs/ng_loop_pc_m64_cfl4"
+    ],
+    "returncode": 0,
+    "elapsed_wall_s_not_performance_measurement": 11.693666832987219
+  },
+  {
+    "id": "h2_star_pc_m32_cfl0.5",
+    "command": [
+      "ARCHIVED_WORK/pc_network_friction_20261015/harness/network_runner",
+      "--fluid",
+      "h2",
+      "--topology",
+      "star",
+      "--mode",
+      "pc",
+      "--m",
+      "32",
+      "--cfl",
+      "0.5",
+      "--out",
+      "ARCHIVED_WORK/pc_network_friction_20261015/runs/h2_star_pc_m32_cfl0.5"
+    ],
+    "returncode": 0,
+    "elapsed_wall_s_not_performance_measurement": 11.70287320902571
+  },
+  {
+    "id": "h2_star_pc_m32_cfl1",
+    "command": [
+      "ARCHIVED_WORK/pc_network_friction_20261015/harness/network_runner",
+      "--fluid",
+      "h2",
+      "--topology",
+      "star",
+      "--mode",
+      "pc",
+      "--m",
+      "32",
+      "--cfl",
+      "1",
+      "--out",
+      "ARCHIVED_WORK/pc_network_friction_20261015/runs/h2_star_pc_m32_cfl1"
+    ],
+    "returncode": 0,
+    "elapsed_wall_s_not_performance_measurement": 5.791710624995176
+  },
+  {
+    "id": "h2_star_pc_m32_cfl2",
+    "command": [
+      "ARCHIVED_WORK/pc_network_friction_20261015/harness/network_runner",
+      "--fluid",
+      "h2",
+      "--topology",
+      "star",
+      "--mode",
+      "pc",
+      "--m",
+      "32",
+      "--cfl",
+      "2",
+      "--out",
+      "ARCHIVED_WORK/pc_network_friction_20261015/runs/h2_star_pc_m32_cfl2"
+    ],
+    "returncode": 0,
+    "elapsed_wall_s_not_performance_measurement": 2.9841522499918938
+  },
+  {
+    "id": "h2_star_pc_m32_cfl4",
+    "command": [
+      "ARCHIVED_WORK/pc_network_friction_20261015/harness/network_runner",
+      "--fluid",
+      "h2",
+      "--topology",
+      "star",
+      "--mode",
+      "pc",
+      "--m",
+      "32",
+      "--cfl",
+      "4",
+      "--out",
+      "ARCHIVED_WORK/pc_network_friction_20261015/runs/h2_star_pc_m32_cfl4"
+    ],
+    "returncode": 0,
+    "elapsed_wall_s_not_performance_measurement": 1.4580733749899082
+  },
+  {
+    "id": "h2_star_pc_m64_cfl2",
+    "command": [
+      "ARCHIVED_WORK/pc_network_friction_20261015/harness/network_runner",
+      "--fluid",
+      "h2",
+      "--topology",
+      "star",
+      "--mode",
+      "pc",
+      "--m",
+      "64",
+      "--cfl",
+      "2",
+      "--out",
+      "ARCHIVED_WORK/pc_network_friction_20261015/runs/h2_star_pc_m64_cfl2"
+    ],
+    "returncode": 0,
+    "elapsed_wall_s_not_performance_measurement": 11.433847999956924
+  },
+  {
+    "id": "h2_star_pc_m64_cfl4",
+    "command": [
+      "ARCHIVED_WORK/pc_network_friction_20261015/harness/network_runner",
+      "--fluid",
+      "h2",
+      "--topology",
+      "star",
+      "--mode",
+      "pc",
+      "--m",
+      "64",
+      "--cfl",
+      "4",
+      "--out",
+      "ARCHIVED_WORK/pc_network_friction_20261015/runs/h2_star_pc_m64_cfl4"
+    ],
+    "returncode": 0,
+    "elapsed_wall_s_not_performance_measurement": 5.857902792049572
+  },
+  {
+    "id": "h2_loop_pc_m32_cfl0.5",
+    "command": [
+      "ARCHIVED_WORK/pc_network_friction_20261015/harness/network_runner",
+      "--fluid",
+      "h2",
+      "--topology",
+      "loop",
+      "--mode",
+      "pc",
+      "--m",
+      "32",
+      "--cfl",
+      "0.5",
+      "--out",
+      "ARCHIVED_WORK/pc_network_friction_20261015/runs/h2_loop_pc_m32_cfl0.5"
+    ],
+    "returncode": 0,
+    "elapsed_wall_s_not_performance_measurement": 23.552473000017926
+  },
+  {
+    "id": "h2_loop_pc_m32_cfl1",
+    "command": [
+      "ARCHIVED_WORK/pc_network_friction_20261015/harness/network_runner",
+      "--fluid",
+      "h2",
+      "--topology",
+      "loop",
+      "--mode",
+      "pc",
+      "--m",
+      "32",
+      "--cfl",
+      "1",
+      "--out",
+      "ARCHIVED_WORK/pc_network_friction_20261015/runs/h2_loop_pc_m32_cfl1"
+    ],
+    "returncode": 0,
+    "elapsed_wall_s_not_performance_measurement": 11.830458416021429
+  },
+  {
+    "id": "h2_loop_pc_m32_cfl2",
+    "command": [
+      "ARCHIVED_WORK/pc_network_friction_20261015/harness/network_runner",
+      "--fluid",
+      "h2",
+      "--topology",
+      "loop",
+      "--mode",
+      "pc",
+      "--m",
+      "32",
+      "--cfl",
+      "2",
+      "--out",
+      "ARCHIVED_WORK/pc_network_friction_20261015/runs/h2_loop_pc_m32_cfl2"
+    ],
+    "returncode": 0,
+    "elapsed_wall_s_not_performance_measurement": 5.961703207984101
+  },
+  {
+    "id": "h2_loop_pc_m32_cfl4",
+    "command": [
+      "ARCHIVED_WORK/pc_network_friction_20261015/harness/network_runner",
+      "--fluid",
+      "h2",
+      "--topology",
+      "loop",
+      "--mode",
+      "pc",
+      "--m",
+      "32",
+      "--cfl",
+      "4",
+      "--out",
+      "ARCHIVED_WORK/pc_network_friction_20261015/runs/h2_loop_pc_m32_cfl4"
+    ],
+    "returncode": 0,
+    "elapsed_wall_s_not_performance_measurement": 3.0552405000198632
+  },
+  {
+    "id": "h2_loop_pc_m64_cfl2",
+    "command": [
+      "ARCHIVED_WORK/pc_network_friction_20261015/harness/network_runner",
+      "--fluid",
+      "h2",
+      "--topology",
+      "loop",
+      "--mode",
+      "pc",
+      "--m",
+      "64",
+      "--cfl",
+      "2",
+      "--out",
+      "ARCHIVED_WORK/pc_network_friction_20261015/runs/h2_loop_pc_m64_cfl2"
+    ],
+    "returncode": 0,
+    "elapsed_wall_s_not_performance_measurement": 23.700341625022702
+  },
+  {
+    "id": "h2_loop_pc_m64_cfl4",
+    "command": [
+      "ARCHIVED_WORK/pc_network_friction_20261015/harness/network_runner",
+      "--fluid",
+      "h2",
+      "--topology",
+      "loop",
+      "--mode",
+      "pc",
+      "--m",
+      "64",
+      "--cfl",
+      "4",
+      "--out",
+      "ARCHIVED_WORK/pc_network_friction_20261015/runs/h2_loop_pc_m64_cfl4"
+    ],
+    "returncode": 0,
+    "elapsed_wall_s_not_performance_measurement": 11.912576125003397
+  }
+]

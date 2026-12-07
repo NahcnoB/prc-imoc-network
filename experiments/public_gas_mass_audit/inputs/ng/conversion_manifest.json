@@ -1,0 +1,341 @@
+{
+  "status": "converted_not_validated",
+  "source_commit": "24101886a208932ec22a0630b64684e4a2aa51a9",
+  "source_url": "https://github.com/kaarthiksundar/GasTranSim.jl/tree/24101886a208932ec22a0630b64684e4a2aa51a9/examples/data/8-node",
+  "label": "source-geometry/boundary-matched numerical comparison with shared continuous steady initial conditions",
+  "field_measurements": false,
+  "source_files": [
+    {
+      "path": "ARCHIVED_WORK/public_ng_validation/sources/brodskyi_2025/GasTranSim/examples/data/8-node/network.json",
+      "sha256": "cab5b6ab32f410309e2e1faf0cc0810aae0a36f530f533174db22702799db669"
+    },
+    {
+      "path": "ARCHIVED_WORK/public_ng_validation/sources/brodskyi_2025/GasTranSim/examples/data/8-node/bc.json",
+      "sha256": "810ac1a9f3c687891ff6a4aa560178d70deb00f3c203e2d42da11eb27c12ba19"
+    },
+    {
+      "path": "ARCHIVED_WORK/public_ng_validation/sources/brodskyi_2025/GasTranSim/examples/data/8-node/ic.json",
+      "sha256": "8b8dfd642128a1155449aa2dbaf8bac01c6e36dabcb7226d0ff715c513f374a1"
+    },
+    {
+      "path": "ARCHIVED_WORK/public_ng_validation/sources/brodskyi_2025/GasTranSim/examples/data/8-node/params.json",
+      "sha256": "b645b3086197f54ef1f2722d510dfec6d57fef1bb79632c332ae24e49a252694"
+    }
+  ],
+  "initialization": "continuous ideal-isothermal p-squared profile; rounded source IC preserved separately, not fitted to transient output",
+  "steady_scaled_residual_max": 7.8125e-15,
+  "initial_condition_adjustments": [
+    {
+      "group": "initial_nodal_pressure",
+      "id": "1",
+      "source_value": 3447000.0,
+      "shared_value": 3447378.645,
+      "difference": 378.6450000000186
+    },
+    {
+      "group": "initial_nodal_pressure",
+      "id": "2",
+      "source_value": 4610000.0,
+      "shared_value": 4634464.902022233,
+      "difference": 24464.902022233233
+    },
+    {
+      "group": "initial_nodal_pressure",
+      "id": "3",
+      "source_value": 3540000.0,
+      "shared_value": 3627531.6424778546,
+      "difference": 87531.64247785462
+    },
+    {
+      "group": "initial_nodal_pressure",
+      "id": "4",
+      "source_value": 3504000.0,
+      "shared_value": 3593495.075312413,
+      "difference": 89495.07531241281
+    },
+    {
+      "group": "initial_nodal_pressure",
+      "id": "5",
+      "source_value": 3447000.0,
+      "shared_value": 3593660.917956509,
+      "difference": 146660.91795650916
+    },
+    {
+      "group": "initial_nodal_pressure",
+      "id": "6",
+      "source_value": 5271000.0,
+      "shared_value": 5271041.948205,
+      "difference": 41.948204999789596
+    },
+    {
+      "group": "initial_nodal_pressure",
+      "id": "7",
+      "source_value": 5130000.0,
+      "shared_value": 5153524.971048724,
+      "difference": 23524.971048723906
+    },
+    {
+      "group": "initial_nodal_pressure",
+      "id": "8",
+      "source_value": 4290000.0,
+      "shared_value": 4384063.991881143,
+      "difference": 94063.9918811433
+    },
+    {
+      "group": "initial_nodal_flow",
+      "id": "1",
+      "source_value": 0,
+      "shared_value": 0.0,
+      "difference": 0.0
+    },
+    {
+      "group": "initial_nodal_flow",
+      "id": "2",
+      "source_value": 0,
+      "shared_value": 0.0,
+      "difference": 0.0
+    },
+    {
+      "group": "initial_nodal_flow",
+      "id": "3",
+      "source_value": 150,
+      "shared_value": 150.0,
+      "difference": 0.0
+    },
+    {
+      "group": "initial_nodal_flow",
+      "id": "4",
+      "source_value": 0,
+      "shared_value": 0.0,
+      "difference": 0.0
+    },
+    {
+      "group": "initial_nodal_flow",
+      "id": "5",
+      "source_value": 150,
+      "shared_value": 150.0,
+      "difference": 0.0
+    },
+    {
+      "group": "initial_nodal_flow",
+      "id": "6",
+      "source_value": 0,
+      "shared_value": 0.0,
+      "difference": 0.0
+    },
+    {
+      "group": "initial_nodal_flow",
+      "id": "7",
+      "source_value": 0,
+      "shared_value": 0.0,
+      "difference": 0.0
+    },
+    {
+      "group": "initial_nodal_flow",
+      "id": "8",
+      "source_value": 0,
+      "shared_value": 0.0,
+      "difference": 0.0
+    },
+    {
+      "group": "initial_pipe_flow",
+      "id": "1",
+      "source_value": 300,
+      "shared_value": 300.0,
+      "difference": 0.0
+    },
+    {
+      "group": "initial_pipe_flow",
+      "id": "2",
+      "source_value": 233.3,
+      "shared_value": 233.76156165557106,
+      "difference": 0.461561655571046
+    },
+    {
+      "group": "initial_pipe_flow",
+      "id": "3",
+      "source_value": 83.33,
+      "shared_value": 83.76156165557104,
+      "difference": 0.43156165557104487
+    },
+    {
+      "group": "initial_pipe_flow",
+      "id": "4",
+      "source_value": 66.66,
+      "shared_value": 66.23843834442896,
+      "difference": -0.42156165557103975
+    },
+    {
+      "group": "initial_pipe_flow",
+      "id": "5",
+      "source_value": 150,
+      "shared_value": 150.0,
+      "difference": 0.0
+    },
+    {
+      "group": "initial_compressor_flow",
+      "id": "1",
+      "source_value": 300,
+      "shared_value": 300.0,
+      "difference": 0.0
+    },
+    {
+      "group": "initial_compressor_flow",
+      "id": "2",
+      "source_value": 233.33,
+      "shared_value": 233.76156165557106,
+      "difference": 0.43156165557104487
+    },
+    {
+      "group": "initial_compressor_flow",
+      "id": "3",
+      "source_value": 150,
+      "shared_value": 150.0,
+      "difference": 0.0
+    },
+    {
+      "group": "initial_compressor_ratio",
+      "id": "1",
+      "source_value": 1.529,
+      "shared_value": 1.529,
+      "difference": 0.0
+    },
+    {
+      "group": "initial_compressor_ratio",
+      "id": "2",
+      "source_value": 1.1127,
+      "shared_value": 1.112,
+      "difference": -0.0006999999999999229
+    },
+    {
+      "group": "initial_compressor_ratio",
+      "id": "3",
+      "source_value": 1.2257,
+      "shared_value": 1.22,
+      "difference": -0.005700000000000038
+    },
+    {
+      "group": "initial_compressor_pressure_in",
+      "id": "1",
+      "source_value": 3447000.0,
+      "shared_value": 3447378.645,
+      "difference": 378.6450000000186
+    },
+    {
+      "group": "initial_compressor_pressure_in",
+      "id": "2",
+      "source_value": 4610000.0,
+      "shared_value": 4634464.902022233,
+      "difference": 24464.902022233233
+    },
+    {
+      "group": "initial_compressor_pressure_in",
+      "id": "3",
+      "source_value": 3504000.0,
+      "shared_value": 3593495.075312413,
+      "difference": 89495.07531241281
+    },
+    {
+      "group": "initial_compressor_pressure_out",
+      "id": "1",
+      "source_value": 5271000.0,
+      "shared_value": 5271041.948205,
+      "difference": 41.948204999789596
+    },
+    {
+      "group": "initial_compressor_pressure_out",
+      "id": "2",
+      "source_value": 5130000.0,
+      "shared_value": 5153524.971048724,
+      "difference": 23524.971048723906
+    },
+    {
+      "group": "initial_compressor_pressure_out",
+      "id": "3",
+      "source_value": 4290000.0,
+      "shared_value": 4384063.991881143,
+      "difference": 94063.9918811433
+    },
+    {
+      "group": "initial_pipe_pressure_in",
+      "id": "1",
+      "source_value": 5270000.0,
+      "shared_value": 5271041.948205,
+      "difference": 1041.9482049997896
+    },
+    {
+      "group": "initial_pipe_pressure_in",
+      "id": "2",
+      "source_value": 5130000.0,
+      "shared_value": 5153524.971048724,
+      "difference": 23524.971048723906
+    },
+    {
+      "group": "initial_pipe_pressure_in",
+      "id": "3",
+      "source_value": 3540000.0,
+      "shared_value": 3627531.6424778546,
+      "difference": 87531.64247785462
+    },
+    {
+      "group": "initial_pipe_pressure_in",
+      "id": "4",
+      "source_value": 4610000.0,
+      "shared_value": 4634464.902022233,
+      "difference": 24464.902022233233
+    },
+    {
+      "group": "initial_pipe_pressure_in",
+      "id": "5",
+      "source_value": 4290000.0,
+      "shared_value": 4384063.991881143,
+      "difference": 94063.9918811433
+    },
+    {
+      "group": "initial_pipe_pressure_out",
+      "id": "1",
+      "source_value": 4610000.0,
+      "shared_value": 4634464.902022233,
+      "difference": 24464.902022233233
+    },
+    {
+      "group": "initial_pipe_pressure_out",
+      "id": "2",
+      "source_value": 3540000.0,
+      "shared_value": 3627531.6424778546,
+      "difference": 87531.64247785462
+    },
+    {
+      "group": "initial_pipe_pressure_out",
+      "id": "3",
+      "source_value": 3504000.0,
+      "shared_value": 3593495.075312413,
+      "difference": 89495.07531241281
+    },
+    {
+      "group": "initial_pipe_pressure_out",
+      "id": "4",
+      "source_value": 3504000.0,
+      "shared_value": 3593495.075312413,
+      "difference": 89495.07531241281
+    },
+    {
+      "group": "initial_pipe_pressure_out",
+      "id": "5",
+      "source_value": 3447000.0,
+      "shared_value": 3593660.917956509,
+      "difference": 146660.91795650916
+    }
+  ],
+  "gas_constant_j_mol_k": 8.314,
+  "temperature_k": 288.70599999999996,
+  "molar_mass_kg_mol": 0.017376,
+  "b_squared_m2_s2": 138138.90906998157,
+  "maximum_dx_m": 1000.0,
+  "dt_s": 20.0,
+  "duration_s": 86400.0,
+  "compressor_policy": "forward prescribed pressure ratio; no fuel, power, thermal, speed, capacity limit or bypass model",
+  "unused_source_constraints": "network.json compressor c_max/max_flow/max_power are optimization bounds, not implemented operating controls; supplied BC already exceeds some bounds",
+  "spatial_profile_note": "continuous p-squared steady profile is not an exact PRC discrete equilibrium; check startup drift under mesh refinement",
+  "converter_sha256": "bbe3682b35daba1baaeede3bfac91d273251efa2899b3871cbe8a66cd40d3ec0"
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "name": "M1030_m32",
+    "m": 32,
+    "mean_M": 1030.0,
+    "status": "completed",
+    "steps": 1280,
+    "all_step_min_M": -34.63796538962322,
+    "all_step_max_M": 1030.0,
+    "all_step_max_Mach": 0.4984735074001752,
+    "initial_max_Mach": 0.4984735074001752,
+    "all_step_min_pressure_pa": 4000000.0,
+    "all_step_max_pressure_pa": 6000000.0,
+    "first_nonpositive_tau": 1.25,
+    "positive_all_steps": false,
+    "within_Mach_guard": true,
+    "max_characteristic_residual_kg_s": 1.4388490399142029e-12,
+    "max_junction_balance_kg_s": 8.924416761146858e-12
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "fresh_source_only_build": true,
+  "smoke_directory": "ARCHIVED_WORK/pc_network_friction_20261015/delivery_smoke",
+  "compiler": "/opt/homebrew/opt/llvm/bin/clang++",
+  "PC_original_output_checks": [
+    {
+      "run": "ng_star_pc_m1_cfl1",
+      "identical_files": [
+        "fields.csv",
+        "nodes.csv",
+        "diagnostics.csv",
+        "boundaries.csv",
+        "pipes.csv"
+      ],
+      "fields_sha256": "c1eb786cc6d9ece3ea8c1a606efde36fdc9d243f0a07118367d5e86fae243e19"
+    },
+    {
+      "run": "h2_loop_pc_m1_cfl1",
+      "identical_files": [
+        "fields.csv",
+        "nodes.csv",
+        "diagnostics.csv",
+        "boundaries.csv",
+        "pipes.csv"
+      ],
+      "fields_sha256": "8302e86913880df3a0a011cdc4c5596e1f47c26a67ce979718e693cb87cac61e"
+    }
+  ],
+  "reference_NG_star_m16_tau2_all_arrays_bitwise_identical": true,
+  "reference_source_control_passed": true,
+  "whole_campaign_rerun_during_packaging": false
+}

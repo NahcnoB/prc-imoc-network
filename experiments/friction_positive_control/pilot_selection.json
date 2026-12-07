@@ -1,0 +1,6 @@
+{
+  "amplitude_fixed_pa": 1000000,
+  "selection_rule": "lowest tested mean with min M>0 at every step and max Mach<0.5",
+  "selected_mean_M_kg_s": null,
+  "note": "finite candidate scan; lack of a passing candidate is not an impossibility theorem"
+}

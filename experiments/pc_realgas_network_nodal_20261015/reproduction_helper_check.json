@@ -1,0 +1,19 @@
+{
+  "source_only_helper_smoke_completed": true,
+  "pc_checks": [
+    {
+      "fluid": "ng",
+      "topology": "star",
+      "fields_bitwise_identical": true,
+      "sha256": "aec9b15d7f602380c917265047927820565a79a22570f2d71977568bd750935f"
+    },
+    {
+      "fluid": "h2",
+      "topology": "loop",
+      "fields_bitwise_identical": true,
+      "sha256": "5645bb1bb96da7a08a0044105df967bbdf66a391bbe94980efc08d1dc15aeb86"
+    }
+  ],
+  "NG_star_reference_m8_tau2_all_arrays_bitwise_identical": true,
+  "full_new_campaign_not_rerun_during_packaging": "The complete archived campaign and all final rows are included; packaging reran smoke cases, source/input checks and numerical postprocessing only."
+}

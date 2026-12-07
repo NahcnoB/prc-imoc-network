@@ -1,0 +1,121 @@
+{
+  "scope": "Public ideal gas selected costs. Original global PM remains primary; worst-pipe initial-inventory 0.1% is a separate diagnostic, not a retrospective replacement. No performance retiming.",
+  "duration": 86400,
+  "source_root": "ARCHIVED_WORK/gas_matched_cost_20261012_v2/source",
+  "same_source_verified": "ARCHIVED_WORK/post_editage_validation_20261014/hydrogen/extended/source",
+  "source_sha256": {
+    "include/v50/gas.hpp": "60a60fe4a78b3f28f06e078eadf239cb56dd48d5c7e04ddf5c2621d930dd1c4b",
+    "include/v50/gas_io.hpp": "c0ed15cd8944640b86874324200815deaef51757812f2fa0456911b74e89998d",
+    "source_manifest.json": "bd5da59fc1dc8c00ec804a43b8771e1e8f17aadd3688f6004b2463ccb9c18e34",
+    "src/gas.cpp": "6932d7e4adbabf573f96bf98fa47288dd33c6c7d70379cf4dfa19ba359eb1bea",
+    "src/gas_io.cpp": "f6dd345b35f929f2d447749627e3705cc5d37bd6a5f5076c366afd97cf16ccc8",
+    "src/gas_main.cpp": "84323f6f6f64833c609557776e08450999b0a27358778f2b552e4a4c31ee6a1c"
+  },
+  "input_roots": {
+    "ng": "ARCHIVED_WORK/gas_matched_cost_20261012_v2/inputs/ng/dx5000",
+    "h2": "ARCHIVED_WORK/post_editage_validation_20261014/hydrogen/extended/inputs"
+  },
+  "input_sha256": {
+    "h2/boundaries.csv": "67a8ffe3ff20555f1a715b9a3d4f4e6485ac04a2c191180c6db9c45d0da8332f",
+    "h2/compressor_ratios.csv": "1cf548490f1195e67f9f9c8a1909605350a9eee3f76b523b49d2bc1972afa320",
+    "h2/compressors.csv": "6079540ec41c754d852b7e548aece34eadb1b1d81e7d1d6ff37087690aea8805",
+    "h2/fluid.cfg": "8ee091eae23e840dc4d0e6c5dbfb931e1a808a03974e30c484e1f96f0378941c",
+    "h2/initial_profiles.csv": "3cadff8d3b9c8d813c97d6e9cb68926056da805f5127fbd53beed3ecc93290ce",
+    "h2/nodes.csv": "5859464db3e7650f265a83b0c38842d9e1ce14ee0495fb4593a3d7be9b9d3535",
+    "h2/pipes.csv": "7e1789159731c90e51801a05416a78c51868a53c1ee5a85a0c3e11451b9a2667",
+    "h2/shared_initial_conditions.json": "aa435afd5fd9a8c8c73ca14134dbda1d37d3b464639206c48b298721b0743079",
+    "ng/boundaries.csv": "3d8b2a5a65320d6f37dd39715d5e7b78abf0c74dc838cf13e70ce1342a8d825c",
+    "ng/compressor_ratios.csv": "1cf548490f1195e67f9f9c8a1909605350a9eee3f76b523b49d2bc1972afa320",
+    "ng/compressors.csv": "66fa29810009f28ff4e489cd705fa416ae9cf2f556153f644e97cc8776f8f2a6",
+    "ng/conversion_manifest.json": "e96cdd458bc5fa2221d8134190d1c8c7fe44a66a8d6dd5b9a0e42840a77c18f7",
+    "ng/fluid.cfg": "9d32c4a2f9827ad00e13fd49e7f573e3d6cc8fca3367a3bf1ed63ffb0a1e5583",
+    "ng/initial_profiles.csv": "3cadff8d3b9c8d813c97d6e9cb68926056da805f5127fbd53beed3ecc93290ce",
+    "ng/nodes.csv": "5859464db3e7650f265a83b0c38842d9e1ce14ee0495fb4593a3d7be9b9d3535",
+    "ng/pipes.csv": "9a90205631700069e32a922d995a734bf633b9b06677559d4d78ef15b7b65f28",
+    "ng/shared_initial_conditions.json": "60a2a75cde9aa9206a64d657855233b2b07b01b4ba4bd42facb01229c8ee3393",
+    "ng/source_original/bc.json": "810ac1a9f3c687891ff6a4aa560178d70deb00f3c203e2d42da11eb27c12ba19",
+    "ng/source_original/ic.json": "8b8dfd642128a1155449aa2dbaf8bac01c6e36dabcb7226d0ff715c513f374a1",
+    "ng/source_original/network.json": "cab5b6ab32f410309e2e1faf0cc0810aae0a36f530f533174db22702799db669",
+    "ng/source_original/params.json": "b645b3086197f54ef1f2722d510dfec6d57fef1bb79632c332ae24e49a252694"
+  },
+  "configs": [
+    {
+      "name": "ng_prc",
+      "fluid": "ng",
+      "method": "prc",
+      "dt": 30,
+      "original_output": "ARCHIVED_WORK/gas_matched_cost_20261012_v2/accuracy/ng_prc_dx5000_dt30",
+      "original_output_hashes": {
+        "nodes.csv": "214cb1289d4106ad2186fe811f8bf2dda2c178d051ec03ae2dbd16b36478a7b5",
+        "timing.csv": "af3cd7faeaafd1b7b58c6eb642f779671bde4d67cd7250a1f4d08526163265b4",
+        "run.json": "f71ffd3589f780846445cb8f3cc233f4f23294731546e87433b0f08902335c70"
+      },
+      "primary": true
+    },
+    {
+      "name": "ng_moc",
+      "fluid": "ng",
+      "method": "moc",
+      "dt": 13.452778555299957,
+      "original_output": "ARCHIVED_WORK/gas_matched_cost_20261012_v2/accuracy/ng_moc_dx5000_dt13p45277856",
+      "original_output_hashes": {
+        "nodes.csv": "d9c2e403738efedd8541fb05ec3a0ee1dc5447d57f62c8bf9d8a718bfd8e6fdd",
+        "timing.csv": "e249521f26f8552677520c9849bb8a71cbe3b844f0919a737de825b1aaf6be9d",
+        "run.json": "5ba05471eb914158878b7ff020676ab3bf9156f816a61707d4fc1c30fa912fcb"
+      },
+      "primary": true
+    },
+    {
+      "name": "h2_prc",
+      "fluid": "h2",
+      "method": "prc",
+      "dt": 9.75,
+      "original_output": "ARCHIVED_WORK/post_editage_validation_20261014/hydrogen/extended/accuracy/prc_dt9p75",
+      "original_output_hashes": {
+        "nodes.csv": "051c7029e28a9551fa6b6d3c384d63200906d3d7c8380839069b6eba8a286b65",
+        "timing.csv": "1b56d942a089c8b1fd57820339d655521a6b33c8bc49059114194062757e4932",
+        "run.json": "9c682ed19129db630bdc2c878a955913ddde1238e31bafd4ff0ed5df7f487be3"
+      },
+      "primary": true
+    },
+    {
+      "name": "h2_moc",
+      "fluid": "h2",
+      "method": "moc",
+      "dt": 4.582151323765369,
+      "original_output": "ARCHIVED_WORK/post_editage_validation_20261014/hydrogen/extended/accuracy/moc_cfl1",
+      "original_output_hashes": {
+        "nodes.csv": "9d873a658271c33a864cc8ae1f5af7066f36f7b0cecac31195c48f9709c84bef",
+        "timing.csv": "1533ce0a795df77084d7242136482727b5374eac3ea62533dc940a01135e6f38",
+        "run.json": "e427e2550a1d6774ed4da8c88258ecee77b4dbe1deb57178e4e0365802c9f93e"
+      },
+      "primary": true
+    },
+    {
+      "name": "h2_prc9p5",
+      "fluid": "h2",
+      "method": "prc",
+      "dt": 9.5,
+      "original_output": "ARCHIVED_WORK/post_editage_validation_20261014/hydrogen/extended/accuracy/prc_dt9p5",
+      "original_output_hashes": {
+        "nodes.csv": "3fbb9c31269e8239322b2071e1b0a9938611f3d9f631dee311d85d34943e0807",
+        "timing.csv": "4225d2f01bc4b8e5e2dc24e3db8fd1b9c397d8c1364e3ed2f6782cc3b6c0e815",
+        "run.json": "d98dcdf2c3800b7bfa3d466b2f8cb1e344908593500266357817ff664c9a0192"
+      },
+      "primary": false
+    },
+    {
+      "name": "h2_prc9p9",
+      "fluid": "h2",
+      "method": "prc",
+      "dt": 9.9,
+      "original_output": "ARCHIVED_WORK/post_editage_validation_20261014/hydrogen/extended/accuracy/prc_dt9p9",
+      "original_output_hashes": {
+        "nodes.csv": "7a0b5f3d59a505fb12d50d897689feb78f83e050cf25f8318e49a8bb2d97427c",
+        "timing.csv": "2f7601ee19ac1075ea029e417a755b004247af3f40ff9d0c7635a2714ce478e4",
+        "run.json": "b7573d8b6a1c930ec23eadd26ddf3f6b2b7ba4d65e0fd5cc34a3c337b115705f"
+      },
+      "primary": false
+    }
+  ]
+}

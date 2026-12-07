@@ -1,0 +1,82 @@
+{
+  "scope": "Exploratory local-gate sensitivity at fixed dx=5000 m, 48 reaches; historical global PM is unchanged. No claim of optimum over other grids or untested time steps.",
+  "created_before_runs": true,
+  "pressure_gate": {
+    "nodes": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "samples": 1441,
+    "dt_output": 60,
+    "rms_over_reference_dynamic_rms": 0.005,
+    "max_over_reference_dynamic_rms": 0.02
+  },
+  "local_gate": "max_e max_t abs(cumulative pipe residual)/initial pipe mass <=0.001",
+  "throughput": "Phi=0.5 integral(|M_left|+|M_right|) dt",
+  "references": {
+    "ng": {
+      "original_path": "ARCHIVED_WORK/public_convergence_20261012/ng/results/ng_dt0p0390625/nodes.csv",
+      "sha256": "8d7e6d093048e1f567f29ff3d656062717fc30a3af2e44774c7e1513a5f4cc84",
+      "rms_sensitivity_pa": 103.38142080973391,
+      "maximum_sensitivity_pa_rounded_up": 319
+    },
+    "h2": {
+      "original_path": "ARCHIVED_WORK/public_convergence_20261012/h2/results/h2_dt0p03125/nodes.csv",
+      "sha256": "72b37d051bfa97439565caed1185e6843a01f4fa334d137cae2b315b201bcc83",
+      "rms_sensitivity_pa": 210.65802217430317,
+      "maximum_sensitivity_pa_rounded_up": 784
+    }
+  },
+  "configs": [
+    {
+      "name": "ng_prc_local_dt15",
+      "fluid": "ng",
+      "method": "prc",
+      "dt": 15
+    },
+    {
+      "name": "ng_prc_local_dt17p5",
+      "fluid": "ng",
+      "method": "prc",
+      "dt": 17.5
+    },
+    {
+      "name": "ng_prc_local_dt18",
+      "fluid": "ng",
+      "method": "prc",
+      "dt": 18
+    },
+    {
+      "name": "ng_prc_local_dt20",
+      "fluid": "ng",
+      "method": "prc",
+      "dt": 20
+    },
+    {
+      "name": "h2_prc_local_dt5p5",
+      "fluid": "h2",
+      "method": "prc",
+      "dt": 5.5
+    },
+    {
+      "name": "h2_prc_local_dt6",
+      "fluid": "h2",
+      "method": "prc",
+      "dt": 6
+    },
+    {
+      "name": "h2_prc_local_dt6p25",
+      "fluid": "h2",
+      "method": "prc",
+      "dt": 6.25
+    },
+    {
+      "name": "h2_prc_local_dt6p5",
+      "fluid": "h2",
+      "method": "prc",
+      "dt": 6.5
+    }
+  ]
+}

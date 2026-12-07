@@ -1,0 +1,44 @@
+--- unchanged/solver/src/gas.cpp
++++ diagnostic/solver_linear_drag/src/gas.cpp
+@@ -284,6 +284,10 @@
+     };
+     auto source_value=[&](std::size_t k,std::size_t j,double m,double pressure)->DarcySource {
+         const auto& p=net_.pipes[k];
++        // DIAGNOSTIC ONLY: smooth linear momentum sink S=sigma*M.
++        // sigma=0.5 1/s when friction is enabled; PRC spatial equations unchanged.
++        const double sigma=p.friction>0?0.5:0.;
++        return {sigma*m,sigma,0.};
+         if(!net_.eos&&!net_.mixture_eos&&p.friction_model==FrictionModel::Fixed) {
+             const double coefficient=impl_->source_coefficient[k];
+             const double value=coefficient*(m*std::abs(m)/pressure);
+@@ -320,6 +324,9 @@
+             require(std::isfinite(rhs)&&std::isfinite(gravity_gp),"non-finite gravity characteristic inverse");
+         }
+         const auto& p=net_.pipes[k];double m=0;
++        // Exact inverse of M+(dt/2)*sigma*M, consistent with the diagnostic sink.
++        const double sigma=p.friction>0?0.5:0.;
++        return {rhs/(1+.5*dt*sigma),1+.5*dt*sigma,gravity_gp};
+         if(p.friction_model==FrictionModel::Fixed) {
+             const double r=(net_.eos||net_.mixture_eos)?.5*dt*p.friction/(2*p.diameter*state_[k].area*p.efficiency*material(k,j,pressure).density):.5*dt*impl_->source_coefficient[k]/pressure;
+             const double disc=1+4*r*std::abs(rhs);
+@@ -620,6 +627,10 @@
+     };
+     auto source_value=[&](std::size_t k,std::size_t j,double m,double pressure)->DarcySource {
+         const auto& p=net_.pipes[k];
++        // DIAGNOSTIC ONLY: smooth linear momentum sink S=sigma*M.
++        // sigma=0.5 1/s when friction is enabled; PRC spatial equations unchanged.
++        const double sigma=p.friction>0?0.5:0.;
++        return {sigma*m,sigma,0.};
+         if(!net_.eos&&!net_.mixture_eos&&p.friction_model==FrictionModel::Fixed) {
+             const double coefficient=impl_->source_coefficient[k];
+             const double value=coefficient*(m*std::abs(m)/pressure);
+@@ -656,6 +667,9 @@
+             require(std::isfinite(rhs)&&std::isfinite(gravity_gp),"non-finite gravity characteristic inverse");
+         }
+         const auto& p=net_.pipes[k];double m=0;
++        // Exact inverse of M+(dt/2)*sigma*M, consistent with the diagnostic sink.
++        const double sigma=p.friction>0?0.5:0.;
++        return {rhs/(1+.5*dt*sigma),1+.5*dt*sigma,gravity_gp};
+         if(p.friction_model==FrictionModel::Fixed) {
+             const double r=(net_.eos||net_.mixture_eos)?.5*dt*p.friction/(2*p.diameter*state_[k].area*p.efficiency*material(k,j,pressure).density):.5*dt*impl_->source_coefficient[k]/pressure;
+             const double disc=1+4*r*std::abs(rhs);

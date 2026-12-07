@@ -1,0 +1,403 @@
+{
+  "scope": "Same-session controlled re-timing of six already selected configurations, not a new optimization or change of tolerances.",
+  "rows": [
+    {
+      "name": "ng_prc",
+      "fluid": "ng",
+      "method": "prc",
+      "dt": 30,
+      "steps": 2880,
+      "last_step": 30,
+      "pressure_rms_pct": 0.2634735676098696,
+      "pressure_max_pct": 1.0466237938986667,
+      "global_initial_pct": 0.09328446276640207,
+      "worst_pipe_initial_pct": 0.2674889458033072,
+      "pass_pressure": true,
+      "pass_pressure_sensitivity": true,
+      "pass_global_mass": true,
+      "pass_local_mass": false,
+      "selection": "original whole-network gate",
+      "baseline_nodes_sha256": "214cb1289d4106ad2186fe811f8bf2dda2c178d051ec03ae2dbd16b36478a7b5",
+      "integration_seconds": {
+        "n": 30,
+        "median": 0.1200912295,
+        "q1": 0.11799808375000001,
+        "q3": 0.1259773125,
+        "minimum": 0.116261,
+        "maximum": 0.168080625
+      },
+      "cpu_seconds": {
+        "n": 30,
+        "median": 0.1184505,
+        "q1": 0.11711350000000001,
+        "q3": 0.12086374999999999,
+        "minimum": 0.115708,
+        "maximum": 0.126392
+      },
+      "integration_seconds_per_step": {
+        "n": 30,
+        "median": 4.169834357638889e-05,
+        "q1": 4.097155685763889e-05,
+        "q3": 4.374212239583333e-05,
+        "minimum": 4.036840277777778e-05,
+        "maximum": 5.8361328125e-05
+      },
+      "wall_cpu_flags": 3,
+      "paired_MOC_over_PRC": {
+        "n": 30,
+        "median": 1.8371325445400373,
+        "q1": 1.8095460981233769,
+        "q3": 1.8613627385862799,
+        "minimum": 1.2973846646503113,
+        "maximum": 2.4532428814762834
+      },
+      "paired_MOC_over_PRC_cpu": {
+        "n": 30,
+        "median": 1.8217914832867923,
+        "q1": 1.8126349591340123,
+        "q3": 1.8566020776232885,
+        "minimum": 1.7281383677184954,
+        "maximum": 1.8989952898919047
+      },
+      "PRC_faster_blocks": 30
+    },
+    {
+      "name": "ng_prc_local_dt18",
+      "fluid": "ng",
+      "method": "prc",
+      "dt": 18,
+      "steps": 4800,
+      "last_step": 18,
+      "pressure_rms_pct": 0.2215298883577297,
+      "pressure_max_pct": 0.7020315321030124,
+      "global_initial_pct": 0.03356293308634285,
+      "worst_pipe_initial_pct": 0.09668834903858908,
+      "pass_pressure": true,
+      "pass_pressure_sensitivity": true,
+      "pass_global_mass": true,
+      "pass_local_mass": true,
+      "selection": "additional pipewise gate",
+      "baseline_nodes_sha256": "98d2031982568d1ec7891c55db5dfd4ee2a5afe5e0e2fa3c04f2e707b3d8e4f4",
+      "integration_seconds": {
+        "n": 30,
+        "median": 0.19507806249999998,
+        "q1": 0.19285068775,
+        "q3": 0.22051509375,
+        "minimum": 0.191501791,
+        "maximum": 0.323085792
+      },
+      "cpu_seconds": {
+        "n": 30,
+        "median": 0.193779,
+        "q1": 0.19143949999999998,
+        "q3": 0.1983585,
+        "minimum": 0.19012,
+        "maximum": 0.20925
+      },
+      "integration_seconds_per_step": {
+        "n": 30,
+        "median": 4.0641263020833337e-05,
+        "q1": 4.017722661458333e-05,
+        "q3": 4.594064453125e-05,
+        "minimum": 3.989620645833333e-05,
+        "maximum": 6.730954e-05
+      },
+      "wall_cpu_flags": 5,
+      "paired_MOC_over_PRC": {
+        "n": 30,
+        "median": 1.1191764819150776,
+        "q1": 1.0974156887602236,
+        "q3": 1.1442347131324655,
+        "minimum": 0.6704277079445202,
+        "maximum": 1.4039845048590804
+      },
+      "paired_MOC_over_PRC_cpu": {
+        "n": 30,
+        "median": 1.1176565142853416,
+        "q1": 1.0990876997732812,
+        "q3": 1.1390040169513167,
+        "minimum": 1.0268339307048986,
+        "maximum": 1.1946872635232106
+      },
+      "PRC_faster_blocks": 24
+    },
+    {
+      "name": "ng_moc",
+      "fluid": "ng",
+      "method": "moc",
+      "dt": 13.452778555299957,
+      "steps": 6423,
+      "last_step": 6.256117863667896,
+      "pressure_rms_pct": 0.21754986493769465,
+      "pressure_max_pct": 0.6403743624517843,
+      "global_initial_pct": 0.01874306148898469,
+      "worst_pipe_initial_pct": 0.0540390510149306,
+      "pass_pressure": true,
+      "pass_pressure_sensitivity": true,
+      "pass_global_mass": true,
+      "pass_local_mass": true,
+      "selection": "MOC common comparator",
+      "baseline_nodes_sha256": "d9c2e403738efedd8541fb05ec3a0ee1dc5447d57f62c8bf9d8a718bfd8e6fdd",
+      "integration_seconds": {
+        "n": 30,
+        "median": 0.218898375,
+        "q1": 0.21538516675,
+        "q3": 0.233308479,
+        "minimum": 0.213360167,
+        "maximum": 0.307756459
+      },
+      "cpu_seconds": {
+        "n": 30,
+        "median": 0.2168835,
+        "q1": 0.21390175,
+        "q3": 0.221004,
+        "minimum": 0.211849,
+        "maximum": 0.22892
+      },
+      "integration_seconds_per_step": {
+        "n": 30,
+        "median": 3.4080394675385336e-05,
+        "q1": 3.3533421570917016e-05,
+        "q3": 3.632391078935077e-05,
+        "minimum": 3.3218148373034405e-05,
+        "maximum": 4.791475307488712e-05
+      },
+      "wall_cpu_flags": 2
+    },
+    {
+      "name": "h2_prc",
+      "fluid": "h2",
+      "method": "prc",
+      "dt": 9.75,
+      "steps": 8862,
+      "last_step": 5.25,
+      "pressure_rms_pct": 0.2777767900181322,
+      "pressure_max_pct": 1.218642655524601,
+      "global_initial_pct": 0.09930187817339128,
+      "worst_pipe_initial_pct": 0.2623394245414273,
+      "pass_pressure": true,
+      "pass_pressure_sensitivity": true,
+      "pass_global_mass": true,
+      "pass_local_mass": false,
+      "selection": "original whole-network gate",
+      "baseline_nodes_sha256": "051c7029e28a9551fa6b6d3c384d63200906d3d7c8380839069b6eba8a286b65",
+      "integration_seconds": {
+        "n": 30,
+        "median": 0.35227887550000003,
+        "q1": 0.34867338525,
+        "q3": 0.369989896,
+        "minimum": 0.3415425,
+        "maximum": 0.483879541
+      },
+      "cpu_seconds": {
+        "n": 30,
+        "median": 0.34850899999999996,
+        "q1": 0.34613425,
+        "q3": 0.35282600000000003,
+        "minimum": 0.339971,
+        "maximum": 0.366686
+      },
+      "integration_seconds_per_step": {
+        "n": 30,
+        "median": 3.9751622150756036e-05,
+        "q1": 3.934477378131347e-05,
+        "q3": 4.175015752651772e-05,
+        "minimum": 3.8540115098171974e-05,
+        "maximum": 5.4601618257729634e-05
+      },
+      "wall_cpu_flags": 3,
+      "paired_MOC_over_PRC": {
+        "n": 30,
+        "median": 1.6619186610033385,
+        "q1": 1.61114437825375,
+        "q3": 1.7095858526461174,
+        "minimum": 1.2474164825895206,
+        "maximum": 2.2836784430159023
+      },
+      "paired_MOC_over_PRC_cpu": {
+        "n": 30,
+        "median": 1.664382135240769,
+        "q1": 1.6494071983603982,
+        "q3": 1.6980598956149549,
+        "minimum": 1.577052088592912,
+        "maximum": 1.7792775874776556
+      },
+      "PRC_faster_blocks": 30
+    },
+    {
+      "name": "h2_prc_local_dt6",
+      "fluid": "h2",
+      "method": "prc",
+      "dt": 6,
+      "steps": 14400,
+      "last_step": 6,
+      "pressure_rms_pct": 0.25966456906232666,
+      "pressure_max_pct": 1.0887392404721887,
+      "global_initial_pct": 0.037599131402912114,
+      "worst_pipe_initial_pct": 0.0993228221970908,
+      "pass_pressure": true,
+      "pass_pressure_sensitivity": true,
+      "pass_global_mass": true,
+      "pass_local_mass": true,
+      "selection": "additional pipewise gate",
+      "baseline_nodes_sha256": "96d93a85c3a96bd9181adcb91edf3c6a5e83e961cc16dfe9dae7a3e674823af4",
+      "integration_seconds": {
+        "n": 30,
+        "median": 0.555836271,
+        "q1": 0.54819235425,
+        "q3": 0.6083472084999999,
+        "minimum": 0.544076334,
+        "maximum": 0.803890625
+      },
+      "cpu_seconds": {
+        "n": 30,
+        "median": 0.5490735,
+        "q1": 0.5445702499999999,
+        "q3": 0.558797,
+        "minimum": 0.539516,
+        "maximum": 0.581544
+      },
+      "integration_seconds_per_step": {
+        "n": 30,
+        "median": 3.859974104166667e-05,
+        "q1": 3.806891348958333e-05,
+        "q3": 4.224633392361111e-05,
+        "minimum": 3.778307875e-05,
+        "maximum": 5.582573784722222e-05
+      },
+      "wall_cpu_flags": 6,
+      "paired_MOC_over_PRC": {
+        "n": 30,
+        "median": 1.054917583899165,
+        "q1": 1.0388723271270324,
+        "q3": 1.0826205624144851,
+        "minimum": 0.7264284242648059,
+        "maximum": 1.5215904769753543
+      },
+      "paired_MOC_over_PRC_cpu": {
+        "n": 30,
+        "median": 1.0583252342804066,
+        "q1": 1.04230450139278,
+        "q3": 1.0688128193955788,
+        "minimum": 1.003901384083045,
+        "maximum": 1.153871228852824
+      },
+      "PRC_faster_blocks": 24
+    },
+    {
+      "name": "h2_moc",
+      "fluid": "h2",
+      "method": "moc",
+      "dt": 4.582151323765369,
+      "steps": 18856,
+      "last_step": 3.5367904039740097,
+      "pressure_rms_pct": 0.2566392671729384,
+      "pressure_max_pct": 1.058963689724394,
+      "global_initial_pct": 0.021924082273211475,
+      "worst_pipe_initial_pct": 0.05792392629830873,
+      "pass_pressure": true,
+      "pass_pressure_sensitivity": true,
+      "pass_global_mass": true,
+      "pass_local_mass": true,
+      "selection": "MOC common comparator",
+      "baseline_nodes_sha256": "9d873a658271c33a864cc8ae1f5af7066f36f7b0cecac31195c48f9709c84bef",
+      "integration_seconds": {
+        "n": 30,
+        "median": 0.589236062,
+        "q1": 0.580933323,
+        "q3": 0.6188881872499999,
+        "minimum": 0.574948292,
+        "maximum": 0.835458542
+      },
+      "cpu_seconds": {
+        "n": 30,
+        "median": 0.580585,
+        "q1": 0.57694725,
+        "q3": 0.59354325,
+        "minimum": 0.572785,
+        "maximum": 0.630076
+      },
+      "integration_seconds_per_step": {
+        "n": 30,
+        "median": 3.124926081883751e-05,
+        "q1": 3.0808937367416205e-05,
+        "q3": 3.282181731279168e-05,
+        "minimum": 3.049153012303776e-05,
+        "maximum": 4.4307304942723804e-05
+      },
+      "wall_cpu_flags": 2
+    }
+  ],
+  "gate_effect": [
+    {
+      "fluid": "ng",
+      "global_setting": "ng_prc",
+      "pipewise_setting": "ng_prc_local_dt18",
+      "accepted_step_count_ratio": 1.6666666666666667,
+      "paired_pipewise_over_global_PRC": {
+        "n": 30,
+        "median": 1.6351684063130325,
+        "q1": 1.5733338844056064,
+        "q3": 1.689858231129659,
+        "minimum": 1.1459431031982419,
+        "maximum": 2.7098440836775928
+      },
+      "paired_pipewise_over_global_PRC_cpu": {
+        "n": 30,
+        "median": 1.6398952756981084,
+        "q1": 1.6132797325841186,
+        "q3": 1.6688393991567552,
+        "minimum": 1.5180672302195322,
+        "maximum": 1.774357669804121
+      },
+      "cost_ratio_divided_by_step_ratio": {
+        "n": 30,
+        "median": 0.9811010437878194,
+        "q1": 0.9440003306433637,
+        "q3": 1.0139149386777953,
+        "minimum": 0.6875658619189451,
+        "maximum": 1.6259064502065557
+      }
+    },
+    {
+      "fluid": "h2",
+      "global_setting": "h2_prc",
+      "pipewise_setting": "h2_prc_local_dt6",
+      "accepted_step_count_ratio": 1.6249153689911984,
+      "paired_pipewise_over_global_PRC": {
+        "n": 30,
+        "median": 1.5825041754406266,
+        "q1": 1.5448980860844057,
+        "q3": 1.6093897431782287,
+        "minimum": 1.130105556581075,
+        "maximum": 2.305789171570541
+      },
+      "paired_pipewise_over_global_PRC_cpu": {
+        "n": 30,
+        "median": 1.5720818767820282,
+        "q1": 1.5586472614680718,
+        "q3": 1.5999232998039485,
+        "minimum": 1.4828272691076287,
+        "maximum": 1.6570768361873471
+      },
+      "cost_ratio_divided_by_step_ratio": {
+        "n": 30,
+        "median": 0.9738994446357524,
+        "q1": 0.9507560304777779,
+        "q3": 0.9904452711142684,
+        "minimum": 0.6954857946126032,
+        "maximum": 1.4190210860040373
+      }
+    }
+  ],
+  "retained_measured_runs": 180,
+  "total_wall_cpu_flags": 21,
+  "note": "The six settings were fixed before timing; this comparison does not re-optimize the continuous dt or mesh space. CPU and wall results retain all runs.",
+  "environment_observation": {
+    "load_average_1min_before": 3.15,
+    "load_average_1min_midpoint": 57.73,
+    "load_average_1min_after": 98.87,
+    "suspected_io_effect": "Raw outputs are under CloudDocs; FileProvider/metadata/thumbnail work increased during the campaign. This is an observed association, not a proven unique cause.",
+    "classification": "Same-session controlled configurations with substantial desktop/system load; retain all runs and report CPU companion statistics. Local scratch-output repeat recommended before treating wall-time ratios as primary."
+  }
+}

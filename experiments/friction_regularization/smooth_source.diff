@@ -1,0 +1,86 @@
+--- frozen/src/gas.cpp
++++ diagnostic/gas_smooth.cpp
+@@ -284,6 +284,17 @@
+     };
+     auto source_value=[&](std::size_t k,std::size_t j,double m,double pressure)->DarcySource {
+         const auto& p=net_.pipes[k];
++        { // DIAGNOSTIC: fixed-epsilon smooth Darcy law, not a production model change.
++        require(p.friction_model==FrictionModel::Fixed,"smooth diagnostic needs fixed f");
++        const auto e=material(k,j,pressure);
++        constexpr double eps=SMOOTH_DARCY_EPS;
++        static_assert(eps>=0,"epsilon must be nonnegative");
++        const double radius=std::hypot(m,eps);
++        const double coeff=p.friction/(2*p.diameter*state_[k].area*p.efficiency*e.density);
++        const double value=coeff*m*radius;
++        const double derivative=radius>0?coeff*(radius+m*m/radius):0;
++        return {value,derivative,-value*e.drho_dp/e.density};
++        }
+         if(!net_.eos&&!net_.mixture_eos&&p.friction_model==FrictionModel::Fixed) {
+             const double coefficient=impl_->source_coefficient[k];
+             const double value=coefficient*(m*std::abs(m)/pressure);
+@@ -320,13 +331,7 @@
+             require(std::isfinite(rhs)&&std::isfinite(gravity_gp),"non-finite gravity characteristic inverse");
+         }
+         const auto& p=net_.pipes[k];double m=0;
+-        if(p.friction_model==FrictionModel::Fixed) {
+-            const double r=(net_.eos||net_.mixture_eos)?.5*dt*p.friction/(2*p.diameter*state_[k].area*p.efficiency*material(k,j,pressure).density):.5*dt*impl_->source_coefficient[k]/pressure;
+-            const double disc=1+4*r*std::abs(rhs);
+-            require(std::isfinite(disc),"characteristic inverse exceeds floating-point range");
+-            m=rhs/(.5+.5*std::sqrt(disc));
+-            if(!net_.eos&&!net_.mixture_eos) return {m,1+2*r*std::abs(m),-r*m*std::abs(m)/pressure+gravity_gp};
+-        } else {
++        { // Monotone safeguarded Newton inverse of the diagnostic source.
+             double lo=0,hi=std::abs(rhs),magnitude=hi;
+             bool converged=hi==0;
+             for(int iter=0;iter<80&&!converged;++iter) {
+@@ -337,7 +342,7 @@
+                 const double candidate=magnitude-residual/(1+.5*dt*src.d_mass_flow);
+                 magnitude=candidate>lo&&candidate<hi?candidate:.5*(lo+hi);
+             }
+-            require(converged,"Colebrook characteristic inverse did not converge");m=std::copysign(magnitude,rhs);
++            require(converged,"smooth Darcy characteristic inverse did not converge");m=std::copysign(magnitude,rhs);
+         }
+         const auto src=source_value(k,j,m,pressure);
+         require(std::isfinite(src.d_mass_flow)&&src.d_mass_flow>=0&&std::isfinite(src.d_pressure),"invalid source derivatives");
+@@ -620,6 +625,17 @@
+     };
+     auto source_value=[&](std::size_t k,std::size_t j,double m,double pressure)->DarcySource {
+         const auto& p=net_.pipes[k];
++        { // DIAGNOSTIC: fixed-epsilon smooth Darcy law, not a production model change.
++        require(p.friction_model==FrictionModel::Fixed,"smooth diagnostic needs fixed f");
++        const auto e=material(k,j,pressure);
++        constexpr double eps=SMOOTH_DARCY_EPS;
++        static_assert(eps>=0,"epsilon must be nonnegative");
++        const double radius=std::hypot(m,eps);
++        const double coeff=p.friction/(2*p.diameter*state_[k].area*p.efficiency*e.density);
++        const double value=coeff*m*radius;
++        const double derivative=radius>0?coeff*(radius+m*m/radius):0;
++        return {value,derivative,-value*e.drho_dp/e.density};
++        }
+         if(!net_.eos&&!net_.mixture_eos&&p.friction_model==FrictionModel::Fixed) {
+             const double coefficient=impl_->source_coefficient[k];
+             const double value=coefficient*(m*std::abs(m)/pressure);
+@@ -656,13 +672,7 @@
+             require(std::isfinite(rhs)&&std::isfinite(gravity_gp),"non-finite gravity characteristic inverse");
+         }
+         const auto& p=net_.pipes[k];double m=0;
+-        if(p.friction_model==FrictionModel::Fixed) {
+-            const double r=(net_.eos||net_.mixture_eos)?.5*dt*p.friction/(2*p.diameter*state_[k].area*p.efficiency*material(k,j,pressure).density):.5*dt*impl_->source_coefficient[k]/pressure;
+-            const double disc=1+4*r*std::abs(rhs);
+-            require(std::isfinite(disc),"characteristic inverse exceeds floating-point range");
+-            m=rhs/(.5+.5*std::sqrt(disc));
+-            if(!net_.eos&&!net_.mixture_eos) return {m,1+2*r*std::abs(m),-r*m*std::abs(m)/pressure+gravity_gp};
+-        } else {
++        { // Monotone safeguarded Newton inverse of the diagnostic source.
+             double lo=0,hi=std::abs(rhs),magnitude=hi;
+             bool converged=hi==0;
+             for(int iter=0;iter<80&&!converged;++iter) {
+@@ -673,7 +683,7 @@
+                 const double candidate=magnitude-residual/(1+.5*dt*src.d_mass_flow);
+                 magnitude=candidate>lo&&candidate<hi?candidate:.5*(lo+hi);
+             }
+-            require(converged,"Colebrook characteristic inverse did not converge");m=std::copysign(magnitude,rhs);
++            require(converged,"smooth Darcy characteristic inverse did not converge");m=std::copysign(magnitude,rhs);
+         }
+         const auto src=source_value(k,j,m,pressure);
+         require(std::isfinite(src.d_mass_flow)&&src.d_mass_flow>=0&&std::isfinite(src.d_pressure),"invalid source derivatives");

@@ -1,0 +1,402 @@
+[
+  {
+    "id": "ng_star_prc_m1_cfl1",
+    "command": [
+      "ARCHIVED_WORK/pc_network_accuracy_20261015/harness/network_runner",
+      "--fluid",
+      "ng",
+      "--topology",
+      "star",
+      "--mode",
+      "prc",
+      "--m",
+      "1",
+      "--cfl",
+      "1",
+      "--out",
+      "ARCHIVED_WORK/pc_network_accuracy_20261015/runs/ng_star_prc_m1_cfl1"
+    ],
+    "returncode": 0,
+    "elapsed_wall_s_not_performance_measurement": 0.012006792007014155
+  },
+  {
+    "id": "ng_star_prc_m2_cfl1",
+    "command": [
+      "ARCHIVED_WORK/pc_network_accuracy_20261015/harness/network_runner",
+      "--fluid",
+      "ng",
+      "--topology",
+      "star",
+      "--mode",
+      "prc",
+      "--m",
+      "2",
+      "--cfl",
+      "1",
+      "--out",
+      "ARCHIVED_WORK/pc_network_accuracy_20261015/runs/ng_star_prc_m2_cfl1"
+    ],
+    "returncode": 0,
+    "elapsed_wall_s_not_performance_measurement": 0.02408904198091477
+  },
+  {
+    "id": "ng_star_prc_m4_cfl1",
+    "command": [
+      "ARCHIVED_WORK/pc_network_accuracy_20261015/harness/network_runner",
+      "--fluid",
+      "ng",
+      "--topology",
+      "star",
+      "--mode",
+      "prc",
+      "--m",
+      "4",
+      "--cfl",
+      "1",
+      "--out",
+      "ARCHIVED_WORK/pc_network_accuracy_20261015/runs/ng_star_prc_m4_cfl1"
+    ],
+    "returncode": 0,
+    "elapsed_wall_s_not_performance_measurement": 0.06518304202472791
+  },
+  {
+    "id": "ng_star_prc_m8_cfl1",
+    "command": [
+      "ARCHIVED_WORK/pc_network_accuracy_20261015/harness/network_runner",
+      "--fluid",
+      "ng",
+      "--topology",
+      "star",
+      "--mode",
+      "prc",
+      "--m",
+      "8",
+      "--cfl",
+      "1",
+      "--out",
+      "ARCHIVED_WORK/pc_network_accuracy_20261015/runs/ng_star_prc_m8_cfl1"
+    ],
+    "returncode": 0,
+    "elapsed_wall_s_not_performance_measurement": 0.22148300003027543
+  },
+  {
+    "id": "ng_star_prc_m16_cfl1",
+    "command": [
+      "ARCHIVED_WORK/pc_network_accuracy_20261015/harness/network_runner",
+      "--fluid",
+      "ng",
+      "--topology",
+      "star",
+      "--mode",
+      "prc",
+      "--m",
+      "16",
+      "--cfl",
+      "1",
+      "--out",
+      "ARCHIVED_WORK/pc_network_accuracy_20261015/runs/ng_star_prc_m16_cfl1"
+    ],
+    "returncode": 0,
+    "elapsed_wall_s_not_performance_measurement": 0.787735833961051
+  },
+  {
+    "id": "ng_loop_prc_m1_cfl1",
+    "command": [
+      "ARCHIVED_WORK/pc_network_accuracy_20261015/harness/network_runner",
+      "--fluid",
+      "ng",
+      "--topology",
+      "loop",
+      "--mode",
+      "prc",
+      "--m",
+      "1",
+      "--cfl",
+      "1",
+      "--out",
+      "ARCHIVED_WORK/pc_network_accuracy_20261015/runs/ng_loop_prc_m1_cfl1"
+    ],
+    "returncode": 0,
+    "elapsed_wall_s_not_performance_measurement": 0.01543787500122562
+  },
+  {
+    "id": "ng_loop_prc_m2_cfl1",
+    "command": [
+      "ARCHIVED_WORK/pc_network_accuracy_20261015/harness/network_runner",
+      "--fluid",
+      "ng",
+      "--topology",
+      "loop",
+      "--mode",
+      "prc",
+      "--m",
+      "2",
+      "--cfl",
+      "1",
+      "--out",
+      "ARCHIVED_WORK/pc_network_accuracy_20261015/runs/ng_loop_prc_m2_cfl1"
+    ],
+    "returncode": 0,
+    "elapsed_wall_s_not_performance_measurement": 0.03845120797632262
+  },
+  {
+    "id": "ng_loop_prc_m4_cfl1",
+    "command": [
+      "ARCHIVED_WORK/pc_network_accuracy_20261015/harness/network_runner",
+      "--fluid",
+      "ng",
+      "--topology",
+      "loop",
+      "--mode",
+      "prc",
+      "--m",
+      "4",
+      "--cfl",
+      "1",
+      "--out",
+      "ARCHIVED_WORK/pc_network_accuracy_20261015/runs/ng_loop_prc_m4_cfl1"
+    ],
+    "returncode": 0,
+    "elapsed_wall_s_not_performance_measurement": 0.11728054203558713
+  },
+  {
+    "id": "ng_loop_prc_m8_cfl1",
+    "command": [
+      "ARCHIVED_WORK/pc_network_accuracy_20261015/harness/network_runner",
+      "--fluid",
+      "ng",
+      "--topology",
+      "loop",
+      "--mode",
+      "prc",
+      "--m",
+      "8",
+      "--cfl",
+      "1",
+      "--out",
+      "ARCHIVED_WORK/pc_network_accuracy_20261015/runs/ng_loop_prc_m8_cfl1"
+    ],
+    "returncode": 0,
+    "elapsed_wall_s_not_performance_measurement": 0.41793941595824435
+  },
+  {
+    "id": "ng_loop_prc_m16_cfl1",
+    "command": [
+      "ARCHIVED_WORK/pc_network_accuracy_20261015/harness/network_runner",
+      "--fluid",
+      "ng",
+      "--topology",
+      "loop",
+      "--mode",
+      "prc",
+      "--m",
+      "16",
+      "--cfl",
+      "1",
+      "--out",
+      "ARCHIVED_WORK/pc_network_accuracy_20261015/runs/ng_loop_prc_m16_cfl1"
+    ],
+    "returncode": 0,
+    "elapsed_wall_s_not_performance_measurement": 1.5831087909755297
+  },
+  {
+    "id": "h2_star_prc_m1_cfl1",
+    "command": [
+      "ARCHIVED_WORK/pc_network_accuracy_20261015/harness/network_runner",
+      "--fluid",
+      "h2",
+      "--topology",
+      "star",
+      "--mode",
+      "prc",
+      "--m",
+      "1",
+      "--cfl",
+      "1",
+      "--out",
+      "ARCHIVED_WORK/pc_network_accuracy_20261015/runs/h2_star_prc_m1_cfl1"
+    ],
+    "returncode": 0,
+    "elapsed_wall_s_not_performance_measurement": 0.011954375018831342
+  },
+  {
+    "id": "h2_star_prc_m2_cfl1",
+    "command": [
+      "ARCHIVED_WORK/pc_network_accuracy_20261015/harness/network_runner",
+      "--fluid",
+      "h2",
+      "--topology",
+      "star",
+      "--mode",
+      "prc",
+      "--m",
+      "2",
+      "--cfl",
+      "1",
+      "--out",
+      "ARCHIVED_WORK/pc_network_accuracy_20261015/runs/h2_star_prc_m2_cfl1"
+    ],
+    "returncode": 0,
+    "elapsed_wall_s_not_performance_measurement": 0.024002958030905575
+  },
+  {
+    "id": "h2_star_prc_m4_cfl1",
+    "command": [
+      "ARCHIVED_WORK/pc_network_accuracy_20261015/harness/network_runner",
+      "--fluid",
+      "h2",
+      "--topology",
+      "star",
+      "--mode",
+      "prc",
+      "--m",
+      "4",
+      "--cfl",
+      "1",
+      "--out",
+      "ARCHIVED_WORK/pc_network_accuracy_20261015/runs/h2_star_prc_m4_cfl1"
+    ],
+    "returncode": 0,
+    "elapsed_wall_s_not_performance_measurement": 0.0663047909620218
+  },
+  {
+    "id": "h2_star_prc_m8_cfl1",
+    "command": [
+      "ARCHIVED_WORK/pc_network_accuracy_20261015/harness/network_runner",
+      "--fluid",
+      "h2",
+      "--topology",
+      "star",
+      "--mode",
+      "prc",
+      "--m",
+      "8",
+      "--cfl",
+      "1",
+      "--out",
+      "ARCHIVED_WORK/pc_network_accuracy_20261015/runs/h2_star_prc_m8_cfl1"
+    ],
+    "returncode": 0,
+    "elapsed_wall_s_not_performance_measurement": 0.21318508399417624
+  },
+  {
+    "id": "h2_star_prc_m16_cfl1",
+    "command": [
+      "ARCHIVED_WORK/pc_network_accuracy_20261015/harness/network_runner",
+      "--fluid",
+      "h2",
+      "--topology",
+      "star",
+      "--mode",
+      "prc",
+      "--m",
+      "16",
+      "--cfl",
+      "1",
+      "--out",
+      "ARCHIVED_WORK/pc_network_accuracy_20261015/runs/h2_star_prc_m16_cfl1"
+    ],
+    "returncode": 0,
+    "elapsed_wall_s_not_performance_measurement": 0.8103374589700252
+  },
+  {
+    "id": "h2_loop_prc_m1_cfl1",
+    "command": [
+      "ARCHIVED_WORK/pc_network_accuracy_20261015/harness/network_runner",
+      "--fluid",
+      "h2",
+      "--topology",
+      "loop",
+      "--mode",
+      "prc",
+      "--m",
+      "1",
+      "--cfl",
+      "1",
+      "--out",
+      "ARCHIVED_WORK/pc_network_accuracy_20261015/runs/h2_loop_prc_m1_cfl1"
+    ],
+    "returncode": 0,
+    "elapsed_wall_s_not_performance_measurement": 0.016325084026902914
+  },
+  {
+    "id": "h2_loop_prc_m2_cfl1",
+    "command": [
+      "ARCHIVED_WORK/pc_network_accuracy_20261015/harness/network_runner",
+      "--fluid",
+      "h2",
+      "--topology",
+      "loop",
+      "--mode",
+      "prc",
+      "--m",
+      "2",
+      "--cfl",
+      "1",
+      "--out",
+      "ARCHIVED_WORK/pc_network_accuracy_20261015/runs/h2_loop_prc_m2_cfl1"
+    ],
+    "returncode": 0,
+    "elapsed_wall_s_not_performance_measurement": 0.03851583297364414
+  },
+  {
+    "id": "h2_loop_prc_m4_cfl1",
+    "command": [
+      "ARCHIVED_WORK/pc_network_accuracy_20261015/harness/network_runner",
+      "--fluid",
+      "h2",
+      "--topology",
+      "loop",
+      "--mode",
+      "prc",
+      "--m",
+      "4",
+      "--cfl",
+      "1",
+      "--out",
+      "ARCHIVED_WORK/pc_network_accuracy_20261015/runs/h2_loop_prc_m4_cfl1"
+    ],
+    "returncode": 0,
+    "elapsed_wall_s_not_performance_measurement": 0.11624483403284103
+  },
+  {
+    "id": "h2_loop_prc_m8_cfl1",
+    "command": [
+      "ARCHIVED_WORK/pc_network_accuracy_20261015/harness/network_runner",
+      "--fluid",
+      "h2",
+      "--topology",
+      "loop",
+      "--mode",
+      "prc",
+      "--m",
+      "8",
+      "--cfl",
+      "1",
+      "--out",
+      "ARCHIVED_WORK/pc_network_accuracy_20261015/runs/h2_loop_prc_m8_cfl1"
+    ],
+    "returncode": 0,
+    "elapsed_wall_s_not_performance_measurement": 0.4107027080026455
+  },
+  {
+    "id": "h2_loop_prc_m16_cfl1",
+    "command": [
+      "ARCHIVED_WORK/pc_network_accuracy_20261015/harness/network_runner",
+      "--fluid",
+      "h2",
+      "--topology",
+      "loop",
+      "--mode",
+      "prc",
+      "--m",
+      "16",
+      "--cfl",
+      "1",
+      "--out",
+      "ARCHIVED_WORK/pc_network_accuracy_20261015/runs/h2_loop_prc_m16_cfl1"
+    ],
+    "returncode": 0,
+    "elapsed_wall_s_not_performance_measurement": 1.5204666249919683
+  }
+]

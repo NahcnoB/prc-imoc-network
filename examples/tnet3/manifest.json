@@ -1,0 +1,36 @@
+{
+  "commit": "0b5c562518372f45aa3248c58544da0cd23d3368",
+  "kind": "upstream numerical data, not measurements",
+  "files": [
+    {
+      "path": "TNET3.inp",
+      "source_url": "https://github.com/gandresr/ptsnet/blob/0b5c562518372f45aa3248c58544da0cd23d3368/publication/networks/TNET3.inp",
+      "sha256": "235a6a943d6dacf9d60c8215bbace1eac9e40fee50ead27fd2075a72c968f9c0",
+      "bytes": 41776
+    },
+    {
+      "path": "valve_ptsnet.csv",
+      "source_url": "https://github.com/gandresr/ptsnet/blob/0b5c562518372f45aa3248c58544da0cd23d3368/publication/SI_results/valve_ptsnet.txt",
+      "sha256": "e5fafcf0aba631d9f06e25d2309bb7c753ff2ff15a4db9c45e944a2cbdfe998d",
+      "bytes": 392615
+    },
+    {
+      "path": "valve_tsnet.csv",
+      "source_url": "https://github.com/gandresr/ptsnet/blob/0b5c562518372f45aa3248c58544da0cd23d3368/publication/SI_results/valve_tsnet.txt",
+      "sha256": "2a7e46f8d0288b81715d41addd7301831bc91db47626f6f6c112848c8f6b35c3",
+      "bytes": 764751
+    },
+    {
+      "path": "valve_hammer.csv",
+      "source_url": "https://github.com/gandresr/ptsnet/blob/0b5c562518372f45aa3248c58544da0cd23d3368/publication/SI_results/valve_hammer.txt",
+      "sha256": "823608201103155ee4fb5587aa133ec91c6ef208b99bc7c10ba597c8b399454c",
+      "bytes": 219002
+    },
+    {
+      "path": "UPSTREAM_LICENSE.txt",
+      "source_url": "https://github.com/gandresr/ptsnet/blob/0b5c562518372f45aa3248c58544da0cd23d3368/LICENSE.txt",
+      "sha256": "f0510d3b9d1223c45e8fdd2b49270ec8734fff491c7f7d1b948ee70162e1ceff",
+      "bytes": 1210
+    }
+  ]
+}

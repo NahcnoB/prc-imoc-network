@@ -1,0 +1,11 @@
+{
+  "scope": "Source-free raw evidence is intentionally not duplicated; the Darcy-friction campaign is standalone. Source-free comparison summaries and hash provenance are included.",
+  "sourcefree_bundle_path": "ORIGINAL_SOURCE/validation/pc_realgas_network_nodal_20261015",
+  "sourcefree_bundle_manifest_sha256": "5e294e9d93f884507d7451da163513010e138b4c8cef23c5a39835f425ac3a8a",
+  "summary_source_hashes": {
+    "ARCHIVED_WORK/pc_network_friction_20261015/final_results.json": "41e500b2fc5af6c642addc950152f6caa415de8898197b8ef59f2f15ee729d3f",
+    "ARCHIVED_WORK/pc_network_friction_20261015/artwork/plot_data.json": "31ba67132976697882a0395d2258f9f3b9ef5493ec3e15b74ec1efd64960c1d8",
+    "ARCHIVED_WORK/pc_network_friction_20261015/audit/sourcefree_self_for_table.json": "9888b6fd52753231b2680cdace65412dfaceeea9bb69d1a7b4d8f798a1597288",
+    "ORIGINAL_SOURCE/validation/pc_realgas_network_nodal_20261015/MANIFEST.json": "5e294e9d93f884507d7451da163513010e138b4c8cef23c5a39835f425ac3a8a"
+  }
+}

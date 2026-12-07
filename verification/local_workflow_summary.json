@@ -1,0 +1,66 @@
+{
+  "status": "passed",
+  "records": [
+    {
+      "name": "sourcefree_reproduce",
+      "returncode": 0,
+      "elapsed_s_not_benchmark": 8.443513583013555
+    },
+    {
+      "name": "composition_baseline_dependencies",
+      "returncode": 0,
+      "files": 21
+    },
+    {
+      "name": "friction_regularization_build",
+      "returncode": 0,
+      "elapsed_s_not_benchmark": 14.036619249993237
+    },
+    {
+      "name": "friction_travelling_build",
+      "returncode": 0,
+      "elapsed_s_not_benchmark": 21.588133791985456
+    },
+    {
+      "name": "regularization_m16",
+      "returncode": 0,
+      "elapsed_s_not_benchmark": 1.0827665000106208
+    },
+    {
+      "name": "travelling_m16_and_zero_factor_invariance",
+      "returncode": 0,
+      "epsilon_values": [
+        0,
+        25,
+        150
+      ],
+      "delta": {
+        "tau": 0.0,
+        "p_pa": 0.0,
+        "m_kg_s": 0.0
+      }
+    }
+  ],
+  "scope": "standalone entrypoints and source guards; short registered-grid runs, not full convergence/timing reproduction",
+  "dependencies": {
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "matplotlib": "3.11.2"
+  },
+  "full_composition_postprocessing": {
+    "status": "passed",
+    "input": "copied original retained numerical trajectories (not rerun)",
+    "frozen_source_checks": 21,
+    "all_frozen_unchanged": true,
+    "all_hydraulics_identical": true,
+    "figures_and_tables_regenerated": true
+  },
+  "fixes": [
+    "source-free requirements.txt included",
+    "composition pre-run frozen source hash baseline included",
+    "Linux/local/Homebrew Eigen discovery in two diagnostic builds",
+    "macOS SDK header discovery in standalone source-free/friction network builds",
+    "Matplotlib minimum3.7 for outside-legend support",
+    "Domschke2022 pages475\u2013501 corrected"
+  ]
+}

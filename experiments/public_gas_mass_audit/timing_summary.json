@@ -1,0 +1,299 @@
+{
+  "scope": "Fastest measured median only among pressure+worst-pipe0.1% passing dt values in the declared fixed 5km sweep. Historical global PM and historical timings unchanged.",
+  "rows": [
+    {
+      "name": "ng_moc",
+      "fluid": "ng",
+      "method": "moc",
+      "dt": 13.452778555299957,
+      "pressure_rms_pct": 0.21754986493769465,
+      "pressure_max_pct": 0.6403743624517843,
+      "worst_pipe_initial_pct": 0.0540390510149306,
+      "integration_seconds": {
+        "n": 30,
+        "median": 0.2094981875,
+        "q1": 0.2063080835,
+        "q3": 0.2168726985,
+        "minimum": 0.200854791,
+        "maximum": 0.345257417
+      },
+      "cpu_seconds": {
+        "n": 30,
+        "median": 0.20922049999999998,
+        "q1": 0.206046,
+        "q3": 0.21336974999999997,
+        "minimum": 0.200666,
+        "maximum": 0.229815
+      },
+      "wall_cpu_flags": 1
+    },
+    {
+      "name": "h2_moc",
+      "fluid": "h2",
+      "method": "moc",
+      "dt": 4.582151323765369,
+      "pressure_rms_pct": 0.2566392671729384,
+      "pressure_max_pct": 1.058963689724394,
+      "worst_pipe_initial_pct": 0.05792392629830873,
+      "integration_seconds": {
+        "n": 30,
+        "median": 0.5585135005,
+        "q1": 0.5486547497500001,
+        "q3": 0.629703583,
+        "minimum": 0.539348791,
+        "maximum": 0.708811167
+      },
+      "cpu_seconds": {
+        "n": 30,
+        "median": 0.5574555,
+        "q1": 0.54809975,
+        "q3": 0.57478275,
+        "minimum": 0.538921,
+        "maximum": 0.596566
+      },
+      "wall_cpu_flags": 0
+    },
+    {
+      "name": "ng_prc_local_dt15",
+      "fluid": "ng",
+      "method": "prc",
+      "dt": 15,
+      "pressure_rms_pct": 0.21856996745281226,
+      "pressure_max_pct": 0.6591681569332383,
+      "worst_pipe_initial_pct": 0.06719084228999385,
+      "integration_seconds": {
+        "n": 30,
+        "median": 0.2248366875,
+        "q1": 0.21884972924999999,
+        "q3": 0.2356133855,
+        "minimum": 0.211254084,
+        "maximum": 0.28504575
+      },
+      "cpu_seconds": {
+        "n": 30,
+        "median": 0.22273700000000002,
+        "q1": 0.21807349999999998,
+        "q3": 0.22754950000000002,
+        "minimum": 0.211082,
+        "maximum": 0.238116
+      },
+      "wall_cpu_flags": 0,
+      "paired_MOC_over_PRC": {
+        "n": 30,
+        "median": 0.9397426563279534,
+        "q1": 0.8959626762505685,
+        "q3": 0.9836388848691751,
+        "minimum": 0.7341166602203331,
+        "maximum": 1.4881881434578241
+      }
+    },
+    {
+      "name": "ng_prc_local_dt17p5",
+      "fluid": "ng",
+      "method": "prc",
+      "dt": 17.5,
+      "pressure_rms_pct": 0.22081814102620761,
+      "pressure_max_pct": 0.6942627359772452,
+      "worst_pipe_initial_pct": 0.09140248829536823,
+      "integration_seconds": {
+        "n": 30,
+        "median": 0.192846417,
+        "q1": 0.18828614575000002,
+        "q3": 0.20159034375,
+        "minimum": 0.183377375,
+        "maximum": 0.253777584
+      },
+      "cpu_seconds": {
+        "n": 30,
+        "median": 0.1915595,
+        "q1": 0.187349,
+        "q3": 0.1969765,
+        "minimum": 0.183303,
+        "maximum": 0.209279
+      },
+      "wall_cpu_flags": 0,
+      "paired_MOC_over_PRC": {
+        "n": 30,
+        "median": 1.0943881518338179,
+        "q1": 1.0470488710525085,
+        "q3": 1.1309558429152333,
+        "minimum": 0.9504631364450544,
+        "maximum": 1.5227432643455554
+      }
+    },
+    {
+      "name": "ng_prc_local_dt18",
+      "fluid": "ng",
+      "method": "prc",
+      "dt": 18,
+      "pressure_rms_pct": 0.2215298883577297,
+      "pressure_max_pct": 0.7020315321030124,
+      "worst_pipe_initial_pct": 0.09668834903858908,
+      "integration_seconds": {
+        "n": 30,
+        "median": 0.1840681875,
+        "q1": 0.18131840675,
+        "q3": 0.19463128149999998,
+        "minimum": 0.178403917,
+        "maximum": 0.237261625
+      },
+      "cpu_seconds": {
+        "n": 30,
+        "median": 0.183043,
+        "q1": 0.1810465,
+        "q3": 0.19010275,
+        "minimum": 0.178351,
+        "maximum": 0.202211
+      },
+      "wall_cpu_flags": 0,
+      "paired_MOC_over_PRC": {
+        "n": 30,
+        "median": 1.141314403924485,
+        "q1": 1.099729488527179,
+        "q3": 1.1852237940384431,
+        "minimum": 0.8691714979192273,
+        "maximum": 1.6682121009124444
+      }
+    },
+    {
+      "name": "h2_prc_local_dt5p5",
+      "fluid": "h2",
+      "method": "prc",
+      "dt": 5.5,
+      "pressure_rms_pct": 0.25841677003599817,
+      "pressure_max_pct": 1.0767231899484302,
+      "worst_pipe_initial_pct": 0.08345673455678605,
+      "integration_seconds": {
+        "n": 30,
+        "median": 0.5838009375,
+        "q1": 0.5621508125,
+        "q3": 0.6212088754999999,
+        "minimum": 0.54628775,
+        "maximum": 0.733596542
+      },
+      "cpu_seconds": {
+        "n": 30,
+        "median": 0.5703955,
+        "q1": 0.5598555000000001,
+        "q3": 0.584279,
+        "minimum": 0.545615,
+        "maximum": 0.597856
+      },
+      "wall_cpu_flags": 1,
+      "paired_MOC_over_PRC": {
+        "n": 30,
+        "median": 0.9839404315580685,
+        "q1": 0.9345695295554545,
+        "q3": 1.0206255488920168,
+        "minimum": 0.8362003469962519,
+        "maximum": 1.2592217813284294
+      }
+    },
+    {
+      "name": "h2_prc_local_dt6",
+      "fluid": "h2",
+      "method": "prc",
+      "dt": 6,
+      "pressure_rms_pct": 0.25966456906232666,
+      "pressure_max_pct": 1.0887392404721887,
+      "worst_pipe_initial_pct": 0.0993228221970908,
+      "integration_seconds": {
+        "n": 30,
+        "median": 0.521424417,
+        "q1": 0.51609192725,
+        "q3": 0.5391987605,
+        "minimum": 0.506402167,
+        "maximum": 0.648473625
+      },
+      "cpu_seconds": {
+        "n": 30,
+        "median": 0.5203709999999999,
+        "q1": 0.51405,
+        "q3": 0.5321322500000001,
+        "minimum": 0.505284,
+        "maximum": 0.55836
+      },
+      "wall_cpu_flags": 0,
+      "paired_MOC_over_PRC": {
+        "n": 30,
+        "median": 1.073011644682027,
+        "q1": 1.045814193585254,
+        "q3": 1.1602093537444726,
+        "minimum": 0.84800962413853,
+        "maximum": 1.3781986179829435
+      }
+    }
+  ],
+  "selected": [
+    {
+      "name": "ng_prc_local_dt18",
+      "fluid": "ng",
+      "method": "prc",
+      "dt": 18,
+      "pressure_rms_pct": 0.2215298883577297,
+      "pressure_max_pct": 0.7020315321030124,
+      "worst_pipe_initial_pct": 0.09668834903858908,
+      "integration_seconds": {
+        "n": 30,
+        "median": 0.1840681875,
+        "q1": 0.18131840675,
+        "q3": 0.19463128149999998,
+        "minimum": 0.178403917,
+        "maximum": 0.237261625
+      },
+      "cpu_seconds": {
+        "n": 30,
+        "median": 0.183043,
+        "q1": 0.1810465,
+        "q3": 0.19010275,
+        "minimum": 0.178351,
+        "maximum": 0.202211
+      },
+      "wall_cpu_flags": 0,
+      "paired_MOC_over_PRC": {
+        "n": 30,
+        "median": 1.141314403924485,
+        "q1": 1.099729488527179,
+        "q3": 1.1852237940384431,
+        "minimum": 0.8691714979192273,
+        "maximum": 1.6682121009124444
+      }
+    },
+    {
+      "name": "h2_prc_local_dt6",
+      "fluid": "h2",
+      "method": "prc",
+      "dt": 6,
+      "pressure_rms_pct": 0.25966456906232666,
+      "pressure_max_pct": 1.0887392404721887,
+      "worst_pipe_initial_pct": 0.0993228221970908,
+      "integration_seconds": {
+        "n": 30,
+        "median": 0.521424417,
+        "q1": 0.51609192725,
+        "q3": 0.5391987605,
+        "minimum": 0.506402167,
+        "maximum": 0.648473625
+      },
+      "cpu_seconds": {
+        "n": 30,
+        "median": 0.5203709999999999,
+        "q1": 0.51405,
+        "q3": 0.5321322500000001,
+        "minimum": 0.505284,
+        "maximum": 0.55836
+      },
+      "wall_cpu_flags": 0,
+      "paired_MOC_over_PRC": {
+        "n": 30,
+        "median": 1.073011644682027,
+        "q1": 1.045814193585254,
+        "q3": 1.1602093537444726,
+        "minimum": 0.84800962413853,
+        "maximum": 1.3781986179829435
+      }
+    }
+  ],
+  "retained_measured_runs": 210,
+  "total_wall_cpu_flags": 2
+}

@@ -1,0 +1,15 @@
+{
+  "max_relative_norm_difference": 2.1021604865889316e-16,
+  "max_absolute_order_difference": 4.440892098500626e-16,
+  "max_absolute_sensitivity_fraction_difference": 4.336808689942018e-19,
+  "reported_global_order_range": [
+    1.980923797540952,
+    2.018255426865945
+  ],
+  "reported_junction_order_range": [
+    1.9727694891864307,
+    2.024785217924785
+  ],
+  "reference_sensitivity_global_max_percent": 1.0569617189937996,
+  "reference_sensitivity_junction_max_percent": 0.32754632338720374
+}

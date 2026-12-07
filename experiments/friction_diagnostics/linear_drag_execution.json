@@ -1,0 +1,98 @@
+[
+  {
+    "name": "linear_drag_pipe_m16_cfl2",
+    "command": [
+      "PACKAGE_ROOT/experiments/friction_diagnostics/harness/linear_drag_runner",
+      "--topology",
+      "pipe",
+      "--eos",
+      "linear",
+      "--fluid",
+      "ng",
+      "--m",
+      "16",
+      "--cfl",
+      "2",
+      "--friction",
+      "0.01",
+      "--table",
+      "PACKAGE_ROOT/experiments/friction_diagnostics/harness/ng_eos.csv",
+      "--out",
+      "PACKAGE_ROOT/experiments/friction_diagnostics/runs/linear_drag_pipe_m16_cfl2"
+    ],
+    "returncode": 0,
+    "elapsed": 0.5813510417938232
+  },
+  {
+    "name": "linear_drag_pipe_m32_cfl2",
+    "command": [
+      "PACKAGE_ROOT/experiments/friction_diagnostics/harness/linear_drag_runner",
+      "--topology",
+      "pipe",
+      "--eos",
+      "linear",
+      "--fluid",
+      "ng",
+      "--m",
+      "32",
+      "--cfl",
+      "2",
+      "--friction",
+      "0.01",
+      "--table",
+      "PACKAGE_ROOT/experiments/friction_diagnostics/harness/ng_eos.csv",
+      "--out",
+      "PACKAGE_ROOT/experiments/friction_diagnostics/runs/linear_drag_pipe_m32_cfl2"
+    ],
+    "returncode": 0,
+    "elapsed": 0.449404239654541
+  },
+  {
+    "name": "linear_drag_pipe_m64_cfl2",
+    "command": [
+      "PACKAGE_ROOT/experiments/friction_diagnostics/harness/linear_drag_runner",
+      "--topology",
+      "pipe",
+      "--eos",
+      "linear",
+      "--fluid",
+      "ng",
+      "--m",
+      "64",
+      "--cfl",
+      "2",
+      "--friction",
+      "0.01",
+      "--table",
+      "PACKAGE_ROOT/experiments/friction_diagnostics/harness/ng_eos.csv",
+      "--out",
+      "PACKAGE_ROOT/experiments/friction_diagnostics/runs/linear_drag_pipe_m64_cfl2"
+    ],
+    "returncode": 0,
+    "elapsed": 1.630016803741455
+  },
+  {
+    "name": "linear_drag_pipe_m128_cfl2",
+    "command": [
+      "PACKAGE_ROOT/experiments/friction_diagnostics/harness/linear_drag_runner",
+      "--topology",
+      "pipe",
+      "--eos",
+      "linear",
+      "--fluid",
+      "ng",
+      "--m",
+      "128",
+      "--cfl",
+      "2",
+      "--friction",
+      "0.01",
+      "--table",
+      "PACKAGE_ROOT/experiments/friction_diagnostics/harness/ng_eos.csv",
+      "--out",
+      "PACKAGE_ROOT/experiments/friction_diagnostics/runs/linear_drag_pipe_m128_cfl2"
+    ],
+    "returncode": 0,
+    "elapsed": 6.921133041381836
+  }
+]

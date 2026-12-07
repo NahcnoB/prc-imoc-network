@@ -1,0 +1,50 @@
+[
+  {
+    "file": "make_artifacts.py",
+    "original_sha256": "1d2bda997c99565f423dd98dda89d3ac32b1ca9cbea2ee23ce93065db14db104",
+    "portable_sha256": "f68cc96fd52e8403d5b829ba9f001beb5e238f2389e3360aa4c118189bb1e3e5",
+    "purpose": "Relative local solver paths or explicit external source-free resolver; figure generation uses retained source-free summaries."
+  },
+  {
+    "file": "harness/build.sh",
+    "original_sha256": "1a83b5a7c729e51744fdee079449a812760fb44d6d63bace5eb2d1ff4296d538",
+    "portable_sha256": "cd91438b14b6096ca27f27e09ba8f220a0c04424be596edb115da73df15e7767",
+    "purpose": "Relative local solver paths or explicit external source-free resolver; figure generation uses retained source-free summaries."
+  },
+  {
+    "file": "audit/write_initial_report.py",
+    "original_sha256": "93f7ecd56130c263df3641638fc8fa893694048d3a592330f8092a2200d3d0a5",
+    "portable_sha256": "8b706f62edfa59a4ea8369cbbfb38de61a2b21c1e3f8f7604b60e2778f2be3e0",
+    "purpose": "Relative local solver paths or explicit external source-free resolver; figure generation uses retained source-free summaries."
+  },
+  {
+    "file": "audit/audit_network_results.py",
+    "original_sha256": "dec6b0b78ee0949a8f45905b39e936f46462974855d688349dbb188733bae820",
+    "portable_sha256": "968278c001a9d90d35cfa6037fd7b7966efdc688239d2e34287b1bfcb7724f14",
+    "purpose": "Relative local solver paths or explicit external source-free resolver; figure generation uses retained source-free summaries."
+  },
+  {
+    "file": "audit/check_publication_artifacts.py",
+    "original_sha256": "161c6982737cde86bb9ab5ea77faadcadab2c4134c697399c50b987edfdbd70e",
+    "portable_sha256": "de333bd4ab2bc343dce6037749cbca8f4244b63f19e474d2ffc82cf7e1c0ea7c",
+    "purpose": "Relative local solver paths or explicit external source-free resolver; figure generation uses retained source-free summaries."
+  },
+  {
+    "file": "audit/write_final_audit.py",
+    "original_sha256": "713b4e647adae36746d6d833b8ae89cb9174d630e65fb0ea62fb13de70235c10",
+    "portable_sha256": "e676b571cd174074b93abfb8abacef097d3a9ebe6a9fc271bb54dcd67be024f9",
+    "purpose": "Relative local solver paths or explicit external source-free resolver; figure generation uses retained source-free summaries."
+  },
+  {
+    "file": "audit/audit_sourcefree_self.py",
+    "original_sha256": "54f706864a9dce003bc505d868b51b2e54e85d7da9690d50d14a591c51abf185",
+    "portable_sha256": "72d5282ac4db9c557bf902ed3be02fc928f1005425a39dab6fcfccc6c85fe5eb",
+    "purpose": "Relative local solver paths or explicit external source-free resolver; figure generation uses retained source-free summaries."
+  },
+  {
+    "file": "audit/check_source_sampling.py",
+    "original_sha256": "07e48324d2381a3b68ab99551a32309dfcad0338e7676405441ebfdfa95ea525",
+    "portable_sha256": "533c0e4c0b5dd4471e7d67d08d61ec4ccee1db014c29052f27a61696e9e02d1a",
+    "purpose": "Relative local solver paths or explicit external source-free resolver; figure generation uses retained source-free summaries."
+  }
+]

@@ -1,0 +1,327 @@
+{
+  "created_utc": "2026-12-07T11:46:08.219065+00:00",
+  "selection": {
+    "ng_pass_PM_box": "ng_box_dt80",
+    "ng_pass_PM_prc": "ng_prc",
+    "ng_pass_PM_moc": "ng_moc",
+    "ng_pass_localPM_box": "ng_box_dt20",
+    "ng_pass_localPM_prc": "ng_prc_local_dt18",
+    "ng_pass_localPM_moc": "ng_moc",
+    "h2_pass_PM_box": "h2_box_dt32",
+    "h2_pass_PM_prc": "h2_prc",
+    "h2_pass_PM_moc": "h2_moc",
+    "h2_pass_localPM_box": "h2_box_dt16",
+    "h2_pass_localPM_prc": "h2_prc_local_dt6",
+    "h2_pass_localPM_moc": "h2_moc"
+  },
+  "configs": [
+    {
+      "name": "ng_box_dt80",
+      "fluid": "ng",
+      "method": "box",
+      "dt": 80
+    },
+    {
+      "name": "ng_prc",
+      "fluid": "ng",
+      "method": "prc",
+      "dt": 30
+    },
+    {
+      "name": "ng_moc",
+      "fluid": "ng",
+      "method": "moc",
+      "dt": 13.452778555299957
+    },
+    {
+      "name": "ng_box_dt20",
+      "fluid": "ng",
+      "method": "box",
+      "dt": 20
+    },
+    {
+      "name": "ng_prc_local_dt18",
+      "fluid": "ng",
+      "method": "prc",
+      "dt": 18
+    },
+    {
+      "name": "h2_box_dt32",
+      "fluid": "h2",
+      "method": "box",
+      "dt": 32
+    },
+    {
+      "name": "h2_prc",
+      "fluid": "h2",
+      "method": "prc",
+      "dt": 9.75
+    },
+    {
+      "name": "h2_moc",
+      "fluid": "h2",
+      "method": "moc",
+      "dt": 4.582151323765369
+    },
+    {
+      "name": "h2_box_dt16",
+      "fluid": "h2",
+      "method": "box",
+      "dt": 16
+    },
+    {
+      "name": "h2_prc_local_dt6",
+      "fluid": "h2",
+      "method": "prc",
+      "dt": 6
+    }
+  ],
+  "orders": [
+    [
+      "ng_box_dt20",
+      "h2_box_dt32",
+      "h2_prc_local_dt6",
+      "ng_prc_local_dt18",
+      "ng_prc",
+      "ng_moc",
+      "h2_moc",
+      "h2_box_dt16",
+      "ng_box_dt80",
+      "h2_prc"
+    ],
+    [
+      "ng_box_dt80",
+      "ng_prc_local_dt18",
+      "h2_prc",
+      "ng_prc",
+      "h2_box_dt16",
+      "ng_moc",
+      "h2_moc",
+      "ng_box_dt20",
+      "h2_box_dt32",
+      "h2_prc_local_dt6"
+    ],
+    [
+      "ng_prc_local_dt18",
+      "h2_box_dt32",
+      "h2_box_dt16",
+      "h2_moc",
+      "h2_prc",
+      "ng_moc",
+      "ng_prc",
+      "ng_box_dt20",
+      "h2_prc_local_dt6",
+      "ng_box_dt80"
+    ],
+    [
+      "ng_moc",
+      "ng_prc_local_dt18",
+      "h2_moc",
+      "h2_prc_local_dt6",
+      "h2_box_dt16",
+      "h2_prc",
+      "ng_box_dt80",
+      "h2_box_dt32",
+      "ng_prc",
+      "ng_box_dt20"
+    ],
+    [
+      "ng_moc",
+      "h2_moc",
+      "h2_prc_local_dt6",
+      "h2_box_dt16",
+      "h2_box_dt32",
+      "ng_prc",
+      "h2_prc",
+      "ng_box_dt80",
+      "ng_box_dt20",
+      "ng_prc_local_dt18"
+    ],
+    [
+      "h2_box_dt32",
+      "h2_box_dt16",
+      "h2_prc",
+      "ng_box_dt20",
+      "h2_prc_local_dt6",
+      "ng_moc",
+      "ng_box_dt80",
+      "ng_prc",
+      "h2_moc",
+      "ng_prc_local_dt18"
+    ],
+    [
+      "ng_prc",
+      "h2_prc",
+      "h2_box_dt16",
+      "ng_prc_local_dt18",
+      "h2_box_dt32",
+      "h2_prc_local_dt6",
+      "h2_moc",
+      "ng_box_dt20",
+      "ng_box_dt80",
+      "ng_moc"
+    ],
+    [
+      "h2_box_dt32",
+      "ng_prc",
+      "ng_moc",
+      "ng_prc_local_dt18",
+      "h2_box_dt16",
+      "h2_moc",
+      "ng_box_dt80",
+      "ng_box_dt20",
+      "h2_prc_local_dt6",
+      "h2_prc"
+    ],
+    [
+      "h2_box_dt32",
+      "ng_box_dt80",
+      "ng_moc",
+      "h2_prc",
+      "ng_prc_local_dt18",
+      "h2_box_dt16",
+      "h2_prc_local_dt6",
+      "ng_prc",
+      "h2_moc",
+      "ng_box_dt20"
+    ],
+    [
+      "ng_box_dt20",
+      "h2_box_dt16",
+      "ng_prc",
+      "ng_box_dt80",
+      "ng_prc_local_dt18",
+      "h2_prc_local_dt6",
+      "h2_box_dt32",
+      "h2_moc",
+      "h2_prc",
+      "ng_moc"
+    ],
+    [
+      "ng_moc",
+      "h2_moc",
+      "ng_prc",
+      "h2_prc",
+      "h2_box_dt16",
+      "h2_box_dt32",
+      "ng_box_dt80",
+      "h2_prc_local_dt6",
+      "ng_prc_local_dt18",
+      "ng_box_dt20"
+    ],
+    [
+      "ng_box_dt80",
+      "h2_box_dt32",
+      "h2_prc",
+      "ng_moc",
+      "ng_prc_local_dt18",
+      "ng_box_dt20",
+      "h2_moc",
+      "ng_prc",
+      "h2_box_dt16",
+      "h2_prc_local_dt6"
+    ],
+    [
+      "ng_prc_local_dt18",
+      "h2_box_dt32",
+      "h2_prc_local_dt6",
+      "ng_prc",
+      "ng_box_dt20",
+      "h2_box_dt16",
+      "ng_box_dt80",
+      "h2_prc",
+      "ng_moc",
+      "h2_moc"
+    ],
+    [
+      "h2_box_dt16",
+      "ng_box_dt80",
+      "h2_box_dt32",
+      "h2_moc",
+      "h2_prc",
+      "h2_prc_local_dt6",
+      "ng_prc_local_dt18",
+      "ng_moc",
+      "ng_box_dt20",
+      "ng_prc"
+    ],
+    [
+      "h2_box_dt32",
+      "ng_moc",
+      "ng_box_dt20",
+      "ng_prc",
+      "h2_moc",
+      "ng_prc_local_dt18",
+      "ng_box_dt80",
+      "h2_prc_local_dt6",
+      "h2_prc",
+      "h2_box_dt16"
+    ],
+    [
+      "h2_box_dt32",
+      "h2_prc_local_dt6",
+      "ng_box_dt20",
+      "ng_prc_local_dt18",
+      "ng_prc",
+      "ng_box_dt80",
+      "h2_moc",
+      "h2_prc",
+      "h2_box_dt16",
+      "ng_moc"
+    ],
+    [
+      "ng_prc_local_dt18",
+      "ng_box_dt20",
+      "ng_box_dt80",
+      "h2_moc",
+      "ng_moc",
+      "ng_prc",
+      "h2_prc_local_dt6",
+      "h2_box_dt32",
+      "h2_prc",
+      "h2_box_dt16"
+    ],
+    [
+      "h2_prc_local_dt6",
+      "ng_moc",
+      "h2_box_dt32",
+      "h2_box_dt16",
+      "ng_box_dt20",
+      "h2_moc",
+      "ng_prc_local_dt18",
+      "ng_box_dt80",
+      "ng_prc",
+      "h2_prc"
+    ],
+    [
+      "h2_box_dt16",
+      "ng_prc_local_dt18",
+      "ng_box_dt20",
+      "ng_moc",
+      "h2_box_dt32",
+      "ng_box_dt80",
+      "h2_prc_local_dt6",
+      "h2_moc",
+      "ng_prc",
+      "h2_prc"
+    ],
+    [
+      "ng_prc_local_dt18",
+      "ng_box_dt20",
+      "ng_moc",
+      "h2_box_dt32",
+      "h2_moc",
+      "ng_prc",
+      "h2_prc_local_dt6",
+      "h2_prc",
+      "ng_box_dt80",
+      "h2_box_dt16"
+    ]
+  ],
+  "blocks": 20,
+  "untimed_full_run_warmups": 1,
+  "binary_sha256": "b9f27f26a3acb0a07a8bc2d3869bf7d1b41f246fd51d18106138f5adb690139e",
+  "screen_summary_sha256": "4bd41852d40dad3322b9603fba6421bd5f433f5eb8ae03230ebf7037625b1712",
+  "flags": "-O3 -DNDEBUG -std=c++17 -DEIGEN_DONT_PARALLELIZE",
+  "scope": "Same process binary per configuration; full integration including common per-pipe diagnostic/native node samples and original method checks. Setup separately recorded. Parsing/output excluded. All repeated blocks retained."
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "m": 16,
+    "steps": 640,
+    "minimum_all_steps_all_nodes_M": 17.834450591521637,
+    "maximum_all_steps_all_nodes_M": 53.781546582382646,
+    "difference_from_prior": {
+      "p_rms": 0.0,
+      "p_max": 0.0,
+      "M_rms": 0.0,
+      "M_max": 0.0
+    }
+  },
+  {
+    "m": 32,
+    "steps": 1280,
+    "minimum_all_steps_all_nodes_M": 17.836280108442814,
+    "maximum_all_steps_all_nodes_M": 53.78461641952972,
+    "difference_from_prior": {
+      "p_rms": 0.0,
+      "p_max": 0.0,
+      "M_rms": 0.0,
+      "M_max": 0.0
+    }
+  },
+  {
+    "m": 64,
+    "steps": 2560,
+    "minimum_all_steps_all_nodes_M": 17.836930218523506,
+    "maximum_all_steps_all_nodes_M": 53.7847651613684,
+    "difference_from_prior": {
+      "p_rms": 0.0,
+      "p_max": 0.0,
+      "M_rms": 0.0,
+      "M_max": 0.0
+    }
+  }
+]

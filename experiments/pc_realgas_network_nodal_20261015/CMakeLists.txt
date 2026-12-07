@@ -1,0 +1,10 @@
+cmake_minimum_required(VERSION 3.15)
+project(pc_realgas_network_nodal LANGUAGES CXX)
+find_package(Eigen3 3.3 REQUIRED NO_MODULE)
+add_executable(network_runner harness/network_runner.cpp solver/src/gas.cpp
+  solver/src/gas_properties.cpp solver/src/gas_mixture_properties.cpp solver/src/gas_composition.cpp)
+target_include_directories(network_runner PRIVATE solver/include)
+target_link_libraries(network_runner PRIVATE Eigen3::Eigen)
+target_compile_features(network_runner PRIVATE cxx_std_17)
+target_compile_definitions(network_runner PRIVATE EIGEN_DONT_PARALLELIZE)
+set_target_properties(network_runner PROPERTIES RUNTIME_OUTPUT_DIRECTORY "${CMAKE_SOURCE_DIR}/harness")

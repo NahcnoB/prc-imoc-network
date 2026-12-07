@@ -1,0 +1,197 @@
+{
+  "canonical_production_sources": [
+    {
+      "path": "ORIGINAL_SOURCE/src/gas_main.cpp",
+      "expected_sha256": "81e801e4807d6270d5978826f57ae08df0b1cca9ffefbfc349b0e3b124a1ad69",
+      "actual_sha256": "81e801e4807d6270d5978826f57ae08df0b1cca9ffefbfc349b0e3b124a1ad69",
+      "unchanged": true
+    },
+    {
+      "path": "ORIGINAL_SOURCE/src/gas_initial.cpp",
+      "expected_sha256": "2d3d0ea78be9dc787db608c6e74e4acac529957b66d52cb25c08491d216fc52f",
+      "actual_sha256": "2d3d0ea78be9dc787db608c6e74e4acac529957b66d52cb25c08491d216fc52f",
+      "unchanged": true
+    },
+    {
+      "path": "ORIGINAL_SOURCE/src/gas_mixture_properties.cpp",
+      "expected_sha256": "fe74409eeaff4d84a3f79aa1cfc3f9f97193d944fc37356309c079c9d6c57f66",
+      "actual_sha256": "fe74409eeaff4d84a3f79aa1cfc3f9f97193d944fc37356309c079c9d6c57f66",
+      "unchanged": true
+    },
+    {
+      "path": "ORIGINAL_SOURCE/src/gas_properties.cpp",
+      "expected_sha256": "99677d9ed962177fc3fdbcc6c388414a85b3b59aefc2aa7e00be8d9854742d39",
+      "actual_sha256": "99677d9ed962177fc3fdbcc6c388414a85b3b59aefc2aa7e00be8d9854742d39",
+      "unchanged": true
+    },
+    {
+      "path": "ORIGINAL_SOURCE/src/gas.cpp",
+      "expected_sha256": "4b0002663aa64b6777245654fec3eb50e743107d457ddcd5a7edd84220300d1f",
+      "actual_sha256": "4b0002663aa64b6777245654fec3eb50e743107d457ddcd5a7edd84220300d1f",
+      "unchanged": true
+    },
+    {
+      "path": "ORIGINAL_SOURCE/src/gas_io.cpp",
+      "expected_sha256": "150992bb9e4edede25f67c8d7b422b84cee583d5ce1922619ea6226aefc5b75a",
+      "actual_sha256": "150992bb9e4edede25f67c8d7b422b84cee583d5ce1922619ea6226aefc5b75a",
+      "unchanged": true
+    },
+    {
+      "path": "ORIGINAL_SOURCE/src/gas_composition.cpp",
+      "expected_sha256": "25745f40b3277b729681220ddbbb57c3220fa245d70be4fc212fcc3ed9e6b3e2",
+      "actual_sha256": "25745f40b3277b729681220ddbbb57c3220fa245d70be4fc212fcc3ed9e6b3e2",
+      "unchanged": true
+    }
+  ],
+  "frozen_PC_trial_snapshot": [
+    {
+      "bundle_path": "solver/include/v50/compact.hpp",
+      "original_path": "ARCHIVED_WORK/realgas_predictor_corrector_20261014/solver/include/v50/compact.hpp",
+      "expected_sha256": "91ad002f35fb5891695ce41fe9eb0ffa7dfd356e207b6ab423f6bd6d7c916720",
+      "actual_sha256": "91ad002f35fb5891695ce41fe9eb0ffa7dfd356e207b6ab423f6bd6d7c916720",
+      "unchanged": true
+    },
+    {
+      "bundle_path": "solver/include/v50/epanet.hpp",
+      "original_path": "ARCHIVED_WORK/realgas_predictor_corrector_20261014/solver/include/v50/epanet.hpp",
+      "expected_sha256": "8a234c7f8e007c01b5ddf7015539667d7a10ee3369ee62db21ff3176539af758",
+      "actual_sha256": "8a234c7f8e007c01b5ddf7015539667d7a10ee3369ee62db21ff3176539af758",
+      "unchanged": true
+    },
+    {
+      "bundle_path": "solver/include/v50/gas.hpp",
+      "original_path": "ARCHIVED_WORK/realgas_predictor_corrector_20261014/solver/include/v50/gas.hpp",
+      "expected_sha256": "cba238fc52d621ea9fd85ba240ae36cd770ae75e91ea4d3c1d9ee283b8a6d135",
+      "actual_sha256": "cba238fc52d621ea9fd85ba240ae36cd770ae75e91ea4d3c1d9ee283b8a6d135",
+      "unchanged": true
+    },
+    {
+      "bundle_path": "solver/include/v50/gas_composition.hpp",
+      "original_path": "ARCHIVED_WORK/realgas_predictor_corrector_20261014/solver/include/v50/gas_composition.hpp",
+      "expected_sha256": "40c380cded9cc50d0c8f456ce666cf6f8cbc2af95ab59a1e973cc025d6f75f71",
+      "actual_sha256": "40c380cded9cc50d0c8f456ce666cf6f8cbc2af95ab59a1e973cc025d6f75f71",
+      "unchanged": true
+    },
+    {
+      "bundle_path": "solver/include/v50/gas_initial.hpp",
+      "original_path": "ARCHIVED_WORK/realgas_predictor_corrector_20261014/solver/include/v50/gas_initial.hpp",
+      "expected_sha256": "0f1dedc7d17d32d5584967f9fef0c20e81cb7a1b804a6dc426b136ec394d064f",
+      "actual_sha256": "0f1dedc7d17d32d5584967f9fef0c20e81cb7a1b804a6dc426b136ec394d064f",
+      "unchanged": true
+    },
+    {
+      "bundle_path": "solver/include/v50/gas_io.hpp",
+      "original_path": "ARCHIVED_WORK/realgas_predictor_corrector_20261014/solver/include/v50/gas_io.hpp",
+      "expected_sha256": "bece8e449d3938ed4e168a09569bcb3732593ca0d8450d23b9d966c27f6a10ca",
+      "actual_sha256": "bece8e449d3938ed4e168a09569bcb3732593ca0d8450d23b9d966c27f6a10ca",
+      "unchanged": true
+    },
+    {
+      "bundle_path": "solver/include/v50/gas_mixture_properties.hpp",
+      "original_path": "ARCHIVED_WORK/realgas_predictor_corrector_20261014/solver/include/v50/gas_mixture_properties.hpp",
+      "expected_sha256": "64fbfd3584a171f4560e81398196945eede9f2082e96fe3cf1ae9d1a6d16a17c",
+      "actual_sha256": "64fbfd3584a171f4560e81398196945eede9f2082e96fe3cf1ae9d1a6d16a17c",
+      "unchanged": true
+    },
+    {
+      "bundle_path": "solver/include/v50/gas_properties.hpp",
+      "original_path": "ARCHIVED_WORK/realgas_predictor_corrector_20261014/solver/include/v50/gas_properties.hpp",
+      "expected_sha256": "14766666f54a50c4e01f82868ee91b284ca5c1fce5699b1fb371b8515db98f5c",
+      "actual_sha256": "14766666f54a50c4e01f82868ee91b284ca5c1fce5699b1fb371b8515db98f5c",
+      "unchanged": true
+    },
+    {
+      "bundle_path": "solver/include/v50/gl2.hpp",
+      "original_path": "ARCHIVED_WORK/realgas_predictor_corrector_20261014/solver/include/v50/gl2.hpp",
+      "expected_sha256": "d502a176fbc5a56d3a8e6f2465adf0444936577a1f869b49f95fe0d656bfffa5",
+      "actual_sha256": "d502a176fbc5a56d3a8e6f2465adf0444936577a1f869b49f95fe0d656bfffa5",
+      "unchanged": true
+    },
+    {
+      "bundle_path": "solver/include/v50/hydro.hpp",
+      "original_path": "ARCHIVED_WORK/realgas_predictor_corrector_20261014/solver/include/v50/hydro.hpp",
+      "expected_sha256": "fea2814ad64607edc8c85810b4ecdd80ff43aecc6928534b11773acc47c01035",
+      "actual_sha256": "fea2814ad64607edc8c85810b4ecdd80ff43aecc6928534b11773acc47c01035",
+      "unchanged": true
+    },
+    {
+      "bundle_path": "solver/include/v50/moc_network.hpp",
+      "original_path": "ARCHIVED_WORK/realgas_predictor_corrector_20261014/solver/include/v50/moc_network.hpp",
+      "expected_sha256": "a731115099eab3056bbad8eabbf2c9d341279ba53aca900e07bf8553c2e732c4",
+      "actual_sha256": "a731115099eab3056bbad8eabbf2c9d341279ba53aca900e07bf8553c2e732c4",
+      "unchanged": true
+    },
+    {
+      "bundle_path": "solver/include/v50/model.hpp",
+      "original_path": "ARCHIVED_WORK/realgas_predictor_corrector_20261014/solver/include/v50/model.hpp",
+      "expected_sha256": "bd2e06024c499890d88ccc4a3905d3c1e6de41031ecd306d5fdaef6a7b4e1379",
+      "actual_sha256": "bd2e06024c499890d88ccc4a3905d3c1e6de41031ecd306d5fdaef6a7b4e1379",
+      "unchanged": true
+    },
+    {
+      "bundle_path": "solver/include/v50/physics.hpp",
+      "original_path": "ARCHIVED_WORK/realgas_predictor_corrector_20261014/solver/include/v50/physics.hpp",
+      "expected_sha256": "3b9ee9634af1d6b7099672c045b2c306f76f0ec9c3c95d1103af1dd20f5525fd",
+      "actual_sha256": "3b9ee9634af1d6b7099672c045b2c306f76f0ec9c3c95d1103af1dd20f5525fd",
+      "unchanged": true
+    },
+    {
+      "bundle_path": "solver/include/v50/prc.hpp",
+      "original_path": "ARCHIVED_WORK/realgas_predictor_corrector_20261014/solver/include/v50/prc.hpp",
+      "expected_sha256": "4c386ede8638466b704660fb96b69391df4344064f754ab2cecae1b50788c0a5",
+      "actual_sha256": "4c386ede8638466b704660fb96b69391df4344064f754ab2cecae1b50788c0a5",
+      "unchanged": true
+    },
+    {
+      "bundle_path": "solver/include/v50/research.hpp",
+      "original_path": "ARCHIVED_WORK/realgas_predictor_corrector_20261014/solver/include/v50/research.hpp",
+      "expected_sha256": "be79b7c5daebc8fbf3fd31414ea98ae790643d8123d52af5bca278ebc2df5aa8",
+      "actual_sha256": "be79b7c5daebc8fbf3fd31414ea98ae790643d8123d52af5bca278ebc2df5aa8",
+      "unchanged": true
+    },
+    {
+      "bundle_path": "solver/include/v50/steady.hpp",
+      "original_path": "ARCHIVED_WORK/realgas_predictor_corrector_20261014/solver/include/v50/steady.hpp",
+      "expected_sha256": "96d3f91822697d60d0adc1413587aff63fec5d7f5a9b4f6e1ca925aa175d94c5",
+      "actual_sha256": "96d3f91822697d60d0adc1413587aff63fec5d7f5a9b4f6e1ca925aa175d94c5",
+      "unchanged": true
+    },
+    {
+      "bundle_path": "solver/include/v50/turbine.hpp",
+      "original_path": "ARCHIVED_WORK/realgas_predictor_corrector_20261014/solver/include/v50/turbine.hpp",
+      "expected_sha256": "f323e96b91dac80a0d1b908d64c9af01b26225ffc5c1e4121d4c16efc50527fc",
+      "actual_sha256": "f323e96b91dac80a0d1b908d64c9af01b26225ffc5c1e4121d4c16efc50527fc",
+      "unchanged": true
+    },
+    {
+      "bundle_path": "solver/src/gas.cpp",
+      "original_path": "ARCHIVED_WORK/realgas_predictor_corrector_20261014/solver/src/gas.cpp",
+      "expected_sha256": "1e6e1d0903658d1313b00d7a442d940988d38f6987fe160f1135e3ee7ed8ef71",
+      "actual_sha256": "1e6e1d0903658d1313b00d7a442d940988d38f6987fe160f1135e3ee7ed8ef71",
+      "unchanged": true
+    },
+    {
+      "bundle_path": "solver/src/gas_composition.cpp",
+      "original_path": "ARCHIVED_WORK/realgas_predictor_corrector_20261014/solver/src/gas_composition.cpp",
+      "expected_sha256": "25745f40b3277b729681220ddbbb57c3220fa245d70be4fc212fcc3ed9e6b3e2",
+      "actual_sha256": "25745f40b3277b729681220ddbbb57c3220fa245d70be4fc212fcc3ed9e6b3e2",
+      "unchanged": true
+    },
+    {
+      "bundle_path": "solver/src/gas_mixture_properties.cpp",
+      "original_path": "ARCHIVED_WORK/realgas_predictor_corrector_20261014/solver/src/gas_mixture_properties.cpp",
+      "expected_sha256": "fe74409eeaff4d84a3f79aa1cfc3f9f97193d944fc37356309c079c9d6c57f66",
+      "actual_sha256": "fe74409eeaff4d84a3f79aa1cfc3f9f97193d944fc37356309c079c9d6c57f66",
+      "unchanged": true
+    },
+    {
+      "bundle_path": "solver/src/gas_properties.cpp",
+      "original_path": "ARCHIVED_WORK/realgas_predictor_corrector_20261014/solver/src/gas_properties.cpp",
+      "expected_sha256": "99677d9ed962177fc3fdbcc6c388414a85b3b59aefc2aa7e00be8d9854742d39",
+      "actual_sha256": "99677d9ed962177fc3fdbcc6c388414a85b3b59aefc2aa7e00be8d9854742d39",
+      "unchanged": true
+    }
+  ],
+  "canonical_production_unchanged": true,
+  "trial_snapshot_matches_campaign": true
+}

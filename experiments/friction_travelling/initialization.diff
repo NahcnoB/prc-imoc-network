@@ -1,0 +1,35 @@
+--- frozen/include/v50/gas.hpp
++++ diagnostic/include/v50/gas.hpp
+@@ -48,6 +48,7 @@
+     FrictionModel friction_model=FrictionModel::Fixed;
+     double roughness=0,dynamic_viscosity=1e-5,efficiency=1; // m, Pa s, effective Darcy f/efficiency
+     std::vector<double> initial_y; // Experimental mixture path requires reaches+1 values.
++    std::vector<double> diagnostic_initial_mass_flows; // Periodic diagnostic only.
+ };
+ // Zero-volume, mass-preserving link. This prescribed ratio model has no power,
+ // fuel, speed, or thermal equation. Reverse flow is rejected unless declared.
+--- original/periodic_runner.cpp
++++ diagnostic/wave_runner.cpp
+@@ -91,6 +91,13 @@
+   auto& p=n.pipes.back();p.initial_mass_flow=std::stod(args.at("--initial-M"));
+   double ia=std::stod(args.at("--initial-amplitude"));
+   for(int j=0;j<=p.reaches;++j)p.initial_pressures[j]=p0+ia*std::sin(2*pi*j/p.reaches);
++  const double factor=args.count("--flow-wave-factor")?std::stod(args.at("--flow-wave-factor")):1.;
++  p.diagnostic_initial_mass_flows.resize(p.reaches+1);
++  const double flow_amplitude=factor*(pi*p.diameter*p.diameter/4)*ia/c0;
++  for(int j=0;j<=p.reaches;++j)p.diagnostic_initial_mass_flows[j]=p.initial_mass_flow+flow_amplitude*std::sin(2*pi*j/p.reaches);
++  p.diagnostic_initial_mass_flows.front()=p.initial_mass_flow;
++  p.diagnostic_initial_mass_flows.back()=p.initial_mass_flow;
++
+  } else if(topology=="pipe") {
+   node("B0",Kind::Pressure,true);node("B1",Kind::Pressure);
+   pipe("P0","B0","B1",1000,.5);
+@@ -158,7 +165,7 @@
+   <<"  \"elapsed_with_output_s\": "<<elapsed<<",\n"
+   <<"  \"darcy_friction\": "<<friction<<",\n"
+   <<"  \"source_terms\": \"fixed Darcy friction, gravity=false\",\n"
+-  <<"  \"boundary\": \"For periodic diagnostic, no prescribed pressure boundary: one self-loop pipe at a demand-zero common junction. Initial sine pressure and uniform mass flow are supplied by CLI. Otherwise original pressure pulse.\",\n"
++  <<"  \"boundary\": \"For periodic diagnostic, no prescribed pressure boundary: one self-loop pipe at a demand-zero common junction. Initial sine pressure and sine mass flow are supplied by CLI. Otherwise original pressure pulse.\",\n"
+   <<"  \"output\": \"All pipe grid points, including each pipe-side junction mass flow. Snapshot states are exact step endpoints without interpolation. Off-grid snapshot requests split nominal steps. Elapsed time includes output and is not a performance benchmark.\"\n}\n";
+  std::cout<<out<<" "<<fluid<<" "<<topology<<" m="<<m<<" CFL="<<cfl<<" steps="<<d.steps<<" max Mach="<<d.max_mach<<" junction residual="<<max_junction_balance<<"\n";
+  return 0;

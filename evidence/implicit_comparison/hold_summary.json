@@ -1,0 +1,65 @@
+{
+  "scope": "Post-screen diagnostic only: identical supplied continuous pressure profiles and mass flows, freeze all external boundary data/compressor ratios at initial values; no reinitialization or compensation. This is spatial initialization adjustment, not an extra pass criterion.",
+  "rows": [
+    {
+      "name": "ng_box_dt80",
+      "fluid": "ng",
+      "method": "box",
+      "dt_s": 80,
+      "duration_s": 3600,
+      "max_nodal_pressure_drift_pa": 163.28014007769525,
+      "max_observed_nodal_pressure_drift_pa": 146.62272298615426,
+      "drift_dynamic_reference_excursion_pct": 0.02286164330527087
+    },
+    {
+      "name": "ng_prc",
+      "fluid": "ng",
+      "method": "prc",
+      "dt_s": 30,
+      "duration_s": 3600,
+      "max_nodal_pressure_drift_pa": 162.91687929723412,
+      "max_observed_nodal_pressure_drift_pa": 147.4557274086401,
+      "drift_dynamic_reference_excursion_pct": 0.02299152665207232
+    },
+    {
+      "name": "ng_moc",
+      "fluid": "ng",
+      "method": "moc",
+      "dt_s": 13.452778555299957,
+      "duration_s": 3600,
+      "max_nodal_pressure_drift_pa": 488.13687892910093,
+      "max_observed_nodal_pressure_drift_pa": 438.97201342508197,
+      "drift_dynamic_reference_excursion_pct": 0.06844519994945444
+    },
+    {
+      "name": "h2_box_dt32",
+      "fluid": "h2",
+      "method": "box",
+      "dt_s": 32,
+      "duration_s": 3600,
+      "max_nodal_pressure_drift_pa": 389.49153997190297,
+      "max_observed_nodal_pressure_drift_pa": 389.49153997190297,
+      "drift_dynamic_reference_excursion_pct": 0.05083508469049471
+    },
+    {
+      "name": "h2_prc",
+      "fluid": "h2",
+      "method": "prc",
+      "dt_s": 9.75,
+      "duration_s": 3600,
+      "max_nodal_pressure_drift_pa": 390.5634244829416,
+      "max_observed_nodal_pressure_drift_pa": 390.5634244829416,
+      "drift_dynamic_reference_excursion_pct": 0.05097498333861686
+    },
+    {
+      "name": "h2_moc",
+      "fluid": "h2",
+      "method": "moc",
+      "dt_s": 4.582151323765369,
+      "duration_s": 3600,
+      "max_nodal_pressure_drift_pa": 507.0689857415855,
+      "max_observed_nodal_pressure_drift_pa": 502.3197853160091,
+      "drift_dynamic_reference_excursion_pct": 0.06556103588307083
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+[
+  {
+    "fluid": "ng",
+    "topology": "star",
+    "m": 8,
+    "cfl": 0.4,
+    "code": 0,
+    "command": [
+      "/opt/homebrew/opt/python@3.11/bin/python3.11",
+      "ARCHIVED_WORK/pc_network_accuracy_20261015/reference/reference.py",
+      "ng",
+      "star",
+      "8",
+      "--cfl",
+      "0.4"
+    ]
+  },
+  {
+    "fluid": "ng",
+    "topology": "star",
+    "m": 16,
+    "cfl": 0.4,
+    "code": 0,
+    "command": [
+      "/opt/homebrew/opt/python@3.11/bin/python3.11",
+      "ARCHIVED_WORK/pc_network_accuracy_20261015/reference/reference.py",
+      "ng",
+      "star",
+      "16",
+      "--cfl",
+      "0.4"
+    ]
+  },
+  {
+    "fluid": "ng",
+    "topology": "star",
+    "m": 32,
+    "cfl": 0.4,
+    "code": 0,
+    "command": [
+      "/opt/homebrew/opt/python@3.11/bin/python3.11",
+      "ARCHIVED_WORK/pc_network_accuracy_20261015/reference/reference.py",
+      "ng",
+      "star",
+      "32",
+      "--cfl",
+      "0.4"
+    ]
+  },
+  {
+    "fluid": "ng",
+    "topology": "star",
+    "m": 64,
+    "cfl": 0.4,
+    "code": 0,
+    "command": [
+      "/opt/homebrew/opt/python@3.11/bin/python3.11",
+      "ARCHIVED_WORK/pc_network_accuracy_20261015/reference/reference.py",
+      "ng",
+      "star",
+      "64",
+      "--cfl",
+      "0.4"
+    ]
+  },
+  {
+    "fluid": "ng",
+    "topology": "loop",
+    "m": 8,
+    "cfl": 0.4,
+    "code": 0,
+    "command": [
+      "/opt/homebrew/opt/python@3.11/bin/python3.11",
+      "ARCHIVED_WORK/pc_network_accuracy_20261015/reference/reference.py",
+      "ng",
+      "loop",
+      "8",
+      "--cfl",
+      "0.4"
+    ]
+  },
+  {
+    "fluid": "ng",
+    "topology": "loop",
+    "m": 16,
+    "cfl": 0.4,
+    "code": 0,
+    "command": [
+      "/opt/homebrew/opt/python@3.11/bin/python3.11",
+      "ARCHIVED_WORK/pc_network_accuracy_20261015/reference/reference.py",
+      "ng",
+      "loop",
+      "16",
+      "--cfl",
+      "0.4"
+    ]
+  },
+  {
+    "fluid": "ng",
+    "topology": "loop",
+    "m": 32,
+    "cfl": 0.4,
+    "code": 0,
+    "command": [
+      "/opt/homebrew/opt/python@3.11/bin/python3.11",
+      "ARCHIVED_WORK/pc_network_accuracy_20261015/reference/reference.py",
+      "ng",
+      "loop",
+      "32",
+      "--cfl",
+      "0.4"
+    ]
+  },
+  {
+    "fluid": "ng",
+    "topology": "loop",
+    "m": 64,
+    "cfl": 0.4,
+    "code": 0,
+    "command": [
+      "/opt/homebrew/opt/python@3.11/bin/python3.11",
+      "ARCHIVED_WORK/pc_network_accuracy_20261015/reference/reference.py",
+      "ng",
+      "loop",
+      "64",
+      "--cfl",
+      "0.4"
+    ]
+  },
+  {
+    "fluid": "h2",
+    "topology": "star",
+    "m": 8,
+    "cfl": 0.4,
+    "code": 0,
+    "command": [
+      "/opt/homebrew/opt/python@3.11/bin/python3.11",
+      "ARCHIVED_WORK/pc_network_accuracy_20261015/reference/reference.py",
+      "h2",
+      "star",
+      "8",
+      "--cfl",
+      "0.4"
+    ]
+  },
+  {
+    "fluid": "h2",
+    "topology": "star",
+    "m": 16,
+    "cfl": 0.4,
+    "code": 0,
+    "command": [
+      "/opt/homebrew/opt/python@3.11/bin/python3.11",
+      "ARCHIVED_WORK/pc_network_accuracy_20261015/reference/reference.py",
+      "h2",
+      "star",
+      "16",
+      "--cfl",
+      "0.4"
+    ]
+  },
+  {
+    "fluid": "h2",
+    "topology": "star",
+    "m": 32,
+    "cfl": 0.4,
+    "code": 0,
+    "command": [
+      "/opt/homebrew/opt/python@3.11/bin/python3.11",
+      "ARCHIVED_WORK/pc_network_accuracy_20261015/reference/reference.py",
+      "h2",
+      "star",
+      "32",
+      "--cfl",
+      "0.4"
+    ]
+  },
+  {
+    "fluid": "h2",
+    "topology": "star",
+    "m": 64,
+    "cfl": 0.4,
+    "code": 0,
+    "command": [
+      "/opt/homebrew/opt/python@3.11/bin/python3.11",
+      "ARCHIVED_WORK/pc_network_accuracy_20261015/reference/reference.py",
+      "h2",
+      "star",
+      "64",
+      "--cfl",
+      "0.4"
+    ]
+  },
+  {
+    "fluid": "h2",
+    "topology": "loop",
+    "m": 8,
+    "cfl": 0.4,
+    "code": 0,
+    "command": [
+      "/opt/homebrew/opt/python@3.11/bin/python3.11",
+      "ARCHIVED_WORK/pc_network_accuracy_20261015/reference/reference.py",
+      "h2",
+      "loop",
+      "8",
+      "--cfl",
+      "0.4"
+    ]
+  },
+  {
+    "fluid": "h2",
+    "topology": "loop",
+    "m": 16,
+    "cfl": 0.4,
+    "code": 0,
+    "command": [
+      "/opt/homebrew/opt/python@3.11/bin/python3.11",
+      "ARCHIVED_WORK/pc_network_accuracy_20261015/reference/reference.py",
+      "h2",
+      "loop",
+      "16",
+      "--cfl",
+      "0.4"
+    ]
+  },
+  {
+    "fluid": "h2",
+    "topology": "loop",
+    "m": 32,
+    "cfl": 0.4,
+    "code": 0,
+    "command": [
+      "/opt/homebrew/opt/python@3.11/bin/python3.11",
+      "ARCHIVED_WORK/pc_network_accuracy_20261015/reference/reference.py",
+      "h2",
+      "loop",
+      "32",
+      "--cfl",
+      "0.4"
+    ]
+  },
+  {
+    "fluid": "h2",
+    "topology": "loop",
+    "m": 64,
+    "cfl": 0.4,
+    "code": 0,
+    "command": [
+      "/opt/homebrew/opt/python@3.11/bin/python3.11",
+      "ARCHIVED_WORK/pc_network_accuracy_20261015/reference/reference.py",
+      "h2",
+      "loop",
+      "64",
+      "--cfl",
+      "0.4"
+    ]
+  }
+]

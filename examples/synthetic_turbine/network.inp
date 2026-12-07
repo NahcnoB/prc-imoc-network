@@ -1,0 +1,21 @@
+[TITLE]
+Synthetic generating turbine initialization, not a physical plant
+T-equivalent is an explicitly designated steady loss surrogate, not a real pipe
+[JUNCTIONS]
+T-up 0 0
+T-down 0 0
+[RESERVOIRS]
+R-upper 400
+R-lower 300
+[PIPES]
+P-upper R-upper T-up 1000 1000 0.1 0 OPEN
+T-equivalent T-up T-down 10000 600 0.1 0 OPEN
+P-lower T-down R-lower 200 1000 0.1 0 OPEN
+[OPTIONS]
+UNITS LPS
+HEADLOSS D-W
+ACCURACY 0.00000001
+TRIALS 200
+[TIMES]
+DURATION 0
+[END]

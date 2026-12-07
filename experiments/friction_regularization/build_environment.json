@@ -1,0 +1,12 @@
+{
+  "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)\nTarget: arm64-apple-darwin25.6.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin\n",
+  "python_analysis": "/usr/bin/python3 (NumPy 1.26.4, Matplotlib 3.9.1)",
+  "flags": [
+    "-O3",
+    "-DNDEBUG",
+    "-std=c++17",
+    "-DEIGEN_DONT_PARALLELIZE",
+    "-DSMOOTH_DARCY_EPS=0 or 25"
+  ],
+  "scope": "accuracy only, no performance claims"
+}

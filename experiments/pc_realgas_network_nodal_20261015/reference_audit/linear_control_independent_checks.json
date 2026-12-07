@@ -1,0 +1,12 @@
+{
+  "star": {
+    "max_exact_common_p_mismatch": 1.862645149230957e-09,
+    "max_exact_junction_mass_residual": 2.8421709430404007e-13,
+    "max_exact_pressure_boundary_mismatch": 9.313225746154785e-10
+  },
+  "loop": {
+    "max_exact_common_p_mismatch": 1.862645149230957e-09,
+    "max_exact_junction_mass_residual": 5.115907697472721e-13,
+    "max_exact_pressure_boundary_mismatch": 9.313225746154785e-10
+  }
+}

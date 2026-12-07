@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "friction_recomputed_from_raw": true,
+  "sourcefree_curves_from_frozen_summary": true,
+  "artifacts": {
+    "final_results.json": {
+      "byte_identical_to_final_artifact": true,
+      "sha256": "41e500b2fc5af6c642addc950152f6caa415de8898197b8ef59f2f15ee729d3f"
+    },
+    "orders_rows.tex": {
+      "byte_identical_to_final_artifact": true,
+      "sha256": "0445d3dcdb24f72b355718d1e6aab8ba251f7d3a4eaa2c04e79e47c88e4c7ce9"
+    },
+    "artwork/plot_data.json": {
+      "byte_identical_to_final_artifact": true,
+      "sha256": "31ba67132976697882a0395d2258f9f3b9ef5493ec3e15b74ec1efd64960c1d8"
+    }
+  }
+}

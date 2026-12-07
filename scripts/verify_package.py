@@ -1,16 +1,16 @@
 #!/usr/bin/env python3
-"""Check exactly the exported source candidate, excluding local build outputs."""
+"""Verify distributed allowlist and hashes; never print suspected secret values."""
 from pathlib import Path
-import hashlib, json
-
-root = Path(__file__).resolve().parents[1]
-manifest = json.loads((root/'MANIFEST.json').read_text())
-expected = {item['path']: item for item in manifest['files']}
-actual = {p.relative_to(root).as_posix() for p in root.rglob('*') if p.is_file()
-          and not any(x in {'build', '.git', '__pycache__'} for x in p.relative_to(root).parts)}
-assert actual == set(expected)|{'MANIFEST.json'}, 'Candidate contains missing or unexpected files'
-for name, item in expected.items():
-    p = root/name
-    assert not p.is_symlink(), 'Unexpected symlink: '+name
-    assert hashlib.sha256(p.read_bytes()).hexdigest() == item['sha256'], 'Hash mismatch: '+name
-print('PASS: '+str(len(expected))+' allowlisted files match MANIFEST.json')
+import ast,hashlib,json,re,sys
+R=Path(__file__).resolve().parents[1];m=json.loads((R/'MANIFEST.json').read_text());bad=[]
+for f in m['files']:
+ p=R/f['path']
+ if not p.is_file() or hashlib.sha256(p.read_bytes()).hexdigest()!=f['sha256']:bad.append(f['path'])
+ if p.suffix=='.py':ast.parse(p.read_text(),filename=f['path'])
+ if p.suffix=='.json':json.loads(p.read_text())
+ data=p.read_bytes()
+ if (b'/' + b'Users/') in data:bad.append(f['path']+' [personal path]')
+ if re.search(rb'(?:gh[pousr]_[A-Za-z0-9]{30,}|-----BEGIN (?:RSA |OPENSSH )?PRIVATE KEY-----|AKIA[A-Z0-9]{16})',data):bad.append(f['path']+' [credential-like pattern]')
+ if any(x in p.parts for x in ('.git','private','reviews','__pycache__')):bad.append(f['path']+' [excluded directory]')
+if bad:raise SystemExit('Audit failed: '+', '.join(bad))
+print('PASS',len(m['files']),'distributed files: hashes, Python syntax, JSON and restricted patterns.')

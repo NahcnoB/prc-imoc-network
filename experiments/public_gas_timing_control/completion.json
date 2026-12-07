@@ -1,0 +1,8 @@
+{
+  "completed_utc": "2026-12-07T10:23:40.329869+00:00",
+  "measured_runs": 180,
+  "warmups": 6,
+  "all_output_histories_byte_identical": true,
+  "binary_sha256": "53478029c373285493b2fbba8dd6b90011a575ce29b10930420b31cc982394ce",
+  "total_session_seconds_not_the_integration_metric": 69.67610096931458
+}

@@ -1,0 +1,35 @@
+{
+  "scope": "Diagnostic rerun only; kg/s absolute and relative tolerances reduced100-fold for all methods; BE pressure/continuity tolerance also reduced100-fold to1e-7Pa. No timing claims or new candidate selection.",
+  "rows": [
+    {
+      "name": "ng_box_dt80",
+      "max_pressure_difference_pa": 1.2566335499286652e-05,
+      "rms_pressure_difference_pa": 2.9906285221125297e-06
+    },
+    {
+      "name": "ng_prc",
+      "max_pressure_difference_pa": 8.838251233100891e-06,
+      "rms_pressure_difference_pa": 7.720178255984916e-07
+    },
+    {
+      "name": "ng_moc",
+      "max_pressure_difference_pa": 1.191161572933197e-05,
+      "rms_pressure_difference_pa": 1.904667626820926e-06
+    },
+    {
+      "name": "h2_box_dt32",
+      "max_pressure_difference_pa": 1.8481165170669556e-05,
+      "rms_pressure_difference_pa": 3.547906997772965e-06
+    },
+    {
+      "name": "h2_prc",
+      "max_pressure_difference_pa": 1.4438759535551071e-05,
+      "rms_pressure_difference_pa": 1.3949162472234815e-06
+    },
+    {
+      "name": "h2_moc",
+      "max_pressure_difference_pa": 3.859028220176697e-05,
+      "rms_pressure_difference_pa": 6.130112843317538e-06
+    }
+  ]
+}

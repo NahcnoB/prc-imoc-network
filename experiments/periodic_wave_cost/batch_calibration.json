@@ -1,0 +1,1202 @@
+[
+  {
+    "tag": "FrozenFoot_N64_s32",
+    "batch": 74,
+    "warmup": {
+      "mode": "FrozenFoot",
+      "N": 64,
+      "steps": 32,
+      "batch": 1,
+      "integration_seconds_sum": 0.003120417,
+      "integration_seconds_per_run": 0.003120417,
+      "checksum": 5287040328.065598,
+      "accuracy_mode_with_full_grid_capture": false
+    },
+    "calibration": {
+      "mode": "FrozenFoot",
+      "N": 64,
+      "steps": 32,
+      "batch": 74,
+      "integration_seconds_sum": 0.20002687600000002,
+      "integration_seconds_per_run": 0.002703065891891892,
+      "checksum": 391240984276.8549,
+      "accuracy_mode_with_full_grid_capture": false
+    }
+  },
+  {
+    "tag": "FrozenFoot_N64_s16",
+    "batch": 150,
+    "warmup": {
+      "mode": "FrozenFoot",
+      "N": 64,
+      "steps": 16,
+      "batch": 1,
+      "integration_seconds_sum": 0.001533542,
+      "integration_seconds_per_run": 0.001533542,
+      "checksum": 2723710527.897803,
+      "accuracy_mode_with_full_grid_capture": false
+    },
+    "calibration": {
+      "mode": "FrozenFoot",
+      "N": 64,
+      "steps": 16,
+      "batch": 150,
+      "integration_seconds_sum": 0.21248249800000002,
+      "integration_seconds_per_run": 0.0014165499866666668,
+      "checksum": 408556579184.6712,
+      "accuracy_mode_with_full_grid_capture": false
+    }
+  },
+  {
+    "tag": "SharedCellMidpoint_N64_s32",
+    "batch": 19,
+    "warmup": {
+      "mode": "SharedCellMidpoint",
+      "N": 64,
+      "steps": 32,
+      "batch": 1,
+      "integration_seconds_sum": 0.012592125,
+      "integration_seconds_per_run": 0.012592125,
+      "checksum": 5286879459.779589,
+      "accuracy_mode_with_full_grid_capture": false
+    },
+    "calibration": {
+      "mode": "SharedCellMidpoint",
+      "N": 64,
+      "steps": 32,
+      "batch": 19,
+      "integration_seconds_sum": 0.22766329300000004,
+      "integration_seconds_per_run": 0.01198227857894737,
+      "checksum": 100450709735.81216,
+      "accuracy_mode_with_full_grid_capture": false
+    }
+  },
+  {
+    "tag": "SharedCellMidpoint_N64_s16",
+    "batch": 35,
+    "warmup": {
+      "mode": "SharedCellMidpoint",
+      "N": 64,
+      "steps": 16,
+      "batch": 1,
+      "integration_seconds_sum": 0.006614875,
+      "integration_seconds_per_run": 0.006614875,
+      "checksum": 2723541896.0336595,
+      "accuracy_mode_with_full_grid_capture": false
+    },
+    "calibration": {
+      "mode": "SharedCellMidpoint",
+      "N": 64,
+      "steps": 16,
+      "batch": 35,
+      "integration_seconds_sum": 0.22960416499999994,
+      "integration_seconds_per_run": 0.006560118999999999,
+      "checksum": 95323966361.17812,
+      "accuracy_mode_with_full_grid_capture": false
+    }
+  },
+  {
+    "tag": "SharedCellPredictorCorrector_N64_s32",
+    "batch": 43,
+    "warmup": {
+      "mode": "SharedCellPredictorCorrector",
+      "N": 64,
+      "steps": 32,
+      "batch": 1,
+      "integration_seconds_sum": 0.005450667,
+      "integration_seconds_per_run": 0.005450667,
+      "checksum": 5286879450.046561,
+      "accuracy_mode_with_full_grid_capture": false
+    },
+    "calibration": {
+      "mode": "SharedCellPredictorCorrector",
+      "N": 64,
+      "steps": 32,
+      "batch": 43,
+      "integration_seconds_sum": 0.22980308399999996,
+      "integration_seconds_per_run": 0.00534425776744186,
+      "checksum": 227335816352.0022,
+      "accuracy_mode_with_full_grid_capture": false
+    }
+  },
+  {
+    "tag": "SharedCellPredictorCorrector_N64_s16",
+    "batch": 77,
+    "warmup": {
+      "mode": "SharedCellPredictorCorrector",
+      "N": 64,
+      "steps": 16,
+      "batch": 1,
+      "integration_seconds_sum": 0.003017334,
+      "integration_seconds_per_run": 0.003017334,
+      "checksum": 2723541875.6465173,
+      "accuracy_mode_with_full_grid_capture": false
+    },
+    "calibration": {
+      "mode": "SharedCellPredictorCorrector",
+      "N": 64,
+      "steps": 16,
+      "batch": 77,
+      "integration_seconds_sum": 0.21034013200000004,
+      "integration_seconds_per_run": 0.0027316900259740265,
+      "checksum": 209712724424.7817,
+      "accuracy_mode_with_full_grid_capture": false
+    }
+  },
+  {
+    "tag": "FrozenFoot_N128_s64",
+    "batch": 22,
+    "warmup": {
+      "mode": "FrozenFoot",
+      "N": 128,
+      "steps": 64,
+      "batch": 1,
+      "integration_seconds_sum": 0.010497875,
+      "integration_seconds_per_run": 0.010497875,
+      "checksum": 10413725933.717571,
+      "accuracy_mode_with_full_grid_capture": false
+    },
+    "calibration": {
+      "mode": "FrozenFoot",
+      "N": 128,
+      "steps": 64,
+      "batch": 22,
+      "integration_seconds_sum": 0.22489274599999998,
+      "integration_seconds_per_run": 0.010222397545454544,
+      "checksum": 229101970541.7865,
+      "accuracy_mode_with_full_grid_capture": false
+    }
+  },
+  {
+    "tag": "FrozenFoot_N128_s32",
+    "batch": 43,
+    "warmup": {
+      "mode": "FrozenFoot",
+      "N": 128,
+      "steps": 32,
+      "batch": 1,
+      "integration_seconds_sum": 0.005416292,
+      "integration_seconds_per_run": 0.005416292,
+      "checksum": 5287048758.715582,
+      "accuracy_mode_with_full_grid_capture": false
+    },
+    "calibration": {
+      "mode": "FrozenFoot",
+      "N": 128,
+      "steps": 32,
+      "batch": 43,
+      "integration_seconds_sum": 0.22861587600000002,
+      "integration_seconds_per_run": 0.005316648279069768,
+      "checksum": 227343096624.76987,
+      "accuracy_mode_with_full_grid_capture": false
+    }
+  },
+  {
+    "tag": "FrozenFoot_N128_s16",
+    "batch": 83,
+    "warmup": {
+      "mode": "FrozenFoot",
+      "N": 128,
+      "steps": 16,
+      "batch": 1,
+      "integration_seconds_sum": 0.002801834,
+      "integration_seconds_per_run": 0.002801834,
+      "checksum": 2723714909.9228206,
+      "accuracy_mode_with_full_grid_capture": false
+    },
+    "calibration": {
+      "mode": "FrozenFoot",
+      "N": 128,
+      "steps": 16,
+      "batch": 83,
+      "integration_seconds_sum": 0.22495674300000004,
+      "integration_seconds_per_run": 0.0027103222048192777,
+      "checksum": 226068337523.59412,
+      "accuracy_mode_with_full_grid_capture": false
+    }
+  },
+  {
+    "tag": "SharedCellMidpoint_N128_s64",
+    "batch": 6,
+    "warmup": {
+      "mode": "SharedCellMidpoint",
+      "N": 128,
+      "steps": 64,
+      "batch": 1,
+      "integration_seconds_sum": 0.0390635,
+      "integration_seconds_per_run": 0.0390635,
+      "checksum": 10413569040.696186,
+      "accuracy_mode_with_full_grid_capture": false
+    },
+    "calibration": {
+      "mode": "SharedCellMidpoint",
+      "N": 128,
+      "steps": 64,
+      "batch": 6,
+      "integration_seconds_sum": 0.23327587600000002,
+      "integration_seconds_per_run": 0.03887931266666667,
+      "checksum": 62481414244.17711,
+      "accuracy_mode_with_full_grid_capture": false
+    }
+  },
+  {
+    "tag": "SharedCellMidpoint_N128_s32",
+    "batch": 11,
+    "warmup": {
+      "mode": "SharedCellMidpoint",
+      "N": 128,
+      "steps": 32,
+      "batch": 1,
+      "integration_seconds_sum": 0.022705625,
+      "integration_seconds_per_run": 0.022705625,
+      "checksum": 5286887887.66279,
+      "accuracy_mode_with_full_grid_capture": false
+    },
+    "calibration": {
+      "mode": "SharedCellMidpoint",
+      "N": 128,
+      "steps": 32,
+      "batch": 11,
+      "integration_seconds_sum": 0.244045248,
+      "integration_seconds_per_run": 0.022185931636363634,
+      "checksum": 58155766764.29068,
+      "accuracy_mode_with_full_grid_capture": false
+    }
+  },
+  {
+    "tag": "SharedCellMidpoint_N128_s16",
+    "batch": 19,
+    "warmup": {
+      "mode": "SharedCellMidpoint",
+      "N": 128,
+      "steps": 16,
+      "batch": 1,
+      "integration_seconds_sum": 0.0123095,
+      "integration_seconds_per_run": 0.0123095,
+      "checksum": 2723546300.6205945,
+      "accuracy_mode_with_full_grid_capture": false
+    },
+    "calibration": {
+      "mode": "SharedCellMidpoint",
+      "N": 128,
+      "steps": 16,
+      "batch": 19,
+      "integration_seconds_sum": 0.23081520700000002,
+      "integration_seconds_per_run": 0.012148168789473685,
+      "checksum": 51747379711.79131,
+      "accuracy_mode_with_full_grid_capture": false
+    }
+  },
+  {
+    "tag": "SharedCellPredictorCorrector_N128_s64",
+    "batch": 12,
+    "warmup": {
+      "mode": "SharedCellPredictorCorrector",
+      "N": 128,
+      "steps": 64,
+      "batch": 1,
+      "integration_seconds_sum": 0.020226708,
+      "integration_seconds_per_run": 0.020226708,
+      "checksum": 10413569035.93305,
+      "accuracy_mode_with_full_grid_capture": false
+    },
+    "calibration": {
+      "mode": "SharedCellPredictorCorrector",
+      "N": 128,
+      "steps": 64,
+      "batch": 12,
+      "integration_seconds_sum": 0.236605583,
+      "integration_seconds_per_run": 0.01971713191666667,
+      "checksum": 124962828431.19658,
+      "accuracy_mode_with_full_grid_capture": false
+    }
+  },
+  {
+    "tag": "SharedCellPredictorCorrector_N128_s32",
+    "batch": 23,
+    "warmup": {
+      "mode": "SharedCellPredictorCorrector",
+      "N": 128,
+      "steps": 32,
+      "batch": 1,
+      "integration_seconds_sum": 0.010142333,
+      "integration_seconds_per_run": 0.010142333,
+      "checksum": 5286887877.899476,
+      "accuracy_mode_with_full_grid_capture": false
+    },
+    "calibration": {
+      "mode": "SharedCellPredictorCorrector",
+      "N": 128,
+      "steps": 32,
+      "batch": 23,
+      "integration_seconds_sum": 0.23036971000000003,
+      "integration_seconds_per_run": 0.010016074347826089,
+      "checksum": 121598421191.68794,
+      "accuracy_mode_with_full_grid_capture": false
+    }
+  },
+  {
+    "tag": "SharedCellPredictorCorrector_N128_s16",
+    "batch": 44,
+    "warmup": {
+      "mode": "SharedCellPredictorCorrector",
+      "N": 128,
+      "steps": 16,
+      "batch": 1,
+      "integration_seconds_sum": 0.005248667,
+      "integration_seconds_per_run": 0.005248667,
+      "checksum": 2723546280.1675653,
+      "accuracy_mode_with_full_grid_capture": false
+    },
+    "calibration": {
+      "mode": "SharedCellPredictorCorrector",
+      "N": 128,
+      "steps": 16,
+      "batch": 44,
+      "integration_seconds_sum": 0.22879433300000007,
+      "integration_seconds_per_run": 0.005199871204545456,
+      "checksum": 119836036327.37299,
+      "accuracy_mode_with_full_grid_capture": false
+    }
+  },
+  {
+    "tag": "MOC_N128_s34",
+    "batch": 53,
+    "warmup": {
+      "mode": "MOC",
+      "N": 128,
+      "steps": 34,
+      "batch": 1,
+      "integration_seconds_sum": 0.004373541,
+      "integration_seconds_per_run": 0.004373541,
+      "checksum": 5607275540.215466,
+      "accuracy_mode_with_full_grid_capture": false
+    },
+    "calibration": {
+      "mode": "MOC",
+      "N": 128,
+      "steps": 34,
+      "batch": 53,
+      "integration_seconds_sum": 0.23482883200000002,
+      "integration_seconds_per_run": 0.004430732679245283,
+      "checksum": 297185603631.41943,
+      "accuracy_mode_with_full_grid_capture": false
+    }
+  },
+  {
+    "tag": "FrozenFoot_N256_s128",
+    "batch": 6,
+    "warmup": {
+      "mode": "FrozenFoot",
+      "N": 256,
+      "steps": 128,
+      "batch": 1,
+      "integration_seconds_sum": 0.0399885,
+      "integration_seconds_per_run": 0.0399885,
+      "checksum": 20667093368.707775,
+      "accuracy_mode_with_full_grid_capture": false
+    },
+    "calibration": {
+      "mode": "FrozenFoot",
+      "N": 256,
+      "steps": 128,
+      "batch": 6,
+      "integration_seconds_sum": 0.241656959,
+      "integration_seconds_per_run": 0.04027615983333333,
+      "checksum": 124002560212.24666,
+      "accuracy_mode_with_full_grid_capture": false
+    }
+  },
+  {
+    "tag": "FrozenFoot_N256_s64",
+    "batch": 12,
+    "warmup": {
+      "mode": "FrozenFoot",
+      "N": 256,
+      "steps": 64,
+      "batch": 1,
+      "integration_seconds_sum": 0.019968208,
+      "integration_seconds_per_run": 0.019968208,
+      "checksum": 10413730073.290754,
+      "accuracy_mode_with_full_grid_capture": false
+    },
+    "calibration": {
+      "mode": "FrozenFoot",
+      "N": 256,
+      "steps": 64,
+      "batch": 12,
+      "integration_seconds_sum": 0.24482004300000001,
+      "integration_seconds_per_run": 0.02040167025,
+      "checksum": 124964760879.48906,
+      "accuracy_mode_with_full_grid_capture": false
+    }
+  },
+  {
+    "tag": "FrozenFoot_N256_s32",
+    "batch": 22,
+    "warmup": {
+      "mode": "FrozenFoot",
+      "N": 256,
+      "steps": 32,
+      "batch": 1,
+      "integration_seconds_sum": 0.0106465,
+      "integration_seconds_per_run": 0.0106465,
+      "checksum": 5287050865.059207,
+      "accuracy_mode_with_full_grid_capture": false
+    },
+    "calibration": {
+      "mode": "FrozenFoot",
+      "N": 256,
+      "steps": 32,
+      "batch": 22,
+      "integration_seconds_sum": 0.23300250299999992,
+      "integration_seconds_per_run": 0.01059102286363636,
+      "checksum": 116315119031.30252,
+      "accuracy_mode_with_full_grid_capture": false
+    }
+  },
+  {
+    "tag": "FrozenFoot_N256_s16",
+    "batch": 41,
+    "warmup": {
+      "mode": "FrozenFoot",
+      "N": 256,
+      "steps": 16,
+      "batch": 1,
+      "integration_seconds_sum": 0.005744375,
+      "integration_seconds_per_run": 0.005744375,
+      "checksum": 2723716005.319265,
+      "accuracy_mode_with_full_grid_capture": false
+    },
+    "calibration": {
+      "mode": "FrozenFoot",
+      "N": 256,
+      "steps": 16,
+      "batch": 41,
+      "integration_seconds_sum": 0.22387425600000008,
+      "integration_seconds_per_run": 0.005460347707317075,
+      "checksum": 111672356218.0898,
+      "accuracy_mode_with_full_grid_capture": false
+    }
+  },
+  {
+    "tag": "SharedCellMidpoint_N256_s128",
+    "batch": 2,
+    "warmup": {
+      "mode": "SharedCellMidpoint",
+      "N": 256,
+      "steps": 128,
+      "batch": 1,
+      "integration_seconds_sum": 0.152961166,
+      "integration_seconds_per_run": 0.152961166,
+      "checksum": 20666938474.692417,
+      "accuracy_mode_with_full_grid_capture": false
+    },
+    "calibration": {
+      "mode": "SharedCellMidpoint",
+      "N": 256,
+      "steps": 128,
+      "batch": 2,
+      "integration_seconds_sum": 0.303665293,
+      "integration_seconds_per_run": 0.1518326465,
+      "checksum": 41333876949.384834,
+      "accuracy_mode_with_full_grid_capture": false
+    }
+  },
+  {
+    "tag": "SharedCellMidpoint_N256_s64",
+    "batch": 3,
+    "warmup": {
+      "mode": "SharedCellMidpoint",
+      "N": 256,
+      "steps": 64,
+      "batch": 1,
+      "integration_seconds_sum": 0.076815584,
+      "integration_seconds_per_run": 0.076815584,
+      "checksum": 10413573160.000006,
+      "accuracy_mode_with_full_grid_capture": false
+    },
+    "calibration": {
+      "mode": "SharedCellMidpoint",
+      "N": 256,
+      "steps": 64,
+      "batch": 3,
+      "integration_seconds_sum": 0.23383075,
+      "integration_seconds_per_run": 0.07794358333333333,
+      "checksum": 31240719480.000015,
+      "accuracy_mode_with_full_grid_capture": false
+    }
+  },
+  {
+    "tag": "SharedCellMidpoint_N256_s32",
+    "batch": 6,
+    "warmup": {
+      "mode": "SharedCellMidpoint",
+      "N": 256,
+      "steps": 32,
+      "batch": 1,
+      "integration_seconds_sum": 0.044398583,
+      "integration_seconds_per_run": 0.044398583,
+      "checksum": 5286889994.747877,
+      "accuracy_mode_with_full_grid_capture": false
+    },
+    "calibration": {
+      "mode": "SharedCellMidpoint",
+      "N": 256,
+      "steps": 32,
+      "batch": 6,
+      "integration_seconds_sum": 0.264475706,
+      "integration_seconds_per_run": 0.04407928433333333,
+      "checksum": 31721339968.487267,
+      "accuracy_mode_with_full_grid_capture": false
+    }
+  },
+  {
+    "tag": "SharedCellMidpoint_N256_s16",
+    "batch": 10,
+    "warmup": {
+      "mode": "SharedCellMidpoint",
+      "N": 256,
+      "steps": 16,
+      "batch": 1,
+      "integration_seconds_sum": 0.02401925,
+      "integration_seconds_per_run": 0.02401925,
+      "checksum": 2723547401.818883,
+      "accuracy_mode_with_full_grid_capture": false
+    },
+    "calibration": {
+      "mode": "SharedCellMidpoint",
+      "N": 256,
+      "steps": 16,
+      "batch": 10,
+      "integration_seconds_sum": 0.236635207,
+      "integration_seconds_per_run": 0.0236635207,
+      "checksum": 27235474018.188824,
+      "accuracy_mode_with_full_grid_capture": false
+    }
+  },
+  {
+    "tag": "SharedCellPredictorCorrector_N256_s128",
+    "batch": 3,
+    "warmup": {
+      "mode": "SharedCellPredictorCorrector",
+      "N": 256,
+      "steps": 128,
+      "batch": 1,
+      "integration_seconds_sum": 0.077224292,
+      "integration_seconds_per_run": 0.077224292,
+      "checksum": 20666938472.339,
+      "accuracy_mode_with_full_grid_capture": false
+    },
+    "calibration": {
+      "mode": "SharedCellPredictorCorrector",
+      "N": 256,
+      "steps": 128,
+      "batch": 3,
+      "integration_seconds_sum": 0.23066395899999997,
+      "integration_seconds_per_run": 0.07688798633333332,
+      "checksum": 62000815417.017,
+      "accuracy_mode_with_full_grid_capture": false
+    }
+  },
+  {
+    "tag": "SharedCellPredictorCorrector_N256_s64",
+    "batch": 6,
+    "warmup": {
+      "mode": "SharedCellPredictorCorrector",
+      "N": 256,
+      "steps": 64,
+      "batch": 1,
+      "integration_seconds_sum": 0.039072667,
+      "integration_seconds_per_run": 0.039072667,
+      "checksum": 10413573155.23358,
+      "accuracy_mode_with_full_grid_capture": false
+    },
+    "calibration": {
+      "mode": "SharedCellPredictorCorrector",
+      "N": 256,
+      "steps": 64,
+      "batch": 6,
+      "integration_seconds_sum": 0.23594666799999997,
+      "integration_seconds_per_run": 0.03932444466666666,
+      "checksum": 62481438931.40148,
+      "accuracy_mode_with_full_grid_capture": false
+    }
+  },
+  {
+    "tag": "SharedCellPredictorCorrector_N256_s32",
+    "batch": 12,
+    "warmup": {
+      "mode": "SharedCellPredictorCorrector",
+      "N": 256,
+      "steps": 32,
+      "batch": 1,
+      "integration_seconds_sum": 0.019657417,
+      "integration_seconds_per_run": 0.019657417,
+      "checksum": 5286889984.978165,
+      "accuracy_mode_with_full_grid_capture": false
+    },
+    "calibration": {
+      "mode": "SharedCellPredictorCorrector",
+      "N": 256,
+      "steps": 32,
+      "batch": 12,
+      "integration_seconds_sum": 0.23828996000000002,
+      "integration_seconds_per_run": 0.01985749666666667,
+      "checksum": 63442679819.737976,
+      "accuracy_mode_with_full_grid_capture": false
+    }
+  },
+  {
+    "tag": "SharedCellPredictorCorrector_N256_s16",
+    "batch": 23,
+    "warmup": {
+      "mode": "SharedCellPredictorCorrector",
+      "N": 256,
+      "steps": 16,
+      "batch": 1,
+      "integration_seconds_sum": 0.010326917,
+      "integration_seconds_per_run": 0.010326917,
+      "checksum": 2723547381.353587,
+      "accuracy_mode_with_full_grid_capture": false
+    },
+    "calibration": {
+      "mode": "SharedCellPredictorCorrector",
+      "N": 256,
+      "steps": 16,
+      "batch": 23,
+      "integration_seconds_sum": 0.23352441700000004,
+      "integration_seconds_per_run": 0.010153235521739133,
+      "checksum": 62641589771.132484,
+      "accuracy_mode_with_full_grid_capture": false
+    }
+  },
+  {
+    "tag": "MOC_N256_s81",
+    "batch": 12,
+    "warmup": {
+      "mode": "MOC",
+      "N": 256,
+      "steps": 81,
+      "batch": 1,
+      "integration_seconds_sum": 0.020085916,
+      "integration_seconds_per_run": 0.020085916,
+      "checksum": 13137087625.108831,
+      "accuracy_mode_with_full_grid_capture": false
+    },
+    "calibration": {
+      "mode": "MOC",
+      "N": 256,
+      "steps": 81,
+      "batch": 12,
+      "integration_seconds_sum": 0.23962316700000003,
+      "integration_seconds_per_run": 0.01996859725,
+      "checksum": 157645051501.30594,
+      "accuracy_mode_with_full_grid_capture": false
+    }
+  },
+  {
+    "tag": "MOC_N256_s73",
+    "batch": 13,
+    "warmup": {
+      "mode": "MOC",
+      "N": 256,
+      "steps": 73,
+      "batch": 1,
+      "integration_seconds_sum": 0.018192417,
+      "integration_seconds_per_run": 0.018192417,
+      "checksum": 11855420613.636992,
+      "accuracy_mode_with_full_grid_capture": false
+    },
+    "calibration": {
+      "mode": "MOC",
+      "N": 256,
+      "steps": 73,
+      "batch": 13,
+      "integration_seconds_sum": 0.235474332,
+      "integration_seconds_per_run": 0.018113410153846154,
+      "checksum": 154120467977.28088,
+      "accuracy_mode_with_full_grid_capture": false
+    }
+  },
+  {
+    "tag": "MOC_N256_s67",
+    "batch": 14,
+    "warmup": {
+      "mode": "MOC",
+      "N": 256,
+      "steps": 67,
+      "batch": 1,
+      "integration_seconds_sum": 0.016529,
+      "integration_seconds_per_run": 0.016529,
+      "checksum": 10894170345.769215,
+      "accuracy_mode_with_full_grid_capture": false
+    },
+    "calibration": {
+      "mode": "MOC",
+      "N": 256,
+      "steps": 67,
+      "batch": 14,
+      "integration_seconds_sum": 0.230725499,
+      "integration_seconds_per_run": 0.016480392785714285,
+      "checksum": 152518384840.76898,
+      "accuracy_mode_with_full_grid_capture": false
+    }
+  },
+  {
+    "tag": "FrozenFoot_N512_s256",
+    "batch": 2,
+    "warmup": {
+      "mode": "FrozenFoot",
+      "N": 512,
+      "steps": 256,
+      "batch": 1,
+      "integration_seconds_sum": 0.161315709,
+      "integration_seconds_per_run": 0.161315709,
+      "checksum": 41173826536.24474,
+      "accuracy_mode_with_full_grid_capture": false
+    },
+    "calibration": {
+      "mode": "FrozenFoot",
+      "N": 512,
+      "steps": 256,
+      "batch": 2,
+      "integration_seconds_sum": 0.31633545900000004,
+      "integration_seconds_per_run": 0.15816772950000002,
+      "checksum": 82347653072.48949,
+      "accuracy_mode_with_full_grid_capture": false
+    }
+  },
+  {
+    "tag": "FrozenFoot_N512_s128",
+    "batch": 3,
+    "warmup": {
+      "mode": "FrozenFoot",
+      "N": 512,
+      "steps": 128,
+      "batch": 1,
+      "integration_seconds_sum": 0.07991425,
+      "integration_seconds_per_run": 0.07991425,
+      "checksum": 20667095427.946915,
+      "accuracy_mode_with_full_grid_capture": false
+    },
+    "calibration": {
+      "mode": "FrozenFoot",
+      "N": 512,
+      "steps": 128,
+      "batch": 3,
+      "integration_seconds_sum": 0.242926875,
+      "integration_seconds_per_run": 0.080975625,
+      "checksum": 62001286283.840744,
+      "accuracy_mode_with_full_grid_capture": false
+    }
+  },
+  {
+    "tag": "FrozenFoot_N512_s64",
+    "batch": 6,
+    "warmup": {
+      "mode": "FrozenFoot",
+      "N": 512,
+      "steps": 64,
+      "batch": 1,
+      "integration_seconds_sum": 0.040996958,
+      "integration_seconds_per_run": 0.040996958,
+      "checksum": 10413731107.55646,
+      "accuracy_mode_with_full_grid_capture": false
+    },
+    "calibration": {
+      "mode": "FrozenFoot",
+      "N": 512,
+      "steps": 64,
+      "batch": 6,
+      "integration_seconds_sum": 0.235849042,
+      "integration_seconds_per_run": 0.03930817366666667,
+      "checksum": 62482386645.33875,
+      "accuracy_mode_with_full_grid_capture": false
+    }
+  },
+  {
+    "tag": "FrozenFoot_N512_s32",
+    "batch": 12,
+    "warmup": {
+      "mode": "FrozenFoot",
+      "N": 512,
+      "steps": 32,
+      "batch": 1,
+      "integration_seconds_sum": 0.020016375,
+      "integration_seconds_per_run": 0.020016375,
+      "checksum": 5287051391.582277,
+      "accuracy_mode_with_full_grid_capture": false
+    },
+    "calibration": {
+      "mode": "FrozenFoot",
+      "N": 512,
+      "steps": 32,
+      "batch": 12,
+      "integration_seconds_sum": 0.24545445899999999,
+      "integration_seconds_per_run": 0.020454538249999998,
+      "checksum": 63444616698.98731,
+      "accuracy_mode_with_full_grid_capture": false
+    }
+  },
+  {
+    "tag": "FrozenFoot_N512_s16",
+    "batch": 22,
+    "warmup": {
+      "mode": "FrozenFoot",
+      "N": 512,
+      "steps": 16,
+      "batch": 1,
+      "integration_seconds_sum": 0.010593417,
+      "integration_seconds_per_run": 0.010593417,
+      "checksum": 2723716279.1460156,
+      "accuracy_mode_with_full_grid_capture": false
+    },
+    "calibration": {
+      "mode": "FrozenFoot",
+      "N": 512,
+      "steps": 16,
+      "batch": 22,
+      "integration_seconds_sum": 0.23130087100000002,
+      "integration_seconds_per_run": 0.010513675954545455,
+      "checksum": 59921758141.21237,
+      "accuracy_mode_with_full_grid_capture": false
+    }
+  },
+  {
+    "tag": "SharedCellMidpoint_N512_s256",
+    "batch": 1,
+    "warmup": {
+      "mode": "SharedCellMidpoint",
+      "N": 512,
+      "steps": 256,
+      "batch": 1,
+      "integration_seconds_sum": 0.554122042,
+      "integration_seconds_per_run": 0.554122042,
+      "checksum": 41173672644.290245,
+      "accuracy_mode_with_full_grid_capture": false
+    },
+    "calibration": {
+      "mode": "SharedCellMidpoint",
+      "N": 512,
+      "steps": 256,
+      "batch": 1,
+      "integration_seconds_sum": 0.55803725,
+      "integration_seconds_per_run": 0.55803725,
+      "checksum": 41173672644.290245,
+      "accuracy_mode_with_full_grid_capture": false
+    }
+  },
+  {
+    "tag": "SharedCellMidpoint_N512_s128",
+    "batch": 1,
+    "warmup": {
+      "mode": "SharedCellMidpoint",
+      "N": 512,
+      "steps": 128,
+      "batch": 1,
+      "integration_seconds_sum": 0.29392075,
+      "integration_seconds_per_run": 0.29392075,
+      "checksum": 20666940510.811363,
+      "accuracy_mode_with_full_grid_capture": false
+    },
+    "calibration": {
+      "mode": "SharedCellMidpoint",
+      "N": 512,
+      "steps": 128,
+      "batch": 1,
+      "integration_seconds_sum": 0.293129625,
+      "integration_seconds_per_run": 0.293129625,
+      "checksum": 20666940510.811363,
+      "accuracy_mode_with_full_grid_capture": false
+    }
+  },
+  {
+    "tag": "SharedCellMidpoint_N512_s64",
+    "batch": 2,
+    "warmup": {
+      "mode": "SharedCellMidpoint",
+      "N": 512,
+      "steps": 64,
+      "batch": 1,
+      "integration_seconds_sum": 0.150054583,
+      "integration_seconds_per_run": 0.150054583,
+      "checksum": 10413574189.871494,
+      "accuracy_mode_with_full_grid_capture": false
+    },
+    "calibration": {
+      "mode": "SharedCellMidpoint",
+      "N": 512,
+      "steps": 64,
+      "batch": 2,
+      "integration_seconds_sum": 0.302639416,
+      "integration_seconds_per_run": 0.151319708,
+      "checksum": 20827148379.74299,
+      "accuracy_mode_with_full_grid_capture": false
+    }
+  },
+  {
+    "tag": "SharedCellMidpoint_N512_s32",
+    "batch": 3,
+    "warmup": {
+      "mode": "SharedCellMidpoint",
+      "N": 512,
+      "steps": 32,
+      "batch": 1,
+      "integration_seconds_sum": 0.087333667,
+      "integration_seconds_per_run": 0.087333667,
+      "checksum": 5286890521.541656,
+      "accuracy_mode_with_full_grid_capture": false
+    },
+    "calibration": {
+      "mode": "SharedCellMidpoint",
+      "N": 512,
+      "steps": 32,
+      "batch": 3,
+      "integration_seconds_sum": 0.27011825,
+      "integration_seconds_per_run": 0.09003941666666666,
+      "checksum": 15860671564.624966,
+      "accuracy_mode_with_full_grid_capture": false
+    }
+  },
+  {
+    "tag": "SharedCellMidpoint_N512_s16",
+    "batch": 5,
+    "warmup": {
+      "mode": "SharedCellMidpoint",
+      "N": 512,
+      "steps": 16,
+      "batch": 1,
+      "integration_seconds_sum": 0.048676042,
+      "integration_seconds_per_run": 0.048676042,
+      "checksum": 2723547677.1224823,
+      "accuracy_mode_with_full_grid_capture": false
+    },
+    "calibration": {
+      "mode": "SharedCellMidpoint",
+      "N": 512,
+      "steps": 16,
+      "batch": 5,
+      "integration_seconds_sum": 0.248195917,
+      "integration_seconds_per_run": 0.049639183399999995,
+      "checksum": 13617738385.612411,
+      "accuracy_mode_with_full_grid_capture": false
+    }
+  },
+  {
+    "tag": "SharedCellPredictorCorrector_N512_s256",
+    "batch": 1,
+    "warmup": {
+      "mode": "SharedCellPredictorCorrector",
+      "N": 512,
+      "steps": 256,
+      "batch": 1,
+      "integration_seconds_sum": 0.311155375,
+      "integration_seconds_per_run": 0.311155375,
+      "checksum": 41173672643.12033,
+      "accuracy_mode_with_full_grid_capture": false
+    },
+    "calibration": {
+      "mode": "SharedCellPredictorCorrector",
+      "N": 512,
+      "steps": 256,
+      "batch": 1,
+      "integration_seconds_sum": 0.309196459,
+      "integration_seconds_per_run": 0.309196459,
+      "checksum": 41173672643.12033,
+      "accuracy_mode_with_full_grid_capture": false
+    }
+  },
+  {
+    "tag": "SharedCellPredictorCorrector_N512_s128",
+    "batch": 2,
+    "warmup": {
+      "mode": "SharedCellPredictorCorrector",
+      "N": 512,
+      "steps": 128,
+      "batch": 1,
+      "integration_seconds_sum": 0.155180875,
+      "integration_seconds_per_run": 0.155180875,
+      "checksum": 20666940508.457447,
+      "accuracy_mode_with_full_grid_capture": false
+    },
+    "calibration": {
+      "mode": "SharedCellPredictorCorrector",
+      "N": 512,
+      "steps": 128,
+      "batch": 2,
+      "integration_seconds_sum": 0.31551516700000004,
+      "integration_seconds_per_run": 0.15775758350000002,
+      "checksum": 41333881016.914894,
+      "accuracy_mode_with_full_grid_capture": false
+    }
+  },
+  {
+    "tag": "SharedCellPredictorCorrector_N512_s64",
+    "batch": 3,
+    "warmup": {
+      "mode": "SharedCellPredictorCorrector",
+      "N": 512,
+      "steps": 64,
+      "batch": 1,
+      "integration_seconds_sum": 0.078017708,
+      "integration_seconds_per_run": 0.078017708,
+      "checksum": 10413574185.104246,
+      "accuracy_mode_with_full_grid_capture": false
+    },
+    "calibration": {
+      "mode": "SharedCellPredictorCorrector",
+      "N": 512,
+      "steps": 64,
+      "batch": 3,
+      "integration_seconds_sum": 0.23048416700000002,
+      "integration_seconds_per_run": 0.07682805566666667,
+      "checksum": 31240722555.312737,
+      "accuracy_mode_with_full_grid_capture": false
+    }
+  },
+  {
+    "tag": "SharedCellPredictorCorrector_N512_s32",
+    "batch": 6,
+    "warmup": {
+      "mode": "SharedCellPredictorCorrector",
+      "N": 512,
+      "steps": 32,
+      "batch": 1,
+      "integration_seconds_sum": 0.039232666,
+      "integration_seconds_per_run": 0.039232666,
+      "checksum": 5286890511.770133,
+      "accuracy_mode_with_full_grid_capture": false
+    },
+    "calibration": {
+      "mode": "SharedCellPredictorCorrector",
+      "N": 512,
+      "steps": 32,
+      "batch": 6,
+      "integration_seconds_sum": 0.237205416,
+      "integration_seconds_per_run": 0.039534236,
+      "checksum": 31721343070.6208,
+      "accuracy_mode_with_full_grid_capture": false
+    }
+  },
+  {
+    "tag": "SharedCellPredictorCorrector_N512_s16",
+    "batch": 12,
+    "warmup": {
+      "mode": "SharedCellPredictorCorrector",
+      "N": 512,
+      "steps": 16,
+      "batch": 1,
+      "integration_seconds_sum": 0.019965042,
+      "integration_seconds_per_run": 0.019965042,
+      "checksum": 2723547656.652928,
+      "accuracy_mode_with_full_grid_capture": false
+    },
+    "calibration": {
+      "mode": "SharedCellPredictorCorrector",
+      "N": 512,
+      "steps": 16,
+      "batch": 12,
+      "integration_seconds_sum": 0.241694499,
+      "integration_seconds_per_run": 0.02014120825,
+      "checksum": 32682571879.835133,
+      "accuracy_mode_with_full_grid_capture": false
+    }
+  },
+  {
+    "tag": "MOC_N512_s289",
+    "batch": 2,
+    "warmup": {
+      "mode": "MOC",
+      "N": 512,
+      "steps": 289,
+      "batch": 1,
+      "integration_seconds_sum": 0.14086725,
+      "integration_seconds_per_run": 0.14086725,
+      "checksum": 46460500707.65745,
+      "accuracy_mode_with_full_grid_capture": false
+    },
+    "calibration": {
+      "mode": "MOC",
+      "N": 512,
+      "steps": 289,
+      "batch": 2,
+      "integration_seconds_sum": 0.28224000000000005,
+      "integration_seconds_per_run": 0.14112000000000002,
+      "checksum": 92921001415.3149,
+      "accuracy_mode_with_full_grid_capture": false
+    }
+  },
+  {
+    "tag": "MOC_N512_s161",
+    "batch": 3,
+    "warmup": {
+      "mode": "MOC",
+      "N": 512,
+      "steps": 161,
+      "batch": 1,
+      "integration_seconds_sum": 0.080023166,
+      "integration_seconds_per_run": 0.080023166,
+      "checksum": 25953797127.40315,
+      "accuracy_mode_with_full_grid_capture": false
+    },
+    "calibration": {
+      "mode": "MOC",
+      "N": 512,
+      "steps": 161,
+      "batch": 3,
+      "integration_seconds_sum": 0.236843458,
+      "integration_seconds_per_run": 0.07894781933333334,
+      "checksum": 77861391382.20944,
+      "accuracy_mode_with_full_grid_capture": false
+    }
+  },
+  {
+    "tag": "MOC_N512_s145",
+    "batch": 4,
+    "warmup": {
+      "mode": "MOC",
+      "N": 512,
+      "steps": 145,
+      "batch": 1,
+      "integration_seconds_sum": 0.071108834,
+      "integration_seconds_per_run": 0.071108834,
+      "checksum": 23390459165.285942,
+      "accuracy_mode_with_full_grid_capture": false
+    },
+    "calibration": {
+      "mode": "MOC",
+      "N": 512,
+      "steps": 145,
+      "batch": 4,
+      "integration_seconds_sum": 0.284450875,
+      "integration_seconds_per_run": 0.07111271875,
+      "checksum": 93561836661.14377,
+      "accuracy_mode_with_full_grid_capture": false
+    }
+  },
+  {
+    "tag": "MOC_N512_s133",
+    "batch": 4,
+    "warmup": {
+      "mode": "MOC",
+      "N": 512,
+      "steps": 133,
+      "batch": 1,
+      "integration_seconds_sum": 0.064877542,
+      "integration_seconds_per_run": 0.064877542,
+      "checksum": 21467955689.068893,
+      "accuracy_mode_with_full_grid_capture": false
+    },
+    "calibration": {
+      "mode": "MOC",
+      "N": 512,
+      "steps": 133,
+      "batch": 4,
+      "integration_seconds_sum": 0.259493458,
+      "integration_seconds_per_run": 0.0648733645,
+      "checksum": 85871822756.27557,
+      "accuracy_mode_with_full_grid_capture": false
+    }
+  }
+]

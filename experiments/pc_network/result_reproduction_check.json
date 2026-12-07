@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "friction_raw_scalar_checks": 320,
+  "max_abs_difference_mixed_units": 4.440892098500626e-16,
+  "sourcefree_summary_consistency": true,
+  "sourcefree_raw_rechecked_here": false
+}

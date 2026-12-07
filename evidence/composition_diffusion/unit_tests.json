@@ -1,0 +1,20 @@
+[
+  {
+    "scheme": "legacy",
+    "exit_code": 0,
+    "stdout": "gas composition checks passed: 84\n",
+    "stderr": ""
+  },
+  {
+    "scheme": "upwind_rk2",
+    "exit_code": 0,
+    "stdout": "gas composition checks passed: 84\n",
+    "stderr": ""
+  },
+  {
+    "scheme": "muscl_rk2",
+    "exit_code": 0,
+    "stdout": "gas composition checks passed: 84\n",
+    "stderr": ""
+  }
+]

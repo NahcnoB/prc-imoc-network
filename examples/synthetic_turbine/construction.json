@@ -1,0 +1,18 @@
+{
+  "type": "Synthetic map constructed to match explicitly designated EPANET steady equivalent link; not measured runner data",
+  "initial_flow_m3s": 0.8167139301515852,
+  "initial_total_head_m": 99.1083563758774,
+  "initial_omega_rad_s": 10,
+  "initial_efficiency": 0.8,
+  "q11_at_gate_one": 0.08203795504927452,
+  "n11_reference": 9.59215626319931,
+  "t11_reference": 0.6409570923829643,
+  "formulas": {
+    "q11": "gate*q11_reference",
+    "t11": "gate*t11_reference*(2-n11/n11_reference)",
+    "efficiency": "0.8*x*(2-x), x=n11/n11_reference, only when gate>0"
+  },
+  "input_sha256": "47ebe7a849b7ef9d7c228fe7e116f7ccc21e70af943af9e43b3be741692a8c13",
+  "toolkit": "EPANET 2.2",
+  "note": "If EPANET versions change initial H/Q beyond tolerance, explicitly regenerate the synthetic map and record the changed coefficients; the solver never fits maps."
+}

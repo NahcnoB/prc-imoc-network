@@ -1,0 +1,178 @@
+[
+  {
+    "name": "ng_prc_local_dt15",
+    "fluid": "ng",
+    "method": "prc",
+    "dt": 15,
+    "command": [
+      "PACKAGE_ROOT/experiments/public_gas_mass_audit/runner_diagnostic",
+      "--case",
+      "PACKAGE_ROOT/experiments/public_gas_mass_audit/inputs/ng",
+      "--method",
+      "prc",
+      "--dt",
+      "15",
+      "--duration",
+      "86400",
+      "--audit",
+      "--output",
+      "PACKAGE_ROOT/results/public_gas_mass_audit/ng_prc_local_dt15"
+    ],
+    "returncode": 0,
+    "elapsed_diagnostic": 0.6209959983825684
+  },
+  {
+    "name": "ng_prc_local_dt17p5",
+    "fluid": "ng",
+    "method": "prc",
+    "dt": 17.5,
+    "command": [
+      "PACKAGE_ROOT/experiments/public_gas_mass_audit/runner_diagnostic",
+      "--case",
+      "PACKAGE_ROOT/experiments/public_gas_mass_audit/inputs/ng",
+      "--method",
+      "prc",
+      "--dt",
+      "17.5",
+      "--duration",
+      "86400",
+      "--audit",
+      "--output",
+      "PACKAGE_ROOT/results/public_gas_mass_audit/ng_prc_local_dt17p5"
+    ],
+    "returncode": 0,
+    "elapsed_diagnostic": 0.5511288642883301
+  },
+  {
+    "name": "ng_prc_local_dt18",
+    "fluid": "ng",
+    "method": "prc",
+    "dt": 18,
+    "command": [
+      "PACKAGE_ROOT/experiments/public_gas_mass_audit/runner_diagnostic",
+      "--case",
+      "PACKAGE_ROOT/experiments/public_gas_mass_audit/inputs/ng",
+      "--method",
+      "prc",
+      "--dt",
+      "18",
+      "--duration",
+      "86400",
+      "--audit",
+      "--output",
+      "PACKAGE_ROOT/results/public_gas_mass_audit/ng_prc_local_dt18"
+    ],
+    "returncode": 0,
+    "elapsed_diagnostic": 0.6293520927429199
+  },
+  {
+    "name": "ng_prc_local_dt20",
+    "fluid": "ng",
+    "method": "prc",
+    "dt": 20,
+    "command": [
+      "PACKAGE_ROOT/experiments/public_gas_mass_audit/runner_diagnostic",
+      "--case",
+      "PACKAGE_ROOT/experiments/public_gas_mass_audit/inputs/ng",
+      "--method",
+      "prc",
+      "--dt",
+      "20",
+      "--duration",
+      "86400",
+      "--audit",
+      "--output",
+      "PACKAGE_ROOT/results/public_gas_mass_audit/ng_prc_local_dt20"
+    ],
+    "returncode": 0,
+    "elapsed_diagnostic": 0.5187180042266846
+  },
+  {
+    "name": "h2_prc_local_dt5p5",
+    "fluid": "h2",
+    "method": "prc",
+    "dt": 5.5,
+    "command": [
+      "PACKAGE_ROOT/experiments/public_gas_mass_audit/runner_diagnostic",
+      "--case",
+      "PACKAGE_ROOT/experiments/public_gas_mass_audit/inputs/h2",
+      "--method",
+      "prc",
+      "--dt",
+      "5.5",
+      "--duration",
+      "86400",
+      "--audit",
+      "--output",
+      "PACKAGE_ROOT/results/public_gas_mass_audit/h2_prc_local_dt5p5"
+    ],
+    "returncode": 0,
+    "elapsed_diagnostic": 1.728868007659912
+  },
+  {
+    "name": "h2_prc_local_dt6",
+    "fluid": "h2",
+    "method": "prc",
+    "dt": 6,
+    "command": [
+      "PACKAGE_ROOT/experiments/public_gas_mass_audit/runner_diagnostic",
+      "--case",
+      "PACKAGE_ROOT/experiments/public_gas_mass_audit/inputs/h2",
+      "--method",
+      "prc",
+      "--dt",
+      "6",
+      "--duration",
+      "86400",
+      "--audit",
+      "--output",
+      "PACKAGE_ROOT/results/public_gas_mass_audit/h2_prc_local_dt6"
+    ],
+    "returncode": 0,
+    "elapsed_diagnostic": 1.467332124710083
+  },
+  {
+    "name": "h2_prc_local_dt6p25",
+    "fluid": "h2",
+    "method": "prc",
+    "dt": 6.25,
+    "command": [
+      "PACKAGE_ROOT/experiments/public_gas_mass_audit/runner_diagnostic",
+      "--case",
+      "PACKAGE_ROOT/experiments/public_gas_mass_audit/inputs/h2",
+      "--method",
+      "prc",
+      "--dt",
+      "6.25",
+      "--duration",
+      "86400",
+      "--audit",
+      "--output",
+      "PACKAGE_ROOT/results/public_gas_mass_audit/h2_prc_local_dt6p25"
+    ],
+    "returncode": 0,
+    "elapsed_diagnostic": 1.4853849411010742
+  },
+  {
+    "name": "h2_prc_local_dt6p5",
+    "fluid": "h2",
+    "method": "prc",
+    "dt": 6.5,
+    "command": [
+      "PACKAGE_ROOT/experiments/public_gas_mass_audit/runner_diagnostic",
+      "--case",
+      "PACKAGE_ROOT/experiments/public_gas_mass_audit/inputs/h2",
+      "--method",
+      "prc",
+      "--dt",
+      "6.5",
+      "--duration",
+      "86400",
+      "--audit",
+      "--output",
+      "PACKAGE_ROOT/results/public_gas_mass_audit/h2_prc_local_dt6p5"
+    ],
+    "returncode": 0,
+    "elapsed_diagnostic": 1.4052469730377197
+  }
+]

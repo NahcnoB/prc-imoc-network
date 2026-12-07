@@ -1,0 +1,30 @@
+name: Portable scientific smoke checks
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+jobs:
+  ubuntu:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: sudo apt-get update && sudo apt-get install -y g++ libeigen3-dev
+      - run: python -m pip install -r requirements.txt
+      - run: python scripts/verify_package.py
+      - run: python scripts/build.py -j 2
+      - run: python scripts/smoke.py
+      - run: python scripts/workflow_smoke.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: linux-build-and-smoke
+          path: |
+            build/build_record.json
+            build/logs
+            verification/smoke/summary.json
+            verification/smoke/*.log
+            verification/workflows/summary.json
+            verification/workflows/*.log

@@ -1,0 +1,52 @@
+{
+  "smoke_ng_star": {
+    "taus": [
+      0.0,
+      2.0,
+      4.0,
+      6.0,
+      8.0
+    ],
+    "gridpoints_each_snapshot": [
+      33,
+      33,
+      33,
+      33,
+      33
+    ],
+    "all_values_finite": true,
+    "initial_uniform_state_exact": true,
+    "actual_dt_relative_spread": 1.1546319456101628e-14,
+    "max_boundary_error_pa": 0,
+    "max_junction_balance_kg_s": 1.6484591469634324e-12,
+    "max_characteristic_residual_kg_s": 1.9326762412674725e-12,
+    "max_mach": 0.29732693718205405,
+    "max_cfl": 1.026586016998327,
+    "property_stages": 160
+  },
+  "smoke_h2_loop": {
+    "taus": [
+      0.0,
+      2.0,
+      4.0,
+      6.0,
+      8.0
+    ],
+    "gridpoints_each_snapshot": [
+      66,
+      66,
+      66,
+      66,
+      66
+    ],
+    "all_values_finite": true,
+    "initial_uniform_state_exact": true,
+    "actual_dt_relative_spread": 9.992007221626409e-15,
+    "max_boundary_error_pa": 0,
+    "max_junction_balance_kg_s": 4.772861212742818e-13,
+    "max_characteristic_residual_kg_s": 6.608047442568932e-13,
+    "max_mach": 0.23711650443500032,
+    "max_cfl": 1.006877353676536,
+    "property_stages": 160
+  }
+}

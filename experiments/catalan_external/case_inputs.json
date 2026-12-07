@@ -1,0 +1,46 @@
+{
+  "source_doi": "10.1139/l03-071",
+  "scope": "Unit 3 penstock; measured speed and wicket gate prescribed; turbine pressure validation, not freely predicted shaft dynamics",
+  "year": 2004,
+  "initial_Q_m3_s": 106.0,
+  "initial_rotational_speed_rpm": 166.7,
+  "runner_diameter_m": 3.87,
+  "initial_gate_angle_degrees": 22.5,
+  "initial_gate_percent_full": 82.0,
+  "reservoir_head_m": 119.0,
+  "turbine_upstream_pressure_head_m": 54.4,
+  "turbine_upstream_elevation_m": 61.0,
+  "tailwater_head_m": 64.1,
+  "initial_net_head_m": 53.6,
+  "measured_turbine_output_MW": 52.8,
+  "entrance_minor_loss_K": 0.05,
+  "darcy_friction": 0.025,
+  "generator_pole_pairs": 18,
+  "events": [
+    {
+      "id": "load_rejection",
+      "date": "1997-08-19",
+      "closure_time_s": 19.0,
+      "figure": 6,
+      "print_page": 83
+    },
+    {
+      "id": "emergency_shutdown",
+      "date": "1997-08-19",
+      "closure_time_s": 15.5,
+      "figure": 7,
+      "print_page": 83
+    },
+    {
+      "id": "quick_stop",
+      "date": "1997-08-20",
+      "closure_time_s": 14.5,
+      "figure": 8,
+      "print_page": 84
+    }
+  ],
+  "map_figure": 5,
+  "map_print_page": 82,
+  "wave_speed_adjustment": "none: retain individual tabulated physical speeds",
+  "initial_table_rounding_note": "Using g=9.81, Q=106, fixed f=.025 and stated entrance law gives turbine pressure head54.37730m versus reported54.40m; do not fit transient to remove .02270m rounding difference."
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "fluid": "ng",
+    "points": 10001,
+    "max_abs_density_difference_kg_m3": 1.4210854715202004e-14,
+    "max_relative_chi_difference": 3.913886944644456e-16
+  },
+  {
+    "fluid": "h2",
+    "points": 10001,
+    "max_abs_density_difference_kg_m3": 8.881784197001252e-16,
+    "max_relative_chi_difference": 4.0523093138270584e-16
+  }
+]

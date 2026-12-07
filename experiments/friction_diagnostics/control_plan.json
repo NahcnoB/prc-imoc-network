@@ -1,0 +1,114 @@
+[
+  {
+    "topology": "star",
+    "friction": 0.01,
+    "cfl": 2,
+    "m": 16,
+    "eos": "linear"
+  },
+  {
+    "topology": "star",
+    "friction": 0.01,
+    "cfl": 2,
+    "m": 32,
+    "eos": "linear"
+  },
+  {
+    "topology": "star",
+    "friction": 0.01,
+    "cfl": 2,
+    "m": 64,
+    "eos": "linear"
+  },
+  {
+    "topology": "pipe",
+    "friction": 0.01,
+    "cfl": 2,
+    "m": 16,
+    "eos": "linear"
+  },
+  {
+    "topology": "pipe",
+    "friction": 0.01,
+    "cfl": 2,
+    "m": 32,
+    "eos": "linear"
+  },
+  {
+    "topology": "pipe",
+    "friction": 0.01,
+    "cfl": 2,
+    "m": 64,
+    "eos": "linear"
+  },
+  {
+    "topology": "star",
+    "friction": 0.01,
+    "cfl": 1,
+    "m": 16,
+    "eos": "linear"
+  },
+  {
+    "topology": "star",
+    "friction": 0.01,
+    "cfl": 1,
+    "m": 32,
+    "eos": "linear"
+  },
+  {
+    "topology": "star",
+    "friction": 0.01,
+    "cfl": 1,
+    "m": 64,
+    "eos": "linear"
+  },
+  {
+    "topology": "star",
+    "friction": 0.0,
+    "cfl": 2,
+    "m": 16,
+    "eos": "linear"
+  },
+  {
+    "topology": "star",
+    "friction": 0.0,
+    "cfl": 2,
+    "m": 32,
+    "eos": "linear"
+  },
+  {
+    "topology": "star",
+    "friction": 0.0,
+    "cfl": 2,
+    "m": 64,
+    "eos": "linear"
+  },
+  {
+    "topology": "pipe",
+    "friction": 0.0,
+    "cfl": 2,
+    "m": 16,
+    "eos": "linear"
+  },
+  {
+    "topology": "pipe",
+    "friction": 0.0,
+    "cfl": 2,
+    "m": 32,
+    "eos": "linear"
+  },
+  {
+    "topology": "pipe",
+    "friction": 0.0,
+    "cfl": 2,
+    "m": 64,
+    "eos": "linear"
+  },
+  {
+    "topology": "star",
+    "friction": 0.01,
+    "cfl": 2,
+    "m": 16,
+    "eos": "heos"
+  }
+]

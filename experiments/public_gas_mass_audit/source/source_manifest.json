@@ -1,0 +1,18 @@
+{
+  "source_root": "ARCHIVED_WORK/public_convergence_20261012/source_snapshot",
+  "original": {
+    "include/v50/gas_io.hpp": "c0ed15cd8944640b86874324200815deaef51757812f2fa0456911b74e89998d",
+    "include/v50/gas.hpp": "61482a1f55012ce557d8b55d1cf3110798e3c91f8745a1f8511278801e356304",
+    "src/gas_main.cpp": "84323f6f6f64833c609557776e08450999b0a27358778f2b552e4a4c31ee6a1c",
+    "src/gas.cpp": "868de4426123524bd2b806f1c4359284b993ce7a4a0db9560c2c2cf52170b086",
+    "src/gas_io.cpp": "f6dd345b35f929f2d447749627e3705cc5d37bd6a5f5076c366afd97cf16ccc8"
+  },
+  "modified": {
+    "include/v50/gas_io.hpp": "c0ed15cd8944640b86874324200815deaef51757812f2fa0456911b74e89998d",
+    "include/v50/gas.hpp": "60a60fe4a78b3f28f06e078eadf239cb56dd48d5c7e04ddf5c2621d930dd1c4b",
+    "src/gas_main.cpp": "84323f6f6f64833c609557776e08450999b0a27358778f2b552e4a4c31ee6a1c",
+    "src/gas.cpp": "6932d7e4adbabf573f96bf98fa47288dd33c6c7d70379cf4dfa19ba359eb1bea",
+    "src/gas_io.cpp": "f6dd345b35f929f2d447749627e3705cc5d37bd6a5f5076c366afd97cf16ccc8"
+  },
+  "changes": "benchmark-only Options.explicit_moc; C<=1 characteristic-foot interpolation; diagonal interior solve; PRC storage identity disabled only for MOC, physical residual retained; common nonlinear devices and diagnostics unchanged"
+}

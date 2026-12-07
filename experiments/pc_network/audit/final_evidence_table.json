@@ -1,0 +1,1093 @@
+{
+  "definition": "Primary self-order uses two consecutive direct nodal differences. Independent reference error order is separate, not interchangeable with self-order. The reference-grid change is not a rigorous absolute error bound. All norms use length-weighted trapezoidal point values at tau2/4/6/8; p and pipe-side M are separate.",
+  "rows": [
+    {
+      "fluid": "ng",
+      "topology": "star",
+      "nominal_CFL": 0.5,
+      "Darcy_friction": 0.01,
+      "self_triple": [
+        16,
+        32,
+        64
+      ],
+      "self_order": {
+        "p_rms": 1.901117738272199,
+        "M_rms": 1.9318981048775896,
+        "p_max": 1.5055907817604968,
+        "M_max": 2.2860591537386292,
+        "p_junction_max": 2.790831200704267,
+        "M_junction_max": 3.2627547785403004
+      },
+      "self_fine_difference": {
+        "p_rms": 25.63147331869617,
+        "M_rms": 0.016958563773979956,
+        "p_max": 177.12062884680927,
+        "M_max": 0.10840402381610481,
+        "p_junction_max": 25.86791732162237,
+        "M_junction_max": 0.014143350193794646
+      },
+      "independent_PC_pair": [
+        32,
+        64
+      ],
+      "independent_reference_m": 256,
+      "independent_reference_error_at_fine_PC": {
+        "p_rms": 8.889120416767563,
+        "M_rms": 0.005954091027917706,
+        "p_max": 71.10949746984988,
+        "M_max": 0.051110400754079244,
+        "p_junction_max": 4.066326069645584,
+        "M_junction_max": 0.008103198523116362
+      },
+      "independent_reference_order": {
+        "p_rms": 1.9279921176772383,
+        "M_rms": 1.9205041708444597,
+        "p_max": 1.7609697216787719,
+        "M_max": 1.5892379619165218,
+        "p_junction_max": 2.705027535059627,
+        "M_junction_max": 1.403179070715174
+      },
+      "raw_reference_grid_pair": [
+        128,
+        256
+      ],
+      "raw_reference_change_at_fine_PC_points": {
+        "p_rms": 0.02476993918603675,
+        "M_rms": 1.571007221976191e-05,
+        "p_max": 0.3059442574158311,
+        "M_max": 0.0002209647249813429,
+        "p_junction_max": 0.0007492592558264732,
+        "M_junction_max": 2.1485870114190675e-06
+      },
+      "reference_change_over_PC_error": {
+        "p_rms": 0.0027865455775931635,
+        "M_rms": 0.0026385341013599036,
+        "p_max": 0.004302438750119843,
+        "M_max": 0.004323282966309106,
+        "p_junction_max": 0.000184259511655881,
+        "M_junction_max": 0.00026515295229281323
+      }
+    },
+    {
+      "fluid": "ng",
+      "topology": "star",
+      "nominal_CFL": 1.0,
+      "Darcy_friction": 0.01,
+      "self_triple": [
+        16,
+        32,
+        64
+      ],
+      "self_order": {
+        "p_rms": 2.000030996092964,
+        "M_rms": 1.999532436989124,
+        "p_max": 1.9999380042854,
+        "M_max": 2.0005039086432794,
+        "p_junction_max": 1.9993313367512466,
+        "M_junction_max": 1.9992178521404653
+      },
+      "self_fine_difference": {
+        "p_rms": 0.4232231100358157,
+        "M_rms": 0.00018370803683647878,
+        "p_max": 2.7973824506625533,
+        "M_max": 0.0007544132882344456,
+        "p_junction_max": 0.24207169469445944,
+        "M_junction_max": 0.00029896931101802693
+      },
+      "independent_PC_pair": [
+        8,
+        16
+      ],
+      "independent_reference_m": 256,
+      "independent_reference_error_at_fine_PC": {
+        "p_rms": 2.257185568739534,
+        "M_rms": 0.0009793942350794405,
+        "p_max": 14.919102499261498,
+        "M_max": 0.00402445837067944,
+        "p_junction_max": 1.2905840193852782,
+        "M_junction_max": 0.0015938362870429046
+      },
+      "independent_reference_order": {
+        "p_rms": 2.0000001571200015,
+        "M_rms": 1.9998815359053042,
+        "p_max": 1.998641431546979,
+        "M_max": 2.000971606333951,
+        "p_junction_max": 1.9983466806132637,
+        "M_junction_max": 1.9977726759736292
+      },
+      "raw_reference_grid_pair": [
+        128,
+        256
+      ],
+      "raw_reference_change_at_fine_PC_points": {
+        "p_rms": 0.023107015336689737,
+        "M_rms": 1.5042588620632698e-05,
+        "p_max": 0.25666867196559906,
+        "M_max": 0.0002209647249813429,
+        "p_junction_max": 0.0007492592558264732,
+        "M_junction_max": 2.1485870114190675e-06
+      },
+      "reference_change_over_PC_error": {
+        "p_rms": 0.010237091560705505,
+        "M_rms": 0.015359074090744027,
+        "p_max": 0.017204028994257815,
+        "M_max": 0.05490545674200574,
+        "p_junction_max": 0.000580558293433197,
+        "M_junction_max": 0.0013480600416027732
+      }
+    },
+    {
+      "fluid": "ng",
+      "topology": "star",
+      "nominal_CFL": 2.0,
+      "Darcy_friction": 0.01,
+      "self_triple": [
+        32,
+        64,
+        128
+      ],
+      "self_order": {
+        "p_rms": 1.9208829302051924,
+        "M_rms": 1.9264861383963652,
+        "p_max": 1.5649362797178694,
+        "M_max": 1.6015941795185782,
+        "p_junction_max": 2.083156941694494,
+        "M_junction_max": 2.037101801794512
+      },
+      "self_fine_difference": {
+        "p_rms": 25.94209481778506,
+        "M_rms": 0.017454288698565364,
+        "p_max": 176.38743976969272,
+        "M_max": 0.11185600680175334,
+        "p_junction_max": 19.76272460166365,
+        "M_junction_max": 0.024645617696279487
+      },
+      "independent_PC_pair": [
+        64,
+        128
+      ],
+      "independent_reference_m": 256,
+      "independent_reference_error_at_fine_PC": {
+        "p_rms": 8.948413057899147,
+        "M_rms": 0.006006534706993086,
+        "p_max": 74.52500663604587,
+        "M_max": 0.05124738356726777,
+        "p_junction_max": 5.798586338758469,
+        "M_junction_max": 0.008026963162564016
+      },
+      "independent_reference_order": {
+        "p_rms": 1.9280355418101542,
+        "M_rms": 1.9329894264925607,
+        "p_max": 1.6856917593401062,
+        "M_max": 1.6143490539367598,
+        "p_junction_max": 2.1401887007564575,
+        "M_junction_max": 2.02515423814156
+      },
+      "raw_reference_grid_pair": [
+        128,
+        256
+      ],
+      "raw_reference_change_at_fine_PC_points": {
+        "p_rms": 0.024779015306702033,
+        "M_rms": 1.5729156579579497e-05,
+        "p_max": 0.3217427134513855,
+        "M_max": 0.0002209647249813429,
+        "p_junction_max": 0.0007492592558264732,
+        "M_junction_max": 2.1485870114190675e-06
+      },
+      "reference_change_over_PC_error": {
+        "p_rms": 0.002769096056068683,
+        "M_rms": 0.002618674051989891,
+        "p_max": 0.0043172450157926805,
+        "M_max": 0.0043117269526804745,
+        "p_junction_max": 0.00012921412428031496,
+        "M_junction_max": 0.00026767121860476486
+      }
+    },
+    {
+      "fluid": "ng",
+      "topology": "star",
+      "nominal_CFL": 4.0,
+      "Darcy_friction": 0.01,
+      "self_triple": [
+        32,
+        64,
+        128
+      ],
+      "self_order": {
+        "p_rms": 1.9059837150472558,
+        "M_rms": 1.9740282350024703,
+        "p_max": 1.8558666699171613,
+        "M_max": 1.974392875603301,
+        "p_junction_max": 1.8776359234191249,
+        "M_junction_max": 2.031237082734855
+      },
+      "self_fine_difference": {
+        "p_rms": 122.05839541535678,
+        "M_rms": 0.0826298896476312,
+        "p_max": 620.9583643740043,
+        "M_max": 0.4088129424226912,
+        "p_junction_max": 105.62326604221016,
+        "M_junction_max": 0.12728735116968437
+      },
+      "independent_PC_pair": [
+        64,
+        128
+      ],
+      "independent_reference_m": 256,
+      "independent_reference_error_at_fine_PC": {
+        "p_rms": 42.148122010141556,
+        "M_rms": 0.028417674224227304,
+        "p_max": 281.6212053252384,
+        "M_max": 0.19236873457834847,
+        "p_junction_max": 32.19598604552448,
+        "M_junction_max": 0.040798975801962456
+      },
+      "independent_reference_order": {
+        "p_rms": 1.9316086245228623,
+        "M_rms": 1.9365748480448528,
+        "p_max": 1.6420086605730129,
+        "M_max": 1.6239876622175238,
+        "p_junction_max": 2.0978246931603755,
+        "M_junction_max": 2.042597531887874
+      },
+      "raw_reference_grid_pair": [
+        128,
+        256
+      ],
+      "raw_reference_change_at_fine_PC_points": {
+        "p_rms": 0.024779015306702033,
+        "M_rms": 1.5729156579579497e-05,
+        "p_max": 0.3217427134513855,
+        "M_max": 0.0002209647249813429,
+        "p_junction_max": 0.0007492592558264732,
+        "M_junction_max": 2.1485870114190675e-06
+      },
+      "reference_change_over_PC_error": {
+        "p_rms": 0.0005879031882070518,
+        "M_rms": 0.000553499081433262,
+        "p_max": 0.0011424662183368317,
+        "M_max": 0.0011486519650174638,
+        "p_junction_max": 2.327182198324461e-05,
+        "M_junction_max": 5.2662768346153416e-05
+      }
+    },
+    {
+      "fluid": "ng",
+      "topology": "loop",
+      "nominal_CFL": 0.5,
+      "Darcy_friction": 0.01,
+      "self_triple": [
+        16,
+        32,
+        64
+      ],
+      "self_order": {
+        "p_rms": 1.8980806220153155,
+        "M_rms": 1.9048089602836131,
+        "p_max": 1.84047575477681,
+        "M_max": 1.8237830353082893,
+        "p_junction_max": 2.3331283293862177,
+        "M_junction_max": 2.8348952984526217
+      },
+      "self_fine_difference": {
+        "p_rms": 25.39490432519317,
+        "M_rms": 0.014954565848297397,
+        "p_max": 194.21354125998914,
+        "M_max": 0.1275686479428586,
+        "p_junction_max": 44.13905262481421,
+        "M_junction_max": 0.022403353178095387
+      },
+      "independent_PC_pair": [
+        32,
+        64
+      ],
+      "independent_reference_m": 256,
+      "independent_reference_error_at_fine_PC": {
+        "p_rms": 9.02800431146496,
+        "M_rms": 0.00533198989876995,
+        "p_max": 74.01501290965825,
+        "M_max": 0.047003280850248075,
+        "p_junction_max": 6.395296989940107,
+        "M_junction_max": 0.0049927395831126375
+      },
+      "independent_reference_order": {
+        "p_rms": 1.886834029257017,
+        "M_rms": 1.8904359887343163,
+        "p_max": 1.6402912998991208,
+        "M_max": 1.7137078006711939,
+        "p_junction_max": 2.9211721514044973,
+        "M_junction_max": 2.102318096886319
+      },
+      "raw_reference_grid_pair": [
+        128,
+        256
+      ],
+      "raw_reference_change_at_fine_PC_points": {
+        "p_rms": 0.02519747188978676,
+        "M_rms": 1.4188241523222827e-05,
+        "p_max": 0.3901364170014858,
+        "M_max": 0.0002389407063887461,
+        "p_junction_max": 0.017354357987642288,
+        "M_junction_max": 1.0176271171502549e-05
+      },
+      "reference_change_over_PC_error": {
+        "p_rms": 0.0027910345432365005,
+        "M_rms": 0.002660965566813236,
+        "p_max": 0.005271044368764499,
+        "M_max": 0.005083489962115805,
+        "p_junction_max": 0.0027136125210355266,
+        "M_junction_max": 0.00203821389081109
+      }
+    },
+    {
+      "fluid": "ng",
+      "topology": "loop",
+      "nominal_CFL": 1.0,
+      "Darcy_friction": 0.01,
+      "self_triple": [
+        16,
+        32,
+        64
+      ],
+      "self_order": {
+        "p_rms": 1.9981808630361386,
+        "M_rms": 1.996843235375599,
+        "p_max": 1.9995077687323906,
+        "M_max": 1.9562194636831622,
+        "p_junction_max": 2.0187644217493292,
+        "M_junction_max": 1.9992596238362492
+      },
+      "self_fine_difference": {
+        "p_rms": 0.3063704296014773,
+        "M_rms": 0.0001334113786307329,
+        "p_max": 2.394405606202781,
+        "M_max": 0.0006913572803171064,
+        "p_junction_max": 0.3578438786789775,
+        "M_junction_max": 0.0003100066358570075
+      },
+      "independent_PC_pair": [
+        8,
+        16
+      ],
+      "independent_reference_m": 256,
+      "independent_reference_error_at_fine_PC": {
+        "p_rms": 1.6321057796139782,
+        "M_rms": 0.0007099780335019305,
+        "p_max": 12.766152600757778,
+        "M_max": 0.003576578853682122,
+        "p_junction_max": 1.92789925634861,
+        "M_junction_max": 0.001652726835231988
+      },
+      "independent_reference_order": {
+        "p_rms": 1.997226872090444,
+        "M_rms": 1.9966896279194202,
+        "p_max": 1.999850562248177,
+        "M_max": 2.0016160601621746,
+        "p_junction_max": 2.014087748873258,
+        "M_junction_max": 1.9979075323591977
+      },
+      "raw_reference_grid_pair": [
+        128,
+        256
+      ],
+      "raw_reference_change_at_fine_PC_points": {
+        "p_rms": 0.024592942137190106,
+        "M_rms": 1.3888488494142457e-05,
+        "p_max": 0.34861337672919035,
+        "M_max": 0.00021125403441146773,
+        "p_junction_max": 0.017354357987642288,
+        "M_junction_max": 1.0176271171502549e-05
+      },
+      "reference_change_over_PC_error": {
+        "p_rms": 0.01506822807955914,
+        "M_rms": 0.01956185661919453,
+        "p_max": 0.027307630390419838,
+        "M_max": 0.05906595186458134,
+        "p_junction_max": 0.009001693387501472,
+        "M_junction_max": 0.006157261414633072
+      }
+    },
+    {
+      "fluid": "ng",
+      "topology": "loop",
+      "nominal_CFL": 2.0,
+      "Darcy_friction": 0.01,
+      "self_triple": [
+        32,
+        64,
+        128
+      ],
+      "self_order": {
+        "p_rms": 1.9722812874005415,
+        "M_rms": 1.9759039229256157,
+        "p_max": 1.7143382891859542,
+        "M_max": 1.7549634937118268,
+        "p_junction_max": 1.9600108816498154,
+        "M_junction_max": 2.255105858299173
+      },
+      "self_fine_difference": {
+        "p_rms": 25.535657784303293,
+        "M_rms": 0.015238726721299105,
+        "p_max": 177.16642847005278,
+        "M_max": 0.11815542356018938,
+        "p_junction_max": 35.21480193734169,
+        "M_junction_max": 0.019174967905769336
+      },
+      "independent_PC_pair": [
+        64,
+        128
+      ],
+      "independent_reference_m": 256,
+      "independent_reference_error_at_fine_PC": {
+        "p_rms": 9.223790586997078,
+        "M_rms": 0.005457012208514882,
+        "p_max": 71.99817405454814,
+        "M_max": 0.046550936817887134,
+        "p_junction_max": 10.4072578381747,
+        "M_junction_max": 0.005253858811197887
+      },
+      "independent_reference_order": {
+        "p_rms": 1.8608292425360224,
+        "M_rms": 1.8722896272879226,
+        "p_max": 1.707655264109233,
+        "M_max": 1.7295842653364892,
+        "p_junction_max": 2.132141594445572,
+        "M_junction_max": 2.2171352385534346
+      },
+      "raw_reference_grid_pair": [
+        128,
+        256
+      ],
+      "raw_reference_change_at_fine_PC_points": {
+        "p_rms": 0.025225413360725188,
+        "M_rms": 1.4205320137316805e-05,
+        "p_max": 0.39229254610836506,
+        "M_max": 0.0002389407063887461,
+        "p_junction_max": 0.017354357987642288,
+        "M_junction_max": 1.0176271171502549e-05
+      },
+      "reference_change_over_PC_error": {
+        "p_rms": 0.0027348206925128862,
+        "M_rms": 0.00260313145628508,
+        "p_max": 0.005448645764421074,
+        "M_max": 0.005132887170960939,
+        "p_junction_max": 0.001667524554257226,
+        "M_junction_max": 0.00193691371184418
+      }
+    },
+    {
+      "fluid": "ng",
+      "topology": "loop",
+      "nominal_CFL": 4.0,
+      "Darcy_friction": 0.01,
+      "self_triple": [
+        32,
+        64,
+        128
+      ],
+      "self_order": {
+        "p_rms": 1.864228532491377,
+        "M_rms": 1.9687300367886702,
+        "p_max": 1.5730593065844278,
+        "M_max": 1.6840781959504862,
+        "p_junction_max": 1.541138858343092,
+        "M_junction_max": 2.0389785158785507
+      },
+      "self_fine_difference": {
+        "p_rms": 126.17506077690089,
+        "M_rms": 0.07479333837247776,
+        "p_max": 687.0308853778988,
+        "M_max": 0.4733720461001951,
+        "p_junction_max": 171.34153754916042,
+        "M_junction_max": 0.11800061261563144
+      },
+      "independent_PC_pair": [
+        64,
+        128
+      ],
+      "independent_reference_m": 256,
+      "independent_reference_error_at_fine_PC": {
+        "p_rms": 41.52792131835412,
+        "M_rms": 0.024759863713714178,
+        "p_max": 284.4933602306992,
+        "M_max": 0.18776612345007493,
+        "p_junction_max": 47.38958844449371,
+        "M_junction_max": 0.03160783643620668
+      },
+      "independent_reference_order": {
+        "p_rms": 1.9813134154418681,
+        "M_rms": 1.9818339037935309,
+        "p_max": 1.717601922053687,
+        "M_max": 1.7823741733452958,
+        "p_junction_max": 2.2065164971224216,
+        "M_junction_max": 2.242837461984035
+      },
+      "raw_reference_grid_pair": [
+        128,
+        256
+      ],
+      "raw_reference_change_at_fine_PC_points": {
+        "p_rms": 0.025225413360725188,
+        "M_rms": 1.4205320137316805e-05,
+        "p_max": 0.39229254610836506,
+        "M_max": 0.0002389407063887461,
+        "p_junction_max": 0.017354357987642288,
+        "M_junction_max": 1.0176271171502549e-05
+      },
+      "reference_change_over_PC_error": {
+        "p_rms": 0.0006074326034126899,
+        "M_rms": 0.0005737236804517893,
+        "p_max": 0.0013789163507726514,
+        "M_max": 0.0012725442800776464,
+        "p_junction_max": 0.00036620613424336935,
+        "M_junction_max": 0.0003219540569327188
+      }
+    },
+    {
+      "fluid": "h2",
+      "topology": "star",
+      "nominal_CFL": 0.5,
+      "Darcy_friction": 0.01,
+      "self_triple": [
+        16,
+        32,
+        64
+      ],
+      "self_order": {
+        "p_rms": 1.9412908856774875,
+        "M_rms": 1.9337846672009669,
+        "p_max": 1.5378286906740448,
+        "M_max": 1.8058132556915658,
+        "p_junction_max": 3.4515742109864216,
+        "M_junction_max": 2.4141709626165184
+      },
+      "self_fine_difference": {
+        "p_rms": 21.759751921203843,
+        "M_rms": 0.004170241450658635,
+        "p_max": 141.18627905007452,
+        "M_max": 0.030216703387057064,
+        "p_junction_max": 12.499845110811293,
+        "M_junction_max": 0.005954355658666088
+      },
+      "independent_PC_pair": [
+        32,
+        64
+      ],
+      "independent_reference_m": 256,
+      "independent_reference_error_at_fine_PC": {
+        "p_rms": 7.494534918777516,
+        "M_rms": 0.0014282527287854266,
+        "p_max": 55.7910054307431,
+        "M_max": 0.011654522543722567,
+        "p_junction_max": 5.772516217082739,
+        "M_junction_max": 0.00273079946316912
+      },
+      "independent_reference_order": {
+        "p_rms": 1.9421646417008165,
+        "M_rms": 1.953259318901992,
+        "p_max": 1.7766836903411145,
+        "M_max": 1.7859734869149904,
+        "p_junction_max": 1.6623908585851106,
+        "M_junction_max": 1.6692282431435412
+      },
+      "raw_reference_grid_pair": [
+        128,
+        256
+      ],
+      "raw_reference_change_at_fine_PC_points": {
+        "p_rms": 0.02059884558653749,
+        "M_rms": 3.7324379263120793e-06,
+        "p_max": 0.2596601638942957,
+        "M_max": 5.0661030147503006e-05,
+        "p_junction_max": 0.0072553930804133415,
+        "M_junction_max": 2.2556261347617124e-06
+      },
+      "reference_change_over_PC_error": {
+        "p_rms": 0.002748515526283985,
+        "M_rms": 0.0026132895467919823,
+        "p_max": 0.004654158172801318,
+        "M_max": 0.00434689880751832,
+        "p_junction_max": 0.0012568856989855293,
+        "M_junction_max": 0.0008259947920687063
+      }
+    },
+    {
+      "fluid": "h2",
+      "topology": "star",
+      "nominal_CFL": 1.0,
+      "Darcy_friction": 0.01,
+      "self_triple": [
+        16,
+        32,
+        64
+      ],
+      "self_order": {
+        "p_rms": 2.000308574680613,
+        "M_rms": 2.000251107505406,
+        "p_max": 1.9998858045588086,
+        "M_max": 2.000187852306793,
+        "p_junction_max": 1.9998490819360115,
+        "M_junction_max": 1.9993560462777191
+      },
+      "self_fine_difference": {
+        "p_rms": 0.26949364139979365,
+        "M_rms": 6.196374986977556e-05,
+        "p_max": 1.4856121260672808,
+        "M_max": 0.00038908609072052514,
+        "p_junction_max": 0.203598627820611,
+        "M_junction_max": 0.00010514245504822384
+      },
+      "independent_PC_pair": [
+        8,
+        16
+      ],
+      "independent_reference_m": 256,
+      "independent_reference_error_at_fine_PC": {
+        "p_rms": 1.4375869844824392,
+        "M_rms": 0.0003304964495856107,
+        "p_max": 7.922758894041181,
+        "M_max": 0.0020752877594674146,
+        "p_junction_max": 1.0857757609337568,
+        "M_junction_max": 0.0005605678324833718
+      },
+      "independent_reference_order": {
+        "p_rms": 2.000539379725517,
+        "M_rms": 2.000689179544861,
+        "p_max": 2.0002624894549745,
+        "M_max": 1.9993310439475256,
+        "p_junction_max": 1.999526486554364,
+        "M_junction_max": 1.9992915874047725
+      },
+      "raw_reference_grid_pair": [
+        128,
+        256
+      ],
+      "raw_reference_change_at_fine_PC_points": {
+        "p_rms": 0.01828136916942777,
+        "M_rms": 3.3943204469180127e-06,
+        "p_max": 0.14028572756797075,
+        "M_max": 3.5670944479315736e-05,
+        "p_junction_max": 0.0072553930804133415,
+        "M_junction_max": 2.2556261347617124e-06
+      },
+      "reference_change_over_PC_error": {
+        "p_rms": 0.012716704705009163,
+        "M_rms": 0.010270368868331093,
+        "p_max": 0.01770667635405157,
+        "M_max": 0.017188432937353247,
+        "p_junction_max": 0.006682220529747112,
+        "M_junction_max": 0.004023823708843695
+      }
+    },
+    {
+      "fluid": "h2",
+      "topology": "star",
+      "nominal_CFL": 2.0,
+      "Darcy_friction": 0.01,
+      "self_triple": [
+        32,
+        64,
+        128
+      ],
+      "self_order": {
+        "p_rms": 1.9439761068442687,
+        "M_rms": 1.9454227648756044,
+        "p_max": 1.6756616036393883,
+        "M_max": 1.5405999322572776,
+        "p_junction_max": 2.1995346025097953,
+        "M_junction_max": 2.029934062346209
+      },
+      "self_fine_difference": {
+        "p_rms": 21.915367384080607,
+        "M_rms": 0.004215914612156494,
+        "p_max": 131.31473016086966,
+        "M_max": 0.024843991410881117,
+        "p_junction_max": 18.957540380768478,
+        "M_junction_max": 0.007840474740660852
+      },
+      "independent_PC_pair": [
+        64,
+        128
+      ],
+      "independent_reference_m": 256,
+      "independent_reference_error_at_fine_PC": {
+        "p_rms": 7.521195946693704,
+        "M_rms": 0.0014411435148797911,
+        "p_max": 57.5316024152562,
+        "M_max": 0.011109863699592326,
+        "p_junction_max": 6.566784381866455,
+        "M_junction_max": 0.0026080260480583206
+      },
+      "independent_reference_order": {
+        "p_rms": 1.9426973006236792,
+        "M_rms": 1.9482177131942948,
+        "p_max": 1.689311892241578,
+        "M_max": 1.6623042485574269,
+        "p_junction_max": 1.9586138048703734,
+        "M_junction_max": 2.0022657670428017
+      },
+      "raw_reference_grid_pair": [
+        128,
+        256
+      ],
+      "raw_reference_change_at_fine_PC_points": {
+        "p_rms": 0.020573164092350674,
+        "M_rms": 3.7419513799679353e-06,
+        "p_max": 0.2626211019232869,
+        "M_max": 5.074845016395102e-05,
+        "p_junction_max": 0.0072553930804133415,
+        "M_junction_max": 2.2556261347617124e-06
+      },
+      "reference_change_over_PC_error": {
+        "p_rms": 0.0027353580784442366,
+        "M_rms": 0.0025965154346755392,
+        "p_max": 0.004564814656607673,
+        "M_max": 0.004567873336359043,
+        "p_junction_max": 0.001104862389032966,
+        "M_junction_max": 0.0008648786834169196
+      }
+    },
+    {
+      "fluid": "h2",
+      "topology": "star",
+      "nominal_CFL": 4.0,
+      "Darcy_friction": 0.01,
+      "self_triple": [
+        32,
+        64,
+        128
+      ],
+      "self_order": {
+        "p_rms": 1.9399922548067137,
+        "M_rms": 1.9847848539130608,
+        "p_max": 1.7457491078016154,
+        "M_max": 1.860221031838961,
+        "p_junction_max": 1.932160192620832,
+        "M_junction_max": 2.045345691189972
+      },
+      "self_fine_difference": {
+        "p_rms": 105.03930647210414,
+        "M_rms": 0.020219622934764023,
+        "p_max": 531.1964618517086,
+        "M_max": 0.09215586343105775,
+        "p_junction_max": 108.52529971953481,
+        "M_junction_max": 0.039836968897411396
+      },
+      "independent_PC_pair": [
+        64,
+        128
+      ],
+      "independent_reference_m": 256,
+      "independent_reference_error_at_fine_PC": {
+        "p_rms": 35.91611343820173,
+        "M_rms": 0.00689614819337984,
+        "p_max": 229.7782948128879,
+        "M_max": 0.04107058775814765,
+        "p_junction_max": 31.917293009348214,
+        "M_junction_max": 0.013041595036582976
+      },
+      "independent_reference_order": {
+        "p_rms": 1.9529041677805445,
+        "M_rms": 1.95599600520441,
+        "p_max": 1.6608408075230743,
+        "M_max": 1.6865240687899257,
+        "p_junction_max": 2.13757033230559,
+        "M_junction_max": 2.019562669499083
+      },
+      "raw_reference_grid_pair": [
+        128,
+        256
+      ],
+      "raw_reference_change_at_fine_PC_points": {
+        "p_rms": 0.020573164092350674,
+        "M_rms": 3.7419513799679353e-06,
+        "p_max": 0.2626211019232869,
+        "M_max": 5.074845016395102e-05,
+        "p_junction_max": 0.0072553930804133415,
+        "M_junction_max": 2.2556261347617124e-06
+      },
+      "reference_change_over_PC_error": {
+        "p_rms": 0.0005728115356286932,
+        "M_rms": 0.0005426146995449041,
+        "p_max": 0.0011429325913361113,
+        "M_max": 0.0012356397347608804,
+        "p_junction_max": 0.00022731855982549394,
+        "M_junction_max": 0.00017295630852165366
+      }
+    },
+    {
+      "fluid": "h2",
+      "topology": "loop",
+      "nominal_CFL": 0.5,
+      "Darcy_friction": 0.01,
+      "self_triple": [
+        16,
+        32,
+        64
+      ],
+      "self_order": {
+        "p_rms": 1.9187809054494958,
+        "M_rms": 1.9248612434515833,
+        "p_max": 1.7813502895748483,
+        "M_max": 1.8610020527391036,
+        "p_junction_max": 2.6958112971422974,
+        "M_junction_max": 3.7639785051361385
+      },
+      "self_fine_difference": {
+        "p_rms": 18.483918329778632,
+        "M_rms": 0.0033136415377905994,
+        "p_max": 130.56256412528455,
+        "M_max": 0.023482566427702523,
+        "p_junction_max": 24.0452384846285,
+        "M_junction_max": 0.0027594574771971914
+      },
+      "independent_PC_pair": [
+        32,
+        64
+      ],
+      "independent_reference_m": 256,
+      "independent_reference_error_at_fine_PC": {
+        "p_rms": 6.528125395173912,
+        "M_rms": 0.00116252176461707,
+        "p_max": 49.20900251343846,
+        "M_max": 0.008730734960412434,
+        "p_junction_max": 8.638011999428272,
+        "M_junction_max": 0.001449953008903826
+      },
+      "independent_reference_order": {
+        "p_rms": 1.8994724198285728,
+        "M_rms": 1.9161204286280988,
+        "p_max": 1.7962956910266379,
+        "M_max": 1.7533996072584628,
+        "p_junction_max": 1.9197802468232152,
+        "M_junction_max": 1.3434930589373162
+      },
+      "raw_reference_grid_pair": [
+        128,
+        256
+      ],
+      "raw_reference_change_at_fine_PC_points": {
+        "p_rms": 0.017059111278955427,
+        "M_rms": 2.777061758362435e-06,
+        "p_max": 0.23421800788491964,
+        "M_max": 4.002320983076402e-05,
+        "p_junction_max": 0.017468568868935108,
+        "M_junction_max": 1.2084204099593876e-06
+      },
+      "reference_change_over_PC_error": {
+        "p_rms": 0.0026131715073314647,
+        "M_rms": 0.002388825605580974,
+        "p_max": 0.0047596577033025035,
+        "M_max": 0.004584174186049664,
+        "p_junction_max": 0.0020222904147495172,
+        "M_junction_max": 0.000833420395377476
+      }
+    },
+    {
+      "fluid": "h2",
+      "topology": "loop",
+      "nominal_CFL": 1.0,
+      "Darcy_friction": 0.01,
+      "self_triple": [
+        16,
+        32,
+        64
+      ],
+      "self_order": {
+        "p_rms": 2.000083765971637,
+        "M_rms": 2.0002161535589935,
+        "p_max": 2.0000707446627253,
+        "M_max": 1.9999965657552587,
+        "p_junction_max": 1.9997598219638768,
+        "M_junction_max": 2.0073520447136253
+      },
+      "self_fine_difference": {
+        "p_rms": 0.14455707823066985,
+        "M_rms": 4.0184569668706555e-05,
+        "p_max": 1.13423453271389,
+        "M_max": 0.0003708759463449951,
+        "p_junction_max": 0.23533025942742825,
+        "M_junction_max": 5.863501807201743e-05
+      },
+      "independent_PC_pair": [
+        8,
+        16
+      ],
+      "independent_reference_m": 256,
+      "independent_reference_error_at_fine_PC": {
+        "p_rms": 0.7709675299838191,
+        "M_rms": 0.00021432763293777781,
+        "p_max": 6.04972303006798,
+        "M_max": 0.00197789566105655,
+        "p_junction_max": 1.2549415016546845,
+        "M_junction_max": 0.0003137838551268146
+      },
+      "independent_reference_order": {
+        "p_rms": 2.0007899602701924,
+        "M_rms": 2.0004867353247886,
+        "p_max": 2.0001811178731073,
+        "M_max": 2.0006177077496323,
+        "p_junction_max": 1.9992135156148045,
+        "M_junction_max": 2.003250120592821
+      },
+      "raw_reference_grid_pair": [
+        128,
+        256
+      ],
+      "raw_reference_change_at_fine_PC_points": {
+        "p_rms": 0.016934400163275822,
+        "M_rms": 2.7625412833111e-06,
+        "p_max": 0.17990620154887438,
+        "M_max": 3.2566382305532215e-05,
+        "p_junction_max": 0.017468568868935108,
+        "M_junction_max": 1.2084204099593876e-06
+      },
+      "reference_change_over_PC_error": {
+        "p_rms": 0.021965127589265967,
+        "M_rms": 0.012889337904987282,
+        "p_max": 0.029737923646209103,
+        "M_max": 0.01646516696848202,
+        "p_junction_max": 0.013919827215772358,
+        "M_junction_max": 0.003851123600578522
+      }
+    },
+    {
+      "fluid": "h2",
+      "topology": "loop",
+      "nominal_CFL": 2.0,
+      "Darcy_friction": 0.01,
+      "self_triple": [
+        32,
+        64,
+        128
+      ],
+      "self_order": {
+        "p_rms": 1.9770674853016614,
+        "M_rms": 1.9770487973302484,
+        "p_max": 1.9024397058603748,
+        "M_max": 1.7550157216847373,
+        "p_junction_max": 1.9195153312006301,
+        "M_junction_max": 2.1649272008931266
+      },
+      "self_fine_difference": {
+        "p_rms": 18.585603211454828,
+        "M_rms": 0.003360998688269344,
+        "p_max": 114.54683781508356,
+        "M_max": 0.023113927429168513,
+        "p_junction_max": 35.18963463883847,
+        "M_junction_max": 0.005694519698006939
+      },
+      "independent_PC_pair": [
+        64,
+        128
+      ],
+      "independent_reference_m": 256,
+      "independent_reference_error_at_fine_PC": {
+        "p_rms": 6.6580694051882645,
+        "M_rms": 0.0011867609033085658,
+        "p_max": 44.3341227946803,
+        "M_max": 0.008865657810265049,
+        "p_junction_max": 10.097818514332175,
+        "M_junction_max": 0.001794216523013592
+      },
+      "independent_reference_order": {
+        "p_rms": 1.8759947184638666,
+        "M_rms": 1.8983917040927085,
+        "p_max": 1.7333692035056683,
+        "M_max": 1.7778523015231564,
+        "p_junction_max": 2.165067754785126,
+        "M_junction_max": 2.061368271131631
+      },
+      "raw_reference_grid_pair": [
+        128,
+        256
+      ],
+      "raw_reference_change_at_fine_PC_points": {
+        "p_rms": 0.01707608606479972,
+        "M_rms": 2.77954862363153e-06,
+        "p_max": 0.23421800788491964,
+        "M_max": 4.1162772937752834e-05,
+        "p_junction_max": 0.017468568868935108,
+        "M_junction_max": 1.2084204099593876e-06
+      },
+      "reference_change_over_PC_error": {
+        "p_rms": 0.0025647203454342593,
+        "M_rms": 0.0023421302605119852,
+        "p_max": 0.0052830188829860805,
+        "M_max": 0.004642946278627263,
+        "p_junction_max": 0.0017299349205119282,
+        "M_junction_max": 0.0006735086844087843
+      }
+    },
+    {
+      "fluid": "h2",
+      "topology": "loop",
+      "nominal_CFL": 4.0,
+      "Darcy_friction": 0.01,
+      "self_triple": [
+        32,
+        64,
+        128
+      ],
+      "self_order": {
+        "p_rms": 1.9066773349437125,
+        "M_rms": 1.987779340133667,
+        "p_max": 1.6055862045055702,
+        "M_max": 1.6860440475381033,
+        "p_junction_max": 1.780562209474426,
+        "M_junction_max": 2.0442211571570192
+      },
+      "self_fine_difference": {
+        "p_rms": 92.03809514638213,
+        "M_rms": 0.016519224254820268,
+        "p_max": 536.0576193248853,
+        "M_max": 0.09198143687513749,
+        "p_junction_max": 151.02092445176095,
+        "M_junction_max": 0.032476220415986745
+      },
+      "independent_PC_pair": [
+        64,
+        128
+      ],
+      "independent_reference_m": 256,
+      "independent_reference_error_at_fine_PC": {
+        "p_rms": 30.29901978023086,
+        "M_rms": 0.0054876031199144,
+        "p_max": 183.429212173447,
+        "M_max": 0.036973297222665735,
+        "p_junction_max": 55.43828883301467,
+        "M_junction_max": 0.009488372562349134
+      },
+      "independent_reference_order": {
+        "p_rms": 1.9875161463206887,
+        "M_rms": 1.9856984403266424,
+        "p_max": 1.950112034664827,
+        "M_max": 1.723974788862676,
+        "p_junction_max": 1.8969021676911555,
+        "M_junction_max": 2.1449400241926626
+      },
+      "raw_reference_grid_pair": [
+        128,
+        256
+      ],
+      "raw_reference_change_at_fine_PC_points": {
+        "p_rms": 0.01707608606479972,
+        "M_rms": 2.77954862363153e-06,
+        "p_max": 0.23421800788491964,
+        "M_max": 4.1162772937752834e-05,
+        "p_junction_max": 0.017468568868935108,
+        "M_junction_max": 1.2084204099593876e-06
+      },
+      "reference_change_over_PC_error": {
+        "p_rms": 0.0005635854291214172,
+        "M_rms": 0.0005065141488721377,
+        "p_max": 0.001276884990725729,
+        "M_max": 0.0011133108494451186,
+        "p_junction_max": 0.0003150993516692421,
+        "M_junction_max": 0.00012735802710303848
+      }
+    }
+  ]
+}

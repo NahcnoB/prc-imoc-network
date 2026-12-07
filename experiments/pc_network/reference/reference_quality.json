@@ -1,0 +1,2536 @@
+{
+  "spatial": [
+    {
+      "fluid": "ng",
+      "topology": "star",
+      "coarse_m": 16,
+      "fine_m": 32,
+      "pooled": {
+        "p_rms": 8.268188195672149,
+        "M_rms": 0.005407612045457942,
+        "p_max": 48.923894132487476,
+        "M_max": 0.04518876978201547
+      },
+      "per_time": [
+        {
+          "tau": 2,
+          "p_rms": 3.92449426760903,
+          "M_rms": 0.002392743435976541,
+          "p_max": 40.35675749182701,
+          "M_max": 0.024694889371772888
+        },
+        {
+          "tau": 4,
+          "p_rms": 8.205558792961314,
+          "M_rms": 0.006173391980266781,
+          "p_max": 47.25848619546741,
+          "M_max": 0.04518876978201547
+        },
+        {
+          "tau": 6,
+          "p_rms": 9.93487354481153,
+          "M_rms": 0.006163555276516545,
+          "p_max": 48.923894132487476,
+          "M_max": 0.037507142000064775
+        },
+        {
+          "tau": 8,
+          "p_rms": 9.59255864947263,
+          "M_rms": 0.005928209577741102,
+          "p_max": 39.13820140156895,
+          "M_max": 0.030449488059437257
+        }
+      ]
+    },
+    {
+      "fluid": "ng",
+      "topology": "star",
+      "coarse_m": 32,
+      "fine_m": 64,
+      "pooled": {
+        "p_rms": 1.240465209433382,
+        "M_rms": 0.0008033933489122399,
+        "p_max": 10.89246482681483,
+        "M_max": 0.008042866263110682
+      },
+      "per_time": [
+        {
+          "tau": 2,
+          "p_rms": 0.5299329857211683,
+          "M_rms": 0.0003232242889313397,
+          "p_max": 5.379827126860619,
+          "M_max": 0.003288040581864493
+        },
+        {
+          "tau": 4,
+          "p_rms": 1.2119891330317998,
+          "M_rms": 0.0008597062639130544,
+          "p_max": 9.46489704027772,
+          "M_max": 0.008042866263110682
+        },
+        {
+          "tau": 6,
+          "p_rms": 1.5319015513748362,
+          "M_rms": 0.0008663722013794583,
+          "p_max": 10.89246482681483,
+          "M_max": 0.006430386993540038
+        },
+        {
+          "tau": 8,
+          "p_rms": 1.4347636572659832,
+          "M_rms": 0.0009937775907194202,
+          "p_max": 7.729381093755364,
+          "M_max": 0.006545195931613179
+        }
+      ],
+      "order": {
+        "p_rms": 2.736689953504129,
+        "M_rms": 2.7508132302251207,
+        "p_max": 2.167208786172719,
+        "M_max": 2.490182645447342
+      }
+    },
+    {
+      "fluid": "ng",
+      "topology": "star",
+      "coarse_m": 64,
+      "fine_m": 128,
+      "pooled": {
+        "p_rms": 0.1564435047910288,
+        "M_rms": 0.00010243794431658898,
+        "p_max": 1.4584338553249836,
+        "M_max": 0.0012643160436809353
+      },
+      "per_time": [
+        {
+          "tau": 2,
+          "p_rms": 0.06013539291320705,
+          "M_rms": 3.668382847064663e-05,
+          "p_max": 0.9031230984255672,
+          "M_max": 0.0005522401102098229
+        },
+        {
+          "tau": 4,
+          "p_rms": 0.13715553149142404,
+          "M_rms": 0.00010209643145541504,
+          "p_max": 1.4338410450145602,
+          "M_max": 0.0012643160436809353
+        },
+        {
+          "tau": 6,
+          "p_rms": 0.19226944192387924,
+          "M_rms": 0.00010672325921958521,
+          "p_max": 1.4584338553249836,
+          "M_max": 0.0008410701051945191
+        },
+        {
+          "tau": 8,
+          "p_rms": 0.19622139834371236,
+          "M_rms": 0.00013716738350493337,
+          "p_max": 1.0528346290811896,
+          "M_max": 0.0010086917873222134
+        }
+      ],
+      "order": {
+        "p_rms": 2.987167606178071,
+        "M_rms": 2.9713563108146435,
+        "p_max": 2.9008385926473665,
+        "M_max": 2.669352589046071
+      }
+    },
+    {
+      "fluid": "ng",
+      "topology": "star",
+      "coarse_m": 128,
+      "fine_m": 256,
+      "pooled": {
+        "p_rms": 0.024779015306702026,
+        "M_rms": 1.57291565795795e-05,
+        "p_max": 0.3217427134513855,
+        "M_max": 0.0002209647249813429
+      },
+      "per_time": [
+        {
+          "tau": 2,
+          "p_rms": 0.007825271353607352,
+          "M_rms": 4.77014912254305e-06,
+          "p_max": 0.16214426886290312,
+          "M_max": 9.913398532290785e-05
+        },
+        {
+          "tau": 4,
+          "p_rms": 0.021565620343170153,
+          "M_rms": 1.591410158641056e-05,
+          "p_max": 0.25666867196559906,
+          "M_max": 0.0002209647249813429
+        },
+        {
+          "tau": 6,
+          "p_rms": 0.031027658178972052,
+          "M_rms": 1.758253537723086e-05,
+          "p_max": 0.3217427134513855,
+          "M_max": 0.00020512946008821586
+        },
+        {
+          "tau": 8,
+          "p_rms": 0.031096172974573896,
+          "M_rms": 2.0111364065479204e-05,
+          "p_max": 0.23468505404889584,
+          "M_max": 0.000208163963751673
+        }
+      ],
+      "order": {
+        "p_rms": 2.6584509996528882,
+        "M_rms": 2.7032369883970047,
+        "p_max": 2.180440575822301,
+        "M_max": 2.516469162138375
+      }
+    },
+    {
+      "fluid": "ng",
+      "topology": "loop",
+      "coarse_m": 16,
+      "fine_m": 32,
+      "pooled": {
+        "p_rms": 7.782780574511705,
+        "M_rms": 0.0045964678928018,
+        "p_max": 69.32316795457155,
+        "M_max": 0.042306589376238435
+      },
+      "per_time": [
+        {
+          "tau": 2,
+          "p_rms": 2.800069454342061,
+          "M_rms": 0.0017076384673519473,
+          "p_max": 41.132390826009214,
+          "M_max": 0.0251485059529184
+        },
+        {
+          "tau": 4,
+          "p_rms": 8.915024176463952,
+          "M_rms": 0.0047874300619505,
+          "p_max": 69.32316795457155,
+          "M_max": 0.042306589376238435
+        },
+        {
+          "tau": 6,
+          "p_rms": 8.81779619028685,
+          "M_rms": 0.005635661914264274,
+          "p_max": 52.78779455181211,
+          "M_max": 0.037553336042975616
+        },
+        {
+          "tau": 8,
+          "p_rms": 8.787213393020195,
+          "M_rms": 0.005187857690135202,
+          "p_max": 45.067896313034,
+          "M_max": 0.028847408106074113
+        }
+      ]
+    },
+    {
+      "fluid": "ng",
+      "topology": "loop",
+      "coarse_m": 32,
+      "fine_m": 64,
+      "pooled": {
+        "p_rms": 1.9032961320575352,
+        "M_rms": 0.0010736257025262725,
+        "p_max": 17.42389496229589,
+        "M_max": 0.010902537291926251
+      },
+      "per_time": [
+        {
+          "tau": 2,
+          "p_rms": 0.3729374785414849,
+          "M_rms": 0.00022757730083107524,
+          "p_max": 5.36840289644897,
+          "M_max": 0.0032828193268095163
+        },
+        {
+          "tau": 4,
+          "p_rms": 1.5676059827833744,
+          "M_rms": 0.0007482635308259808,
+          "p_max": 16.571002625860274,
+          "M_max": 0.007039693861248253
+        },
+        {
+          "tau": 6,
+          "p_rms": 2.1643961204134046,
+          "M_rms": 0.001334718458644382,
+          "p_max": 16.4531060885638,
+          "M_max": 0.01034489854264109
+        },
+        {
+          "tau": 8,
+          "p_rms": 2.6849698730155227,
+          "M_rms": 0.0014891358209499805,
+          "p_max": 17.42389496229589,
+          "M_max": 0.010902537291926251
+        }
+      ],
+      "order": {
+        "p_rms": 2.0317856361230016,
+        "M_rms": 2.0980345480568885,
+        "p_max": 1.9922704226985573,
+        "M_max": 1.9562184597199537
+      }
+    },
+    {
+      "fluid": "ng",
+      "topology": "loop",
+      "coarse_m": 64,
+      "fine_m": 128,
+      "pooled": {
+        "p_rms": 0.18861231314361204,
+        "M_rms": 0.00010725656719304523,
+        "p_max": 2.1528951302170753,
+        "M_max": 0.0014207645921544554
+      },
+      "per_time": [
+        {
+          "tau": 2,
+          "p_rms": 0.04283890338700992,
+          "M_rms": 2.614286940991577e-05,
+          "p_max": 0.9043285427615047,
+          "M_max": 0.000553234437703054
+        },
+        {
+          "tau": 4,
+          "p_rms": 0.15843473321395618,
+          "M_rms": 8.099883287473423e-05,
+          "p_max": 1.5675981985405087,
+          "M_max": 0.0009510199475357695
+        },
+        {
+          "tau": 6,
+          "p_rms": 0.20833256152479476,
+          "M_rms": 0.00013115186460078287,
+          "p_max": 1.7927473792806268,
+          "M_max": 0.0014207645921544554
+        },
+        {
+          "tau": 8,
+          "p_rms": 0.268252168964343,
+          "M_rms": 0.0001468700537476234,
+          "p_max": 2.1528951302170753,
+          "M_max": 0.0012951383685901874
+        }
+      ],
+      "order": {
+        "p_rms": 3.3350042792423347,
+        "M_rms": 3.323353225028448,
+        "p_max": 3.016717210953992,
+        "M_max": 2.9399244871674814
+      }
+    },
+    {
+      "fluid": "ng",
+      "topology": "loop",
+      "coarse_m": 128,
+      "fine_m": 256,
+      "pooled": {
+        "p_rms": 0.02522541336072518,
+        "M_rms": 1.42053201373168e-05,
+        "p_max": 0.39229254610836506,
+        "M_max": 0.0002389407063887461
+      },
+      "per_time": [
+        {
+          "tau": 2,
+          "p_rms": 0.005545155937561275,
+          "M_rms": 3.3812902392536974e-06,
+          "p_max": 0.1625648234039545,
+          "M_max": 9.943403177459231e-05
+        },
+        {
+          "tau": 4,
+          "p_rms": 0.021305670746451247,
+          "M_rms": 1.0818354364109495e-05,
+          "p_max": 0.30495648365467787,
+          "M_max": 0.0001609661411379193
+        },
+        {
+          "tau": 6,
+          "p_rms": 0.028446097016541456,
+          "M_rms": 1.7782578847406995e-05,
+          "p_max": 0.37028057780116796,
+          "M_max": 0.00022912677314934626
+        },
+        {
+          "tau": 8,
+          "p_rms": 0.035375487573675396,
+          "M_rms": 1.9038761921954554e-05,
+          "p_max": 0.39229254610836506,
+          "M_max": 0.0002389407063887461
+        }
+      ],
+      "order": {
+        "p_rms": 2.902474046670496,
+        "M_rms": 2.916562734730366,
+        "p_max": 2.4562762176693096,
+        "M_max": 2.571942972770124
+      }
+    },
+    {
+      "fluid": "h2",
+      "topology": "star",
+      "coarse_m": 16,
+      "fine_m": 32,
+      "pooled": {
+        "p_rms": 5.9697902689792794,
+        "M_rms": 0.0011058454691663232,
+        "p_max": 39.09950495604426,
+        "M_max": 0.007854342752686705
+      },
+      "per_time": [
+        {
+          "tau": 2,
+          "p_rms": 2.9657132048112875,
+          "M_rms": 0.0005208067704749504,
+          "p_max": 31.7602037768811,
+          "M_max": 0.005606381916909875
+        },
+        {
+          "tau": 4,
+          "p_rms": 5.687512969438145,
+          "M_rms": 0.0012439010139801401,
+          "p_max": 37.06518473196775,
+          "M_max": 0.007854342752686705
+        },
+        {
+          "tau": 6,
+          "p_rms": 7.6986236622149065,
+          "M_rms": 0.0011480960625481322,
+          "p_max": 39.09950495604426,
+          "M_max": 0.00658643787437363
+        },
+        {
+          "tau": 8,
+          "p_rms": 6.491649908864802,
+          "M_rms": 0.0013247349973148775,
+          "p_max": 28.485650783404708,
+          "M_max": 0.006328593075705657
+        }
+      ]
+    },
+    {
+      "fluid": "h2",
+      "topology": "star",
+      "coarse_m": 32,
+      "fine_m": 64,
+      "pooled": {
+        "p_rms": 0.9493438090464837,
+        "M_rms": 0.00017775673339897666,
+        "p_max": 7.569154576398432,
+        "M_max": 0.0015586044964752688
+      },
+      "per_time": [
+        {
+          "tau": 2,
+          "p_rms": 0.45249253668049133,
+          "M_rms": 7.953476853404738e-05,
+          "p_max": 4.611319383606315,
+          "M_max": 0.0008117441600941078
+        },
+        {
+          "tau": 4,
+          "p_rms": 0.940923926116367,
+          "M_rms": 0.00018455615749162044,
+          "p_max": 6.583066217601299,
+          "M_max": 0.0015586044964752688
+        },
+        {
+          "tau": 6,
+          "p_rms": 1.146892290544374,
+          "M_rms": 0.00019368780491775742,
+          "p_max": 7.569154576398432,
+          "M_max": 0.0014349661141398462
+        },
+        {
+          "tau": 8,
+          "p_rms": 1.0952467368130532,
+          "M_rms": 0.0002202001467460999,
+          "p_max": 5.620231910608709,
+          "M_max": 0.0015325163352974958
+        }
+      ],
+      "order": {
+        "p_rms": 2.652677682172603,
+        "M_rms": 2.637173682399286,
+        "p_max": 2.368946266497355,
+        "M_max": 2.333235673056311
+      }
+    },
+    {
+      "fluid": "h2",
+      "topology": "star",
+      "coarse_m": 64,
+      "fine_m": 128,
+      "pooled": {
+        "p_rms": 0.12489959334911868,
+        "M_rms": 2.362915446607927e-05,
+        "p_max": 1.3518915949389338,
+        "M_max": 0.0002417851858389497
+      },
+      "per_time": [
+        {
+          "tau": 2,
+          "p_rms": 0.04710779906173757,
+          "M_rms": 8.274413743695951e-06,
+          "p_max": 0.7290781596675515,
+          "M_max": 0.00012844955732127517
+        },
+        {
+          "tau": 4,
+          "p_rms": 0.10080957237429117,
+          "M_rms": 2.2010523851412963e-05,
+          "p_max": 0.9621696583926678,
+          "M_max": 0.0002417851858389497
+        },
+        {
+          "tau": 6,
+          "p_rms": 0.15696310344472783,
+          "M_rms": 2.560727510043104e-05,
+          "p_max": 1.3518915949389338,
+          "M_max": 0.00021544842068776937
+        },
+        {
+          "tau": 8,
+          "p_rms": 0.15931259591561497,
+          "M_rms": 3.201071917409381e-05,
+          "p_max": 0.9828123552724719,
+          "M_max": 0.0002361380760684817
+        }
+      ],
+      "order": {
+        "p_rms": 2.9261618804538045,
+        "M_rms": 2.911264299290564,
+        "p_max": 2.485152700008584,
+        "M_max": 2.6884571249583584
+      }
+    },
+    {
+      "fluid": "h2",
+      "topology": "star",
+      "coarse_m": 128,
+      "fine_m": 256,
+      "pooled": {
+        "p_rms": 0.02057316409235067,
+        "M_rms": 3.741951379967936e-06,
+        "p_max": 0.2626211019232869,
+        "M_max": 5.074845016395102e-05
+      },
+      "per_time": [
+        {
+          "tau": 2,
+          "p_rms": 0.006280517223579067,
+          "M_rms": 1.1035166915172904e-06,
+          "p_max": 0.1294849794358015,
+          "M_max": 2.2802496452811738e-05
+        },
+        {
+          "tau": 4,
+          "p_rms": 0.016809473135679574,
+          "M_rms": 3.561438214616193e-06,
+          "p_max": 0.19001957960426807,
+          "M_max": 5.074845016395102e-05
+        },
+        {
+          "tau": 6,
+          "p_rms": 0.026375059793889127,
+          "M_rms": 4.240133821811712e-06,
+          "p_max": 0.2626211019232869,
+          "M_max": 4.743935004203337e-05
+        },
+        {
+          "tau": 8,
+          "p_rms": 0.025987944517739652,
+          "M_rms": 4.912074352889859e-06,
+          "p_max": 0.19070120342075825,
+          "M_max": 5.0661030147503006e-05
+        }
+      ],
+      "order": {
+        "p_rms": 2.601933181485499,
+        "M_rms": 2.658705287007276,
+        "p_max": 2.3639247215857266,
+        "M_max": 2.252290184681597
+      }
+    },
+    {
+      "fluid": "h2",
+      "topology": "loop",
+      "coarse_m": 16,
+      "fine_m": 32,
+      "pooled": {
+        "p_rms": 5.461566184947962,
+        "M_rms": 0.0009287423236318188,
+        "p_max": 49.194993333891034,
+        "M_max": 0.00875596282020119
+      },
+      "per_time": [
+        {
+          "tau": 2,
+          "p_rms": 2.1174336212557896,
+          "M_rms": 0.00037184469712665157,
+          "p_max": 32.173910797573626,
+          "M_max": 0.005677529698661532
+        },
+        {
+          "tau": 4,
+          "p_rms": 5.994588320495858,
+          "M_rms": 0.0009314214939104978,
+          "p_max": 49.194993333891034,
+          "M_max": 0.00875596282020119
+        },
+        {
+          "tau": 6,
+          "p_rms": 6.101324247653671,
+          "M_rms": 0.0011345984865560445,
+          "p_max": 36.87884270399809,
+          "M_max": 0.00760347225507374
+        },
+        {
+          "tau": 8,
+          "p_rms": 6.455234226781533,
+          "M_rms": 0.0010756955940344737,
+          "p_max": 28.50471597351134,
+          "M_max": 0.005159338806198122
+        }
+      ]
+    },
+    {
+      "fluid": "h2",
+      "topology": "loop",
+      "coarse_m": 32,
+      "fine_m": 64,
+      "pooled": {
+        "p_rms": 1.2897922786221543,
+        "M_rms": 0.00020532171081030014,
+        "p_max": 11.980280262418091,
+        "M_max": 0.0019440669831336521
+      },
+      "per_time": [
+        {
+          "tau": 2,
+          "p_rms": 0.31902540810222474,
+          "M_rms": 5.6090111159850835e-05,
+          "p_max": 4.592334899120033,
+          "M_max": 0.0008085771112096296
+        },
+        {
+          "tau": 4,
+          "p_rms": 1.1461405741397095,
+          "M_rms": 0.0001560043019791226,
+          "p_max": 11.980280262418091,
+          "M_max": 0.0013791753500704829
+        },
+        {
+          "tau": 6,
+          "p_rms": 1.4285392868939768,
+          "M_rms": 0.00025509546919451364,
+          "p_max": 10.58284746389836,
+          "M_max": 0.0019440669831336521
+        },
+        {
+          "tau": 8,
+          "p_rms": 1.7883278690077131,
+          "M_rms": 0.0002758094967741092,
+          "p_max": 8.572395321913064,
+          "M_max": 0.0015485876301895019
+        }
+      ],
+      "order": {
+        "p_rms": 2.0821759866849088,
+        "M_rms": 2.1773921946032093,
+        "p_max": 2.0378498388572455,
+        "M_max": 2.1711879004377743
+      }
+    },
+    {
+      "fluid": "h2",
+      "topology": "loop",
+      "coarse_m": 64,
+      "fine_m": 128,
+      "pooled": {
+        "p_rms": 0.1261536346098664,
+        "M_rms": 2.054750791584456e-05,
+        "p_max": 1.1821458609774709,
+        "M_max": 0.00026339491526172765
+      },
+      "per_time": [
+        {
+          "tau": 2,
+          "p_rms": 0.033604945692413096,
+          "M_rms": 5.904218847589292e-06,
+          "p_max": 0.7303534671664238,
+          "M_max": 0.00012867459137133608
+        },
+        {
+          "tau": 4,
+          "p_rms": 0.11309513363982253,
+          "M_rms": 1.676403771400206e-05,
+          "p_max": 1.127056966535747,
+          "M_max": 0.00019819377003038596
+        },
+        {
+          "tau": 6,
+          "p_rms": 0.13757613812497202,
+          "M_rms": 2.5184239462335193e-05,
+          "p_max": 1.1821458609774709,
+          "M_max": 0.00026339491526172765
+        },
+        {
+          "tau": 8,
+          "p_rms": 0.1755333663203039,
+          "M_rms": 2.7178330490186958e-05,
+          "p_max": 1.1717756278812885,
+          "M_max": 0.00021012586910096331
+        }
+      ],
+      "order": {
+        "p_rms": 3.3538850604653905,
+        "M_rms": 3.3208508529469083,
+        "p_max": 3.3411816975463915,
+        "M_max": 2.8837785277856414
+      }
+    },
+    {
+      "fluid": "h2",
+      "topology": "loop",
+      "coarse_m": 128,
+      "fine_m": 256,
+      "pooled": {
+        "p_rms": 0.017076086064799715,
+        "M_rms": 2.7795486236315305e-06,
+        "p_max": 0.23421800788491964,
+        "M_max": 4.1162772937752834e-05
+      },
+      "per_time": [
+        {
+          "tau": 2,
+          "p_rms": 0.00447549997129976,
+          "M_rms": 7.86559030435264e-07,
+          "p_max": 0.12962241936475039,
+          "M_max": 2.2825241435597832e-05
+        },
+        {
+          "tau": 4,
+          "p_rms": 0.015463772021554655,
+          "M_rms": 2.2741998637245895e-06,
+          "p_max": 0.1958442535251379,
+          "M_max": 3.313020005002443e-05
+        },
+        {
+          "tau": 6,
+          "p_rms": 0.018885695582069557,
+          "M_rms": 3.4238238651837395e-06,
+          "p_max": 0.23421800788491964,
+          "M_max": 4.1162772937752834e-05
+        },
+        {
+          "tau": 8,
+          "p_rms": 0.02346365313465629,
+          "M_rms": 3.6592802866413243e-06,
+          "p_max": 0.21588013600558043,
+          "M_max": 3.8110930284718236e-05
+        }
+      ],
+      "order": {
+        "p_rms": 2.8851325282470435,
+        "M_rms": 2.8860409036806276,
+        "p_max": 2.335484148727473,
+        "M_max": 2.6778154171519457
+      }
+    }
+  ],
+  "time_halving": [
+    {
+      "fluid": "ng",
+      "topology": "star",
+      "m": 64,
+      "pooled": {
+        "p_rms": 0.007465929674688271,
+        "M_rms": 5.052761350111047e-06,
+        "p_max": 0.03715623077005148,
+        "M_max": 3.28054896527874e-05
+      },
+      "per_time": [
+        {
+          "tau": 2,
+          "p_rms": 0.0022052219502338237,
+          "M_rms": 1.3448682382720975e-06,
+          "p_max": 0.019549335353076458,
+          "M_max": 1.1911284914845055e-05
+        },
+        {
+          "tau": 4,
+          "p_rms": 0.008495867904316659,
+          "M_rms": 5.9512998489850675e-06,
+          "p_max": 0.03715623077005148,
+          "M_max": 3.28054896527874e-05
+        },
+        {
+          "tau": 6,
+          "p_rms": 0.009387935661066191,
+          "M_rms": 5.776196810185001e-06,
+          "p_max": 0.03278240282088518,
+          "M_max": 2.1378956692075235e-05
+        },
+        {
+          "tau": 8,
+          "p_rms": 0.0076015993288159,
+          "M_rms": 5.615202488234049e-06,
+          "p_max": 0.027640683576464653,
+          "M_max": 2.024432962066669e-05
+        }
+      ]
+    },
+    {
+      "fluid": "ng",
+      "topology": "loop",
+      "m": 64,
+      "pooled": {
+        "p_rms": 0.007951544557198603,
+        "M_rms": 4.465261391299072e-06,
+        "p_max": 0.04527364205569029,
+        "M_max": 3.8032573229429545e-05
+      },
+      "per_time": [
+        {
+          "tau": 2,
+          "p_rms": 0.001560182572605558,
+          "M_rms": 9.516405418450252e-07,
+          "p_max": 0.01945605594664812,
+          "M_max": 1.185664856961921e-05
+        },
+        {
+          "tau": 4,
+          "p_rms": 0.007233574069028364,
+          "M_rms": 3.8139961457613413e-06,
+          "p_max": 0.035979535430669785,
+          "M_max": 2.1920648382689478e-05
+        },
+        {
+          "tau": 6,
+          "p_rms": 0.009082215564088121,
+          "M_rms": 5.447836060403016e-06,
+          "p_max": 0.03893415816128254,
+          "M_max": 3.8032573229429545e-05
+        },
+        {
+          "tau": 8,
+          "p_rms": 0.010754665980676145,
+          "M_rms": 5.884142512610616e-06,
+          "p_max": 0.04527364205569029,
+          "M_max": 2.260659093877848e-05
+        }
+      ]
+    },
+    {
+      "fluid": "h2",
+      "topology": "star",
+      "m": 64,
+      "pooled": {
+        "p_rms": 0.006848779155685996,
+        "M_rms": 1.2166886934198993e-06,
+        "p_max": 0.03656914830207825,
+        "M_max": 7.140130293237235e-06
+      },
+      "per_time": [
+        {
+          "tau": 2,
+          "p_rms": 0.0018434041450886044,
+          "M_rms": 3.2481598791620263e-07,
+          "p_max": 0.018949035555124283,
+          "M_max": 3.3356415762852976e-06
+        },
+        {
+          "tau": 4,
+          "p_rms": 0.007116797122438358,
+          "M_rms": 1.4337858275956633e-06,
+          "p_max": 0.02817041613161564,
+          "M_max": 7.140130293237235e-06
+        },
+        {
+          "tau": 6,
+          "p_rms": 0.00846690124292556,
+          "M_rms": 1.4499760099161364e-06,
+          "p_max": 0.033224054612219334,
+          "M_max": 5.07841659669328e-06
+        },
+        {
+          "tau": 8,
+          "p_rms": 0.007866876566459194,
+          "M_rms": 1.2874967386486102e-06,
+          "p_max": 0.03656914830207825,
+          "M_max": 4.851170030129026e-06
+        }
+      ]
+    },
+    {
+      "fluid": "h2",
+      "topology": "loop",
+      "m": 64,
+      "pooled": {
+        "p_rms": 0.00660002205775187,
+        "M_rms": 1.1203384915185763e-06,
+        "p_max": 0.03551766276359558,
+        "M_max": 1.0751932499886152e-05
+      },
+      "per_time": [
+        {
+          "tau": 2,
+          "p_rms": 0.0013041464934343107,
+          "M_rms": 2.2978760733332853e-07,
+          "p_max": 0.018004155717790127,
+          "M_max": 3.172061457945574e-06
+        },
+        {
+          "tau": 4,
+          "p_rms": 0.006161776037472351,
+          "M_rms": 9.331422110756765e-07,
+          "p_max": 0.03210944775491953,
+          "M_max": 5.656773891971056e-06
+        },
+        {
+          "tau": 6,
+          "p_rms": 0.007369460767334425,
+          "M_rms": 1.404316860613877e-06,
+          "p_max": 0.0315218074247241,
+          "M_max": 1.0751932499886152e-05
+        },
+        {
+          "tau": 8,
+          "p_rms": 0.00895901393221699,
+          "M_rms": 1.4577279467489404e-06,
+          "p_max": 0.03551766276359558,
+          "M_max": 6.674922586213938e-06
+        }
+      ]
+    }
+  ],
+  "metadata": [
+    {
+      "fluid": "ng",
+      "topology": "star",
+      "method": "Riemann-invariant MOL, SBP(4,2) nodal derivative, classical RK4, weak characteristic SAT at every stage; numerical endpoint trace reconstruction on output copy only",
+      "m": 16,
+      "N": [
+        160,
+        128,
+        192
+      ],
+      "cfl_limit": 0.4,
+      "dtau": 0.002369668246445498,
+      "steps": 3376,
+      "final_tau": 8.0,
+      "elapsed_s_not_benchmark": 4.07781587500358,
+      "pressure_min": 4735418.400407507,
+      "pressure_max": 5410480.584486021,
+      "max_mach_at_snapshots": 0.13647297838518085,
+      "max_junction_mass_residual": 1.4210854715202004e-14,
+      "max_common_pressure_difference": 0.0,
+      "max_native_boundary_pressure_mismatch_Pa": 1.867187114432454,
+      "eos_table": "ARCHIVED_WORK/pc_network_friction_20261015/reference/eos/ng_eos.csv",
+      "eos_table_sha256": "846a0a616aeb3c464d8c03d1482ec9e8b1c28c61049355e510cf66cd80288c70",
+      "reference_script_sha256": "137b3aa788a48bf871dcab285b0185c554288853c4d1948ebe4dcbe7a5e77725",
+      "topology_data": {
+        "nodes": 4,
+        "pressure_nodes": [
+          0,
+          2,
+          3
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            1000.0,
+            0.5
+          ],
+          [
+            1,
+            2,
+            800.0,
+            0.4
+          ],
+          [
+            1,
+            3,
+            1200.0,
+            0.6
+          ]
+        ]
+      },
+      "fixed_Darcy_f": 0.01,
+      "pipe_efficiency": 1.0,
+      "source": "both w+ and w- receive -f*q*abs(q)/(2*D*rho(p)), q=M/A; no gravity",
+      "pressure_min_all_RK_stages_Pa": 4731864.9975650525,
+      "pressure_max_all_RK_stages_Pa": 6000017.666635196,
+      "wave_speed_max_all_RK_stages_m_s": 324.55901054290587,
+      "max_mach_all_RK_stages": 0.16283350047432832,
+      "max_actual_CFL_all_RK_stages": 0.38182913886544856,
+      "max_source_decay_rate_times_dt": 0.007525544479097932,
+      "RK_stages_checked": 13504,
+      "initial": "p0=5MPa,M=0",
+      "boundary": "B0 p=5MPa+1MPa sin^6(pi*tau/2) for0<tau<2; other pressure ends5MPa",
+      "snapshots_tau": [
+        2,
+        4,
+        6,
+        8
+      ]
+    },
+    {
+      "fluid": "ng",
+      "topology": "star",
+      "method": "Riemann-invariant MOL, SBP(4,2) nodal derivative, classical RK4, weak characteristic SAT at every stage; numerical endpoint trace reconstruction on output copy only",
+      "m": 32,
+      "N": [
+        320,
+        256,
+        384
+      ],
+      "cfl_limit": 0.4,
+      "dtau": 0.001184834123222749,
+      "steps": 6752,
+      "final_tau": 8.0,
+      "elapsed_s_not_benchmark": 9.274308207968716,
+      "pressure_min": 4735416.63387633,
+      "pressure_max": 5410481.742845831,
+      "max_mach_at_snapshots": 0.13647299641602662,
+      "max_junction_mass_residual": 5.684341886080802e-14,
+      "max_common_pressure_difference": 0.0,
+      "max_native_boundary_pressure_mismatch_Pa": 0.2366972016170621,
+      "eos_table": "ARCHIVED_WORK/pc_network_friction_20261015/reference/eos/ng_eos.csv",
+      "eos_table_sha256": "846a0a616aeb3c464d8c03d1482ec9e8b1c28c61049355e510cf66cd80288c70",
+      "reference_script_sha256": "137b3aa788a48bf871dcab285b0185c554288853c4d1948ebe4dcbe7a5e77725",
+      "topology_data": {
+        "nodes": 4,
+        "pressure_nodes": [
+          0,
+          2,
+          3
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            1000.0,
+            0.5
+          ],
+          [
+            1,
+            2,
+            800.0,
+            0.4
+          ],
+          [
+            1,
+            3,
+            1200.0,
+            0.6
+          ]
+        ]
+      },
+      "fixed_Darcy_f": 0.01,
+      "pipe_efficiency": 1.0,
+      "source": "both w+ and w- receive -f*q*abs(q)/(2*D*rho(p)), q=M/A; no gravity",
+      "pressure_min_all_RK_stages_Pa": 4731857.285846734,
+      "pressure_max_all_RK_stages_Pa": 6000003.845457628,
+      "wave_speed_max_all_RK_stages_m_s": 324.55907662036276,
+      "max_mach_all_RK_stages": 0.1628309967483863,
+      "max_actual_CFL_all_RK_stages": 0.381829216602617,
+      "max_source_decay_rate_times_dt": 0.0037627285096866097,
+      "RK_stages_checked": 27008,
+      "initial": "p0=5MPa,M=0",
+      "boundary": "B0 p=5MPa+1MPa sin^6(pi*tau/2) for0<tau<2; other pressure ends5MPa",
+      "snapshots_tau": [
+        2,
+        4,
+        6,
+        8
+      ]
+    },
+    {
+      "fluid": "ng",
+      "topology": "star",
+      "method": "Riemann-invariant MOL, SBP(4,2) nodal derivative, classical RK4, weak characteristic SAT at every stage; numerical endpoint trace reconstruction on output copy only",
+      "m": 64,
+      "N": [
+        640,
+        512,
+        768
+      ],
+      "cfl_limit": 0.4,
+      "dtau": 0.0005924170616113745,
+      "steps": 13504,
+      "final_tau": 8.0,
+      "elapsed_s_not_benchmark": 22.40820074995281,
+      "pressure_min": 4735414.364257781,
+      "pressure_max": 5410482.154097445,
+      "max_mach_at_snapshots": 0.13647299752380543,
+      "max_junction_mass_residual": 5.684341886080802e-14,
+      "max_common_pressure_difference": 0.0,
+      "max_native_boundary_pressure_mismatch_Pa": 0.029156128875911236,
+      "eos_table": "ARCHIVED_WORK/pc_network_friction_20261015/reference/eos/ng_eos.csv",
+      "eos_table_sha256": "846a0a616aeb3c464d8c03d1482ec9e8b1c28c61049355e510cf66cd80288c70",
+      "reference_script_sha256": "137b3aa788a48bf871dcab285b0185c554288853c4d1948ebe4dcbe7a5e77725",
+      "topology_data": {
+        "nodes": 4,
+        "pressure_nodes": [
+          0,
+          2,
+          3
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            1000.0,
+            0.5
+          ],
+          [
+            1,
+            2,
+            800.0,
+            0.4
+          ],
+          [
+            1,
+            3,
+            1200.0,
+            0.6
+          ]
+        ]
+      },
+      "fixed_Darcy_f": 0.01,
+      "pipe_efficiency": 1.0,
+      "source": "both w+ and w- receive -f*q*abs(q)/(2*D*rho(p)), q=M/A; no gravity",
+      "pressure_min_all_RK_stages_Pa": 4731857.526338865,
+      "pressure_max_all_RK_stages_Pa": 6000000.893863795,
+      "wave_speed_max_all_RK_stages_m_s": 324.5590745597172,
+      "max_mach_all_RK_stages": 0.1628304865790974,
+      "max_actual_CFL_all_RK_stages": 0.3818292141783598,
+      "max_source_decay_rate_times_dt": 0.0018813585052086849,
+      "RK_stages_checked": 54016,
+      "initial": "p0=5MPa,M=0",
+      "boundary": "B0 p=5MPa+1MPa sin^6(pi*tau/2) for0<tau<2; other pressure ends5MPa",
+      "snapshots_tau": [
+        2,
+        4,
+        6,
+        8
+      ]
+    },
+    {
+      "fluid": "ng",
+      "topology": "star",
+      "method": "Riemann-invariant MOL, SBP(4,2) nodal derivative, classical RK4, weak characteristic SAT at every stage; numerical endpoint trace reconstruction on output copy only",
+      "m": 128,
+      "N": [
+        1280,
+        1024,
+        1536
+      ],
+      "cfl_limit": 0.4,
+      "dtau": 0.0002962524070508073,
+      "steps": 27004,
+      "final_tau": 8.0,
+      "elapsed_s_not_benchmark": 57.5243311660015,
+      "pressure_min": 4735414.355049232,
+      "pressure_max": 5410484.340218865,
+      "max_mach_at_snapshots": 0.13647299760135148,
+      "max_junction_mass_residual": 1.1368683772161603e-13,
+      "max_common_pressure_difference": 0.0,
+      "max_native_boundary_pressure_mismatch_Pa": 0.003417697735130787,
+      "eos_table": "ARCHIVED_WORK/pc_network_friction_20261015/reference/eos/ng_eos.csv",
+      "eos_table_sha256": "846a0a616aeb3c464d8c03d1482ec9e8b1c28c61049355e510cf66cd80288c70",
+      "reference_script_sha256": "137b3aa788a48bf871dcab285b0185c554288853c4d1948ebe4dcbe7a5e77725",
+      "topology_data": {
+        "nodes": 4,
+        "pressure_nodes": [
+          0,
+          2,
+          3
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            1000.0,
+            0.5
+          ],
+          [
+            1,
+            2,
+            800.0,
+            0.4
+          ],
+          [
+            1,
+            3,
+            1200.0,
+            0.6
+          ]
+        ]
+      },
+      "fixed_Darcy_f": 0.01,
+      "pipe_efficiency": 1.0,
+      "source": "both w+ and w- receive -f*q*abs(q)/(2*D*rho(p)), q=M/A; no gravity",
+      "pressure_min_all_RK_stages_Pa": 4731857.603865558,
+      "pressure_max_all_RK_stages_Pa": 6000000.163126659,
+      "wave_speed_max_all_RK_stages_m_s": 324.5590738954334,
+      "max_mach_all_RK_stages": 0.16283039522125956,
+      "max_actual_CFL_all_RK_stages": 0.38188577230863524,
+      "max_source_decay_rate_times_dt": 0.0009408179772175426,
+      "RK_stages_checked": 108016,
+      "initial": "p0=5MPa,M=0",
+      "boundary": "B0 p=5MPa+1MPa sin^6(pi*tau/2) for0<tau<2; other pressure ends5MPa",
+      "snapshots_tau": [
+        2,
+        4,
+        6,
+        8
+      ]
+    },
+    {
+      "fluid": "ng",
+      "topology": "star",
+      "method": "Riemann-invariant MOL, SBP(4,2) nodal derivative, classical RK4, weak characteristic SAT at every stage; numerical endpoint trace reconstruction on output copy only",
+      "m": 256,
+      "N": [
+        2560,
+        2048,
+        3072
+      ],
+      "cfl_limit": 0.4,
+      "dtau": 0.00014812620352540364,
+      "steps": 54008,
+      "final_tau": 8.0,
+      "elapsed_s_not_benchmark": 162.222558791982,
+      "pressure_min": 4735414.355957024,
+      "pressure_max": 5410484.342583397,
+      "max_mach_at_snapshots": 0.1364729976002794,
+      "max_junction_mass_residual": 5.684341886080802e-14,
+      "max_common_pressure_difference": 0.0,
+      "max_native_boundary_pressure_mismatch_Pa": 0.0004353513941168785,
+      "eos_table": "ARCHIVED_WORK/pc_network_friction_20261015/reference/eos/ng_eos.csv",
+      "eos_table_sha256": "846a0a616aeb3c464d8c03d1482ec9e8b1c28c61049355e510cf66cd80288c70",
+      "reference_script_sha256": "137b3aa788a48bf871dcab285b0185c554288853c4d1948ebe4dcbe7a5e77725",
+      "topology_data": {
+        "nodes": 4,
+        "pressure_nodes": [
+          0,
+          2,
+          3
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            1000.0,
+            0.5
+          ],
+          [
+            1,
+            2,
+            800.0,
+            0.4
+          ],
+          [
+            1,
+            3,
+            1200.0,
+            0.6
+          ]
+        ]
+      },
+      "fixed_Darcy_f": 0.01,
+      "pipe_efficiency": 1.0,
+      "source": "both w+ and w- receive -f*q*abs(q)/(2*D*rho(p)), q=M/A; no gravity",
+      "pressure_min_all_RK_stages_Pa": 4731857.492646161,
+      "pressure_max_all_RK_stages_Pa": 6000000.052846205,
+      "wave_speed_max_all_RK_stages_m_s": 324.55907484841157,
+      "max_mach_all_RK_stages": 0.1628303686395056,
+      "max_actual_CFL_all_RK_stages": 0.3818857734299374,
+      "max_source_decay_rate_times_dt": 0.00047040891738912583,
+      "RK_stages_checked": 216032,
+      "initial": "p0=5MPa,M=0",
+      "boundary": "B0 p=5MPa+1MPa sin^6(pi*tau/2) for0<tau<2; other pressure ends5MPa",
+      "snapshots_tau": [
+        2,
+        4,
+        6,
+        8
+      ]
+    },
+    {
+      "fluid": "ng",
+      "topology": "loop",
+      "method": "Riemann-invariant MOL, SBP(4,2) nodal derivative, classical RK4, weak characteristic SAT at every stage; numerical endpoint trace reconstruction on output copy only",
+      "m": 16,
+      "N": [
+        160,
+        128,
+        224,
+        192,
+        96,
+        160
+      ],
+      "cfl_limit": 0.4,
+      "dtau": 0.002369668246445498,
+      "steps": 3376,
+      "final_tau": 8.0,
+      "elapsed_s_not_benchmark": 7.889604875002988,
+      "pressure_min": 4825374.770440818,
+      "pressure_max": 5457057.441712554,
+      "max_mach_at_snapshots": 0.12494629364779616,
+      "max_junction_mass_residual": 2.842170943040401e-14,
+      "max_common_pressure_difference": 0.0,
+      "max_native_boundary_pressure_mismatch_Pa": 1.2926268158480525,
+      "eos_table": "ARCHIVED_WORK/pc_network_friction_20261015/reference/eos/ng_eos.csv",
+      "eos_table_sha256": "846a0a616aeb3c464d8c03d1482ec9e8b1c28c61049355e510cf66cd80288c70",
+      "reference_script_sha256": "137b3aa788a48bf871dcab285b0185c554288853c4d1948ebe4dcbe7a5e77725",
+      "topology_data": {
+        "nodes": 6,
+        "pressure_nodes": [
+          0,
+          5
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            1000.0,
+            0.5
+          ],
+          [
+            1,
+            2,
+            800.0,
+            0.4
+          ],
+          [
+            2,
+            3,
+            1400.0,
+            0.4
+          ],
+          [
+            1,
+            4,
+            1200.0,
+            0.5
+          ],
+          [
+            4,
+            3,
+            600.0,
+            0.5
+          ],
+          [
+            3,
+            5,
+            1000.0,
+            0.6
+          ]
+        ]
+      },
+      "fixed_Darcy_f": 0.01,
+      "pipe_efficiency": 1.0,
+      "source": "both w+ and w- receive -f*q*abs(q)/(2*D*rho(p)), q=M/A; no gravity",
+      "pressure_min_all_RK_stages_Pa": 4822614.883166866,
+      "pressure_max_all_RK_stages_Pa": 6000017.666635196,
+      "wave_speed_max_all_RK_stages_m_s": 323.78342269468055,
+      "max_mach_all_RK_stages": 0.16283350047432832,
+      "max_actual_CFL_all_RK_stages": 0.38091669450068727,
+      "max_source_decay_rate_times_dt": 0.007525544479097932,
+      "RK_stages_checked": 13504,
+      "initial": "p0=5MPa,M=0",
+      "boundary": "B0 p=5MPa+1MPa sin^6(pi*tau/2) for0<tau<2; other pressure ends5MPa",
+      "snapshots_tau": [
+        2,
+        4,
+        6,
+        8
+      ]
+    },
+    {
+      "fluid": "ng",
+      "topology": "loop",
+      "method": "Riemann-invariant MOL, SBP(4,2) nodal derivative, classical RK4, weak characteristic SAT at every stage; numerical endpoint trace reconstruction on output copy only",
+      "m": 32,
+      "N": [
+        320,
+        256,
+        448,
+        384,
+        192,
+        320
+      ],
+      "cfl_limit": 0.4,
+      "dtau": 0.001184834123222749,
+      "steps": 6752,
+      "final_tau": 8.0,
+      "elapsed_s_not_benchmark": 17.621797542029526,
+      "pressure_min": 4825373.994354439,
+      "pressure_max": 5457056.644662793,
+      "max_mach_at_snapshots": 0.12494607249210328,
+      "max_junction_mass_residual": 1.4210854715202004e-13,
+      "max_common_pressure_difference": 0.0,
+      "max_native_boundary_pressure_mismatch_Pa": 0.4009764837101102,
+      "eos_table": "ARCHIVED_WORK/pc_network_friction_20261015/reference/eos/ng_eos.csv",
+      "eos_table_sha256": "846a0a616aeb3c464d8c03d1482ec9e8b1c28c61049355e510cf66cd80288c70",
+      "reference_script_sha256": "137b3aa788a48bf871dcab285b0185c554288853c4d1948ebe4dcbe7a5e77725",
+      "topology_data": {
+        "nodes": 6,
+        "pressure_nodes": [
+          0,
+          5
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            1000.0,
+            0.5
+          ],
+          [
+            1,
+            2,
+            800.0,
+            0.4
+          ],
+          [
+            2,
+            3,
+            1400.0,
+            0.4
+          ],
+          [
+            1,
+            4,
+            1200.0,
+            0.5
+          ],
+          [
+            4,
+            3,
+            600.0,
+            0.5
+          ],
+          [
+            3,
+            5,
+            1000.0,
+            0.6
+          ]
+        ]
+      },
+      "fixed_Darcy_f": 0.01,
+      "pipe_efficiency": 1.0,
+      "source": "both w+ and w- receive -f*q*abs(q)/(2*D*rho(p)), q=M/A; no gravity",
+      "pressure_min_all_RK_stages_Pa": 4822617.568158599,
+      "pressure_max_all_RK_stages_Pa": 6000003.845457628,
+      "wave_speed_max_all_RK_stages_m_s": 323.78339980618205,
+      "max_mach_all_RK_stages": 0.1628309967483863,
+      "max_actual_CFL_all_RK_stages": 0.380916667573394,
+      "max_source_decay_rate_times_dt": 0.0037627285096866097,
+      "RK_stages_checked": 27008,
+      "initial": "p0=5MPa,M=0",
+      "boundary": "B0 p=5MPa+1MPa sin^6(pi*tau/2) for0<tau<2; other pressure ends5MPa",
+      "snapshots_tau": [
+        2,
+        4,
+        6,
+        8
+      ]
+    },
+    {
+      "fluid": "ng",
+      "topology": "loop",
+      "method": "Riemann-invariant MOL, SBP(4,2) nodal derivative, classical RK4, weak characteristic SAT at every stage; numerical endpoint trace reconstruction on output copy only",
+      "m": 64,
+      "N": [
+        640,
+        512,
+        896,
+        768,
+        384,
+        640
+      ],
+      "cfl_limit": 0.4,
+      "dtau": 0.0005924170616113745,
+      "steps": 13504,
+      "final_tau": 8.0,
+      "elapsed_s_not_benchmark": 41.76855224999599,
+      "pressure_min": 4825374.190025921,
+      "pressure_max": 5457056.571072529,
+      "max_mach_at_snapshots": 0.12494620787876717,
+      "max_junction_mass_residual": 5.684341886080802e-14,
+      "max_common_pressure_difference": 0.0,
+      "max_native_boundary_pressure_mismatch_Pa": 0.016903347335755825,
+      "eos_table": "ARCHIVED_WORK/pc_network_friction_20261015/reference/eos/ng_eos.csv",
+      "eos_table_sha256": "846a0a616aeb3c464d8c03d1482ec9e8b1c28c61049355e510cf66cd80288c70",
+      "reference_script_sha256": "137b3aa788a48bf871dcab285b0185c554288853c4d1948ebe4dcbe7a5e77725",
+      "topology_data": {
+        "nodes": 6,
+        "pressure_nodes": [
+          0,
+          5
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            1000.0,
+            0.5
+          ],
+          [
+            1,
+            2,
+            800.0,
+            0.4
+          ],
+          [
+            2,
+            3,
+            1400.0,
+            0.4
+          ],
+          [
+            1,
+            4,
+            1200.0,
+            0.5
+          ],
+          [
+            4,
+            3,
+            600.0,
+            0.5
+          ],
+          [
+            3,
+            5,
+            1000.0,
+            0.6
+          ]
+        ]
+      },
+      "fixed_Darcy_f": 0.01,
+      "pipe_efficiency": 1.0,
+      "source": "both w+ and w- receive -f*q*abs(q)/(2*D*rho(p)), q=M/A; no gravity",
+      "pressure_min_all_RK_stages_Pa": 4822617.161385114,
+      "pressure_max_all_RK_stages_Pa": 6000000.893863795,
+      "wave_speed_max_all_RK_stages_m_s": 323.78340327376526,
+      "max_mach_all_RK_stages": 0.1628304865790974,
+      "max_actual_CFL_all_RK_stages": 0.38091667165285026,
+      "max_source_decay_rate_times_dt": 0.0018813585052086849,
+      "RK_stages_checked": 54016,
+      "initial": "p0=5MPa,M=0",
+      "boundary": "B0 p=5MPa+1MPa sin^6(pi*tau/2) for0<tau<2; other pressure ends5MPa",
+      "snapshots_tau": [
+        2,
+        4,
+        6,
+        8
+      ]
+    },
+    {
+      "fluid": "ng",
+      "topology": "loop",
+      "method": "Riemann-invariant MOL, SBP(4,2) nodal derivative, classical RK4, weak characteristic SAT at every stage; numerical endpoint trace reconstruction on output copy only",
+      "m": 128,
+      "N": [
+        1280,
+        1024,
+        1792,
+        1536,
+        768,
+        1280
+      ],
+      "cfl_limit": 0.4,
+      "dtau": 0.0002962524070508073,
+      "steps": 27004,
+      "final_tau": 8.0,
+      "elapsed_s_not_benchmark": 105.62350004102336,
+      "pressure_min": 4825374.240719757,
+      "pressure_max": 5457058.841637097,
+      "max_mach_at_snapshots": 0.12494646714730587,
+      "max_junction_mass_residual": 2.5579538487363607e-13,
+      "max_common_pressure_difference": 0.0,
+      "max_native_boundary_pressure_mismatch_Pa": 0.0044952090829610825,
+      "eos_table": "ARCHIVED_WORK/pc_network_friction_20261015/reference/eos/ng_eos.csv",
+      "eos_table_sha256": "846a0a616aeb3c464d8c03d1482ec9e8b1c28c61049355e510cf66cd80288c70",
+      "reference_script_sha256": "137b3aa788a48bf871dcab285b0185c554288853c4d1948ebe4dcbe7a5e77725",
+      "topology_data": {
+        "nodes": 6,
+        "pressure_nodes": [
+          0,
+          5
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            1000.0,
+            0.5
+          ],
+          [
+            1,
+            2,
+            800.0,
+            0.4
+          ],
+          [
+            2,
+            3,
+            1400.0,
+            0.4
+          ],
+          [
+            1,
+            4,
+            1200.0,
+            0.5
+          ],
+          [
+            4,
+            3,
+            600.0,
+            0.5
+          ],
+          [
+            3,
+            5,
+            1000.0,
+            0.6
+          ]
+        ]
+      },
+      "fixed_Darcy_f": 0.01,
+      "pipe_efficiency": 1.0,
+      "source": "both w+ and w- receive -f*q*abs(q)/(2*D*rho(p)), q=M/A; no gravity",
+      "pressure_min_all_RK_stages_Pa": 4822617.036145095,
+      "pressure_max_all_RK_stages_Pa": 6000000.163126659,
+      "wave_speed_max_all_RK_stages_m_s": 323.78340434138704,
+      "max_mach_all_RK_stages": 0.16283039522125956,
+      "max_actual_CFL_all_RK_stages": 0.380973096649477,
+      "max_source_decay_rate_times_dt": 0.0009408179772175426,
+      "RK_stages_checked": 108016,
+      "initial": "p0=5MPa,M=0",
+      "boundary": "B0 p=5MPa+1MPa sin^6(pi*tau/2) for0<tau<2; other pressure ends5MPa",
+      "snapshots_tau": [
+        2,
+        4,
+        6,
+        8
+      ]
+    },
+    {
+      "fluid": "ng",
+      "topology": "loop",
+      "method": "Riemann-invariant MOL, SBP(4,2) nodal derivative, classical RK4, weak characteristic SAT at every stage; numerical endpoint trace reconstruction on output copy only",
+      "m": 256,
+      "N": [
+        2560,
+        2048,
+        3584,
+        3072,
+        1536,
+        2560
+      ],
+      "cfl_limit": 0.4,
+      "dtau": 0.00014812620352540364,
+      "steps": 54008,
+      "final_tau": 8.0,
+      "elapsed_s_not_benchmark": 306.2050033750129,
+      "pressure_min": 4825374.242179873,
+      "pressure_max": 5457058.844061815,
+      "max_mach_at_snapshots": 0.12494646752042876,
+      "max_junction_mass_residual": 5.684341886080802e-14,
+      "max_common_pressure_difference": 0.0,
+      "max_native_boundary_pressure_mismatch_Pa": 0.0008998792618513107,
+      "eos_table": "ARCHIVED_WORK/pc_network_friction_20261015/reference/eos/ng_eos.csv",
+      "eos_table_sha256": "846a0a616aeb3c464d8c03d1482ec9e8b1c28c61049355e510cf66cd80288c70",
+      "reference_script_sha256": "137b3aa788a48bf871dcab285b0185c554288853c4d1948ebe4dcbe7a5e77725",
+      "topology_data": {
+        "nodes": 6,
+        "pressure_nodes": [
+          0,
+          5
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            1000.0,
+            0.5
+          ],
+          [
+            1,
+            2,
+            800.0,
+            0.4
+          ],
+          [
+            2,
+            3,
+            1400.0,
+            0.4
+          ],
+          [
+            1,
+            4,
+            1200.0,
+            0.5
+          ],
+          [
+            4,
+            3,
+            600.0,
+            0.5
+          ],
+          [
+            3,
+            5,
+            1000.0,
+            0.6
+          ]
+        ]
+      },
+      "fixed_Darcy_f": 0.01,
+      "pipe_efficiency": 1.0,
+      "source": "both w+ and w- receive -f*q*abs(q)/(2*D*rho(p)), q=M/A; no gravity",
+      "pressure_min_all_RK_stages_Pa": 4822617.053741598,
+      "pressure_max_all_RK_stages_Pa": 6000000.052846205,
+      "wave_speed_max_all_RK_stages_m_s": 323.7834041913838,
+      "max_mach_all_RK_stages": 0.1628303686395056,
+      "max_actual_CFL_all_RK_stages": 0.3809730964729787,
+      "max_source_decay_rate_times_dt": 0.00047040891738912583,
+      "RK_stages_checked": 216032,
+      "initial": "p0=5MPa,M=0",
+      "boundary": "B0 p=5MPa+1MPa sin^6(pi*tau/2) for0<tau<2; other pressure ends5MPa",
+      "snapshots_tau": [
+        2,
+        4,
+        6,
+        8
+      ]
+    },
+    {
+      "fluid": "h2",
+      "topology": "star",
+      "method": "Riemann-invariant MOL, SBP(4,2) nodal derivative, classical RK4, weak characteristic SAT at every stage; numerical endpoint trace reconstruction on output copy only",
+      "m": 16,
+      "N": [
+        160,
+        128,
+        192
+      ],
+      "cfl_limit": 0.4,
+      "dtau": 0.00245398773006135,
+      "steps": 3260,
+      "final_tau": 8.0,
+      "elapsed_s_not_benchmark": 3.9166476669488475,
+      "pressure_min": 4715390.348583447,
+      "pressure_max": 5405328.161166712,
+      "max_mach_at_snapshots": 0.12361410999834054,
+      "max_junction_mass_residual": 2.842170943040401e-14,
+      "max_common_pressure_difference": 0.0,
+      "max_native_boundary_pressure_mismatch_Pa": 1.9225474800914526,
+      "eos_table": "ARCHIVED_WORK/pc_network_friction_20261015/reference/eos/h2_eos.csv",
+      "eos_table_sha256": "6cc31ebe083e515555a99219e79f95fa7d50dd9ae673a1b0379431ac06ff7f9f",
+      "reference_script_sha256": "137b3aa788a48bf871dcab285b0185c554288853c4d1948ebe4dcbe7a5e77725",
+      "topology_data": {
+        "nodes": 4,
+        "pressure_nodes": [
+          0,
+          2,
+          3
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            1000.0,
+            0.5
+          ],
+          [
+            1,
+            2,
+            800.0,
+            0.4
+          ],
+          [
+            1,
+            3,
+            1200.0,
+            0.6
+          ]
+        ]
+      },
+      "fixed_Darcy_f": 0.01,
+      "pipe_efficiency": 1.0,
+      "source": "both w+ and w- receive -f*q*abs(q)/(2*D*rho(p)), q=M/A; no gravity",
+      "pressure_min_all_RK_stages_Pa": 4707818.889820112,
+      "pressure_max_all_RK_stages_Pa": 6000014.051176985,
+      "wave_speed_max_all_RK_stages_m_s": 1120.917717288937,
+      "max_mach_all_RK_stages": 0.13927872823367776,
+      "max_actual_CFL_all_RK_stages": 0.39506089183575277,
+      "max_source_decay_rate_times_dt": 0.006877372380667067,
+      "RK_stages_checked": 13040,
+      "initial": "p0=5MPa,M=0",
+      "boundary": "B0 p=5MPa+1MPa sin^6(pi*tau/2) for0<tau<2; other pressure ends5MPa",
+      "snapshots_tau": [
+        2,
+        4,
+        6,
+        8
+      ]
+    },
+    {
+      "fluid": "h2",
+      "topology": "star",
+      "method": "Riemann-invariant MOL, SBP(4,2) nodal derivative, classical RK4, weak characteristic SAT at every stage; numerical endpoint trace reconstruction on output copy only",
+      "m": 32,
+      "N": [
+        320,
+        256,
+        384
+      ],
+      "cfl_limit": 0.4,
+      "dtau": 0.001226993865030675,
+      "steps": 6520,
+      "final_tau": 8.0,
+      "elapsed_s_not_benchmark": 8.867878624994773,
+      "pressure_min": 4715385.256865174,
+      "pressure_max": 5405329.387575103,
+      "max_mach_at_snapshots": 0.12361412212027484,
+      "max_junction_mass_residual": 1.4210854715202004e-14,
+      "max_common_pressure_difference": 0.0,
+      "max_native_boundary_pressure_mismatch_Pa": 0.20751827768981457,
+      "eos_table": "ARCHIVED_WORK/pc_network_friction_20261015/reference/eos/h2_eos.csv",
+      "eos_table_sha256": "6cc31ebe083e515555a99219e79f95fa7d50dd9ae673a1b0379431ac06ff7f9f",
+      "reference_script_sha256": "137b3aa788a48bf871dcab285b0185c554288853c4d1948ebe4dcbe7a5e77725",
+      "topology_data": {
+        "nodes": 4,
+        "pressure_nodes": [
+          0,
+          2,
+          3
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            1000.0,
+            0.5
+          ],
+          [
+            1,
+            2,
+            800.0,
+            0.4
+          ],
+          [
+            1,
+            3,
+            1200.0,
+            0.6
+          ]
+        ]
+      },
+      "fixed_Darcy_f": 0.01,
+      "pipe_efficiency": 1.0,
+      "source": "both w+ and w- receive -f*q*abs(q)/(2*D*rho(p)), q=M/A; no gravity",
+      "pressure_min_all_RK_stages_Pa": 4707819.855796008,
+      "pressure_max_all_RK_stages_Pa": 6000004.270052357,
+      "wave_speed_max_all_RK_stages_m_s": 1120.9176497170984,
+      "max_mach_all_RK_stages": 0.13927666310505166,
+      "max_actual_CFL_all_RK_stages": 0.3950608680204536,
+      "max_source_decay_rate_times_dt": 0.003438633476110586,
+      "RK_stages_checked": 26080,
+      "initial": "p0=5MPa,M=0",
+      "boundary": "B0 p=5MPa+1MPa sin^6(pi*tau/2) for0<tau<2; other pressure ends5MPa",
+      "snapshots_tau": [
+        2,
+        4,
+        6,
+        8
+      ]
+    },
+    {
+      "fluid": "h2",
+      "topology": "star",
+      "method": "Riemann-invariant MOL, SBP(4,2) nodal derivative, classical RK4, weak characteristic SAT at every stage; numerical endpoint trace reconstruction on output copy only",
+      "m": 64,
+      "N": [
+        640,
+        512,
+        768
+      ],
+      "cfl_limit": 0.4,
+      "dtau": 0.0006134969325153375,
+      "steps": 13040,
+      "final_tau": 8.0,
+      "elapsed_s_not_benchmark": 21.754426250001416,
+      "pressure_min": 4715384.388955063,
+      "pressure_max": 5405329.26579389,
+      "max_mach_at_snapshots": 0.12361412286750947,
+      "max_junction_mass_residual": 1.4210854715202004e-14,
+      "max_common_pressure_difference": 0.0,
+      "max_native_boundary_pressure_mismatch_Pa": 0.031051242724061012,
+      "eos_table": "ARCHIVED_WORK/pc_network_friction_20261015/reference/eos/h2_eos.csv",
+      "eos_table_sha256": "6cc31ebe083e515555a99219e79f95fa7d50dd9ae673a1b0379431ac06ff7f9f",
+      "reference_script_sha256": "137b3aa788a48bf871dcab285b0185c554288853c4d1948ebe4dcbe7a5e77725",
+      "topology_data": {
+        "nodes": 4,
+        "pressure_nodes": [
+          0,
+          2,
+          3
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            1000.0,
+            0.5
+          ],
+          [
+            1,
+            2,
+            800.0,
+            0.4
+          ],
+          [
+            1,
+            3,
+            1200.0,
+            0.6
+          ]
+        ]
+      },
+      "fixed_Darcy_f": 0.01,
+      "pipe_efficiency": 1.0,
+      "source": "both w+ and w- receive -f*q*abs(q)/(2*D*rho(p)), q=M/A; no gravity",
+      "pressure_min_all_RK_stages_Pa": 4707819.425897554,
+      "pressure_max_all_RK_stages_Pa": 6000001.014175753,
+      "wave_speed_max_all_RK_stages_m_s": 1120.9176272242323,
+      "max_mach_all_RK_stages": 0.13927637429185072,
+      "max_actual_CFL_all_RK_stages": 0.39506086009297453,
+      "max_source_decay_rate_times_dt": 0.0017193110753721539,
+      "RK_stages_checked": 52160,
+      "initial": "p0=5MPa,M=0",
+      "boundary": "B0 p=5MPa+1MPa sin^6(pi*tau/2) for0<tau<2; other pressure ends5MPa",
+      "snapshots_tau": [
+        2,
+        4,
+        6,
+        8
+      ]
+    },
+    {
+      "fluid": "h2",
+      "topology": "star",
+      "method": "Riemann-invariant MOL, SBP(4,2) nodal derivative, classical RK4, weak characteristic SAT at every stage; numerical endpoint trace reconstruction on output copy only",
+      "m": 128,
+      "N": [
+        1280,
+        1024,
+        1536
+      ],
+      "cfl_limit": 0.4,
+      "dtau": 0.00030674846625766873,
+      "steps": 26080,
+      "final_tau": 8.0,
+      "elapsed_s_not_benchmark": 56.337992874963675,
+      "pressure_min": 4715383.993667156,
+      "pressure_max": 5405329.386219753,
+      "max_mach_at_snapshots": 0.12361412291355009,
+      "max_junction_mass_residual": 7.105427357601002e-15,
+      "max_common_pressure_difference": 0.0,
+      "max_native_boundary_pressure_mismatch_Pa": 0.004116103984415531,
+      "eos_table": "ARCHIVED_WORK/pc_network_friction_20261015/reference/eos/h2_eos.csv",
+      "eos_table_sha256": "6cc31ebe083e515555a99219e79f95fa7d50dd9ae673a1b0379431ac06ff7f9f",
+      "reference_script_sha256": "137b3aa788a48bf871dcab285b0185c554288853c4d1948ebe4dcbe7a5e77725",
+      "topology_data": {
+        "nodes": 4,
+        "pressure_nodes": [
+          0,
+          2,
+          3
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            1000.0,
+            0.5
+          ],
+          [
+            1,
+            2,
+            800.0,
+            0.4
+          ],
+          [
+            1,
+            3,
+            1200.0,
+            0.6
+          ]
+        ]
+      },
+      "fixed_Darcy_f": 0.01,
+      "pipe_efficiency": 1.0,
+      "source": "both w+ and w- receive -f*q*abs(q)/(2*D*rho(p)), q=M/A; no gravity",
+      "pressure_min_all_RK_stages_Pa": 4707819.15339623,
+      "pressure_max_all_RK_stages_Pa": 6000000.24707081,
+      "wave_speed_max_all_RK_stages_m_s": 1120.9176219247724,
+      "max_mach_all_RK_stages": 0.13927627101973142,
+      "max_actual_CFL_all_RK_stages": 0.39506085822521086,
+      "max_source_decay_rate_times_dt": 0.000859655112591871,
+      "RK_stages_checked": 104320,
+      "initial": "p0=5MPa,M=0",
+      "boundary": "B0 p=5MPa+1MPa sin^6(pi*tau/2) for0<tau<2; other pressure ends5MPa",
+      "snapshots_tau": [
+        2,
+        4,
+        6,
+        8
+      ]
+    },
+    {
+      "fluid": "h2",
+      "topology": "star",
+      "method": "Riemann-invariant MOL, SBP(4,2) nodal derivative, classical RK4, weak characteristic SAT at every stage; numerical endpoint trace reconstruction on output copy only",
+      "m": 256,
+      "N": [
+        2560,
+        2048,
+        3072
+      ],
+      "cfl_limit": 0.4,
+      "dtau": 0.00015337423312883436,
+      "steps": 52160,
+      "final_tau": 8.0,
+      "elapsed_s_not_benchmark": 156.64633654197678,
+      "pressure_min": 4715383.987308474,
+      "pressure_max": 5405329.844150002,
+      "max_mach_at_snapshots": 0.12361412291683495,
+      "max_junction_mass_residual": 4.263256414560601e-14,
+      "max_common_pressure_difference": 0.0,
+      "max_native_boundary_pressure_mismatch_Pa": 0.0005011698231101036,
+      "eos_table": "ARCHIVED_WORK/pc_network_friction_20261015/reference/eos/h2_eos.csv",
+      "eos_table_sha256": "6cc31ebe083e515555a99219e79f95fa7d50dd9ae673a1b0379431ac06ff7f9f",
+      "reference_script_sha256": "137b3aa788a48bf871dcab285b0185c554288853c4d1948ebe4dcbe7a5e77725",
+      "topology_data": {
+        "nodes": 4,
+        "pressure_nodes": [
+          0,
+          2,
+          3
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            1000.0,
+            0.5
+          ],
+          [
+            1,
+            2,
+            800.0,
+            0.4
+          ],
+          [
+            1,
+            3,
+            1200.0,
+            0.6
+          ]
+        ]
+      },
+      "fixed_Darcy_f": 0.01,
+      "pipe_efficiency": 1.0,
+      "source": "both w+ and w- receive -f*q*abs(q)/(2*D*rho(p)), q=M/A; no gravity",
+      "pressure_min_all_RK_stages_Pa": 4707819.17000995,
+      "pressure_max_all_RK_stages_Pa": 6000000.060970472,
+      "wave_speed_max_all_RK_stages_m_s": 1120.9176206391187,
+      "max_mach_all_RK_stages": 0.13927625641392397,
+      "max_actual_CFL_all_RK_stages": 0.3950608577720897,
+      "max_source_decay_rate_times_dt": 0.0004298274947882696,
+      "RK_stages_checked": 208640,
+      "initial": "p0=5MPa,M=0",
+      "boundary": "B0 p=5MPa+1MPa sin^6(pi*tau/2) for0<tau<2; other pressure ends5MPa",
+      "snapshots_tau": [
+        2,
+        4,
+        6,
+        8
+      ]
+    },
+    {
+      "fluid": "h2",
+      "topology": "loop",
+      "method": "Riemann-invariant MOL, SBP(4,2) nodal derivative, classical RK4, weak characteristic SAT at every stage; numerical endpoint trace reconstruction on output copy only",
+      "m": 16,
+      "N": [
+        160,
+        128,
+        224,
+        192,
+        96,
+        160
+      ],
+      "cfl_limit": 0.4,
+      "dtau": 0.00245398773006135,
+      "steps": 3260,
+      "final_tau": 8.0,
+      "elapsed_s_not_benchmark": 7.259962249954697,
+      "pressure_min": 4802409.017337515,
+      "pressure_max": 5460799.884705495,
+      "max_mach_at_snapshots": 0.1129831533269151,
+      "max_junction_mass_residual": 2.842170943040401e-14,
+      "max_common_pressure_difference": 0.0,
+      "max_native_boundary_pressure_mismatch_Pa": 1.3549073906615376,
+      "eos_table": "ARCHIVED_WORK/pc_network_friction_20261015/reference/eos/h2_eos.csv",
+      "eos_table_sha256": "6cc31ebe083e515555a99219e79f95fa7d50dd9ae673a1b0379431ac06ff7f9f",
+      "reference_script_sha256": "137b3aa788a48bf871dcab285b0185c554288853c4d1948ebe4dcbe7a5e77725",
+      "topology_data": {
+        "nodes": 6,
+        "pressure_nodes": [
+          0,
+          5
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            1000.0,
+            0.5
+          ],
+          [
+            1,
+            2,
+            800.0,
+            0.4
+          ],
+          [
+            2,
+            3,
+            1400.0,
+            0.4
+          ],
+          [
+            1,
+            4,
+            1200.0,
+            0.5
+          ],
+          [
+            4,
+            3,
+            600.0,
+            0.5
+          ],
+          [
+            3,
+            5,
+            1000.0,
+            0.6
+          ]
+        ]
+      },
+      "fixed_Darcy_f": 0.01,
+      "pipe_efficiency": 1.0,
+      "source": "both w+ and w- receive -f*q*abs(q)/(2*D*rho(p)), q=M/A; no gravity",
+      "pressure_min_all_RK_stages_Pa": 4802409.024401362,
+      "pressure_max_all_RK_stages_Pa": 6000014.051176985,
+      "wave_speed_max_all_RK_stages_m_s": 1120.917717288937,
+      "max_mach_all_RK_stages": 0.13927872823367776,
+      "max_actual_CFL_all_RK_stages": 0.39506089183575277,
+      "max_source_decay_rate_times_dt": 0.006877372380667067,
+      "RK_stages_checked": 13040,
+      "initial": "p0=5MPa,M=0",
+      "boundary": "B0 p=5MPa+1MPa sin^6(pi*tau/2) for0<tau<2; other pressure ends5MPa",
+      "snapshots_tau": [
+        2,
+        4,
+        6,
+        8
+      ]
+    },
+    {
+      "fluid": "h2",
+      "topology": "loop",
+      "method": "Riemann-invariant MOL, SBP(4,2) nodal derivative, classical RK4, weak characteristic SAT at every stage; numerical endpoint trace reconstruction on output copy only",
+      "m": 32,
+      "N": [
+        320,
+        256,
+        448,
+        384,
+        192,
+        320
+      ],
+      "cfl_limit": 0.4,
+      "dtau": 0.001226993865030675,
+      "steps": 6520,
+      "final_tau": 8.0,
+      "elapsed_s_not_benchmark": 16.467807540961076,
+      "pressure_min": 4802408.44800313,
+      "pressure_max": 5460819.295628362,
+      "max_mach_at_snapshots": 0.11298316426554647,
+      "max_junction_mass_residual": 1.4210854715202004e-14,
+      "max_common_pressure_difference": 0.0,
+      "max_native_boundary_pressure_mismatch_Pa": 0.19590153824537992,
+      "eos_table": "ARCHIVED_WORK/pc_network_friction_20261015/reference/eos/h2_eos.csv",
+      "eos_table_sha256": "6cc31ebe083e515555a99219e79f95fa7d50dd9ae673a1b0379431ac06ff7f9f",
+      "reference_script_sha256": "137b3aa788a48bf871dcab285b0185c554288853c4d1948ebe4dcbe7a5e77725",
+      "topology_data": {
+        "nodes": 6,
+        "pressure_nodes": [
+          0,
+          5
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            1000.0,
+            0.5
+          ],
+          [
+            1,
+            2,
+            800.0,
+            0.4
+          ],
+          [
+            2,
+            3,
+            1400.0,
+            0.4
+          ],
+          [
+            1,
+            4,
+            1200.0,
+            0.5
+          ],
+          [
+            4,
+            3,
+            600.0,
+            0.5
+          ],
+          [
+            3,
+            5,
+            1000.0,
+            0.6
+          ]
+        ]
+      },
+      "fixed_Darcy_f": 0.01,
+      "pipe_efficiency": 1.0,
+      "source": "both w+ and w- receive -f*q*abs(q)/(2*D*rho(p)), q=M/A; no gravity",
+      "pressure_min_all_RK_stages_Pa": 4802408.448741783,
+      "pressure_max_all_RK_stages_Pa": 6000004.270052357,
+      "wave_speed_max_all_RK_stages_m_s": 1120.9176497170984,
+      "max_mach_all_RK_stages": 0.13927666310505166,
+      "max_actual_CFL_all_RK_stages": 0.3950608680204536,
+      "max_source_decay_rate_times_dt": 0.003438633476110586,
+      "RK_stages_checked": 26080,
+      "initial": "p0=5MPa,M=0",
+      "boundary": "B0 p=5MPa+1MPa sin^6(pi*tau/2) for0<tau<2; other pressure ends5MPa",
+      "snapshots_tau": [
+        2,
+        4,
+        6,
+        8
+      ]
+    },
+    {
+      "fluid": "h2",
+      "topology": "loop",
+      "method": "Riemann-invariant MOL, SBP(4,2) nodal derivative, classical RK4, weak characteristic SAT at every stage; numerical endpoint trace reconstruction on output copy only",
+      "m": 64,
+      "N": [
+        640,
+        512,
+        896,
+        768,
+        384,
+        640
+      ],
+      "cfl_limit": 0.4,
+      "dtau": 0.0006134969325153375,
+      "steps": 13040,
+      "final_tau": 8.0,
+      "elapsed_s_not_benchmark": 40.23465254198527,
+      "pressure_min": 4802407.761986822,
+      "pressure_max": 5460819.444248727,
+      "max_mach_at_snapshots": 0.11298316493984434,
+      "max_junction_mass_residual": 1.4210854715202004e-14,
+      "max_common_pressure_difference": 0.0,
+      "max_native_boundary_pressure_mismatch_Pa": 0.020160220563411713,
+      "eos_table": "ARCHIVED_WORK/pc_network_friction_20261015/reference/eos/h2_eos.csv",
+      "eos_table_sha256": "6cc31ebe083e515555a99219e79f95fa7d50dd9ae673a1b0379431ac06ff7f9f",
+      "reference_script_sha256": "137b3aa788a48bf871dcab285b0185c554288853c4d1948ebe4dcbe7a5e77725",
+      "topology_data": {
+        "nodes": 6,
+        "pressure_nodes": [
+          0,
+          5
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            1000.0,
+            0.5
+          ],
+          [
+            1,
+            2,
+            800.0,
+            0.4
+          ],
+          [
+            2,
+            3,
+            1400.0,
+            0.4
+          ],
+          [
+            1,
+            4,
+            1200.0,
+            0.5
+          ],
+          [
+            4,
+            3,
+            600.0,
+            0.5
+          ],
+          [
+            3,
+            5,
+            1000.0,
+            0.6
+          ]
+        ]
+      },
+      "fixed_Darcy_f": 0.01,
+      "pipe_efficiency": 1.0,
+      "source": "both w+ and w- receive -f*q*abs(q)/(2*D*rho(p)), q=M/A; no gravity",
+      "pressure_min_all_RK_stages_Pa": 4802407.762100285,
+      "pressure_max_all_RK_stages_Pa": 6000001.014175753,
+      "wave_speed_max_all_RK_stages_m_s": 1120.9176272242323,
+      "max_mach_all_RK_stages": 0.13927637429185072,
+      "max_actual_CFL_all_RK_stages": 0.39506086009297453,
+      "max_source_decay_rate_times_dt": 0.0017193110753721539,
+      "RK_stages_checked": 52160,
+      "initial": "p0=5MPa,M=0",
+      "boundary": "B0 p=5MPa+1MPa sin^6(pi*tau/2) for0<tau<2; other pressure ends5MPa",
+      "snapshots_tau": [
+        2,
+        4,
+        6,
+        8
+      ]
+    },
+    {
+      "fluid": "h2",
+      "topology": "loop",
+      "method": "Riemann-invariant MOL, SBP(4,2) nodal derivative, classical RK4, weak characteristic SAT at every stage; numerical endpoint trace reconstruction on output copy only",
+      "m": 128,
+      "N": [
+        1280,
+        1024,
+        1792,
+        1536,
+        768,
+        1280
+      ],
+      "cfl_limit": 0.4,
+      "dtau": 0.00030674846625766873,
+      "steps": 26080,
+      "final_tau": 8.0,
+      "elapsed_s_not_benchmark": 103.29151633399306,
+      "pressure_min": 4802407.625682016,
+      "pressure_max": 5460820.836879274,
+      "max_mach_at_snapshots": 0.1129831649819392,
+      "max_junction_mass_residual": 1.4210854715202004e-14,
+      "max_common_pressure_difference": 0.0,
+      "max_native_boundary_pressure_mismatch_Pa": 0.006040145643055439,
+      "eos_table": "ARCHIVED_WORK/pc_network_friction_20261015/reference/eos/h2_eos.csv",
+      "eos_table_sha256": "6cc31ebe083e515555a99219e79f95fa7d50dd9ae673a1b0379431ac06ff7f9f",
+      "reference_script_sha256": "137b3aa788a48bf871dcab285b0185c554288853c4d1948ebe4dcbe7a5e77725",
+      "topology_data": {
+        "nodes": 6,
+        "pressure_nodes": [
+          0,
+          5
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            1000.0,
+            0.5
+          ],
+          [
+            1,
+            2,
+            800.0,
+            0.4
+          ],
+          [
+            2,
+            3,
+            1400.0,
+            0.4
+          ],
+          [
+            1,
+            4,
+            1200.0,
+            0.5
+          ],
+          [
+            4,
+            3,
+            600.0,
+            0.5
+          ],
+          [
+            3,
+            5,
+            1000.0,
+            0.6
+          ]
+        ]
+      },
+      "fixed_Darcy_f": 0.01,
+      "pipe_efficiency": 1.0,
+      "source": "both w+ and w- receive -f*q*abs(q)/(2*D*rho(p)), q=M/A; no gravity",
+      "pressure_min_all_RK_stages_Pa": 4802407.625700774,
+      "pressure_max_all_RK_stages_Pa": 6000000.24707081,
+      "wave_speed_max_all_RK_stages_m_s": 1120.9176219247724,
+      "max_mach_all_RK_stages": 0.13927627101973142,
+      "max_actual_CFL_all_RK_stages": 0.39506085822521086,
+      "max_source_decay_rate_times_dt": 0.000859655112591871,
+      "RK_stages_checked": 104320,
+      "initial": "p0=5MPa,M=0",
+      "boundary": "B0 p=5MPa+1MPa sin^6(pi*tau/2) for0<tau<2; other pressure ends5MPa",
+      "snapshots_tau": [
+        2,
+        4,
+        6,
+        8
+      ]
+    },
+    {
+      "fluid": "h2",
+      "topology": "loop",
+      "method": "Riemann-invariant MOL, SBP(4,2) nodal derivative, classical RK4, weak characteristic SAT at every stage; numerical endpoint trace reconstruction on output copy only",
+      "m": 256,
+      "N": [
+        2560,
+        2048,
+        3584,
+        3072,
+        1536,
+        2560
+      ],
+      "cfl_limit": 0.4,
+      "dtau": 0.00015337423312883436,
+      "steps": 52160,
+      "final_tau": 8.0,
+      "elapsed_s_not_benchmark": 299.0513115829672,
+      "pressure_min": 4802407.572403485,
+      "pressure_max": 5460820.839233377,
+      "max_mach_at_snapshots": 0.11298316498434657,
+      "max_junction_mass_residual": 1.4210854715202004e-14,
+      "max_common_pressure_difference": 0.0,
+      "max_native_boundary_pressure_mismatch_Pa": 0.0003717457875609398,
+      "eos_table": "ARCHIVED_WORK/pc_network_friction_20261015/reference/eos/h2_eos.csv",
+      "eos_table_sha256": "6cc31ebe083e515555a99219e79f95fa7d50dd9ae673a1b0379431ac06ff7f9f",
+      "reference_script_sha256": "137b3aa788a48bf871dcab285b0185c554288853c4d1948ebe4dcbe7a5e77725",
+      "topology_data": {
+        "nodes": 6,
+        "pressure_nodes": [
+          0,
+          5
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            1000.0,
+            0.5
+          ],
+          [
+            1,
+            2,
+            800.0,
+            0.4
+          ],
+          [
+            2,
+            3,
+            1400.0,
+            0.4
+          ],
+          [
+            1,
+            4,
+            1200.0,
+            0.5
+          ],
+          [
+            4,
+            3,
+            600.0,
+            0.5
+          ],
+          [
+            3,
+            5,
+            1000.0,
+            0.6
+          ]
+        ]
+      },
+      "fixed_Darcy_f": 0.01,
+      "pipe_efficiency": 1.0,
+      "source": "both w+ and w- receive -f*q*abs(q)/(2*D*rho(p)), q=M/A; no gravity",
+      "pressure_min_all_RK_stages_Pa": 4802407.572405635,
+      "pressure_max_all_RK_stages_Pa": 6000000.060970472,
+      "wave_speed_max_all_RK_stages_m_s": 1120.9176206391187,
+      "max_mach_all_RK_stages": 0.13927625641392397,
+      "max_actual_CFL_all_RK_stages": 0.3950608577720897,
+      "max_source_decay_rate_times_dt": 0.0004298274947882696,
+      "RK_stages_checked": 208640,
+      "initial": "p0=5MPa,M=0",
+      "boundary": "B0 p=5MPa+1MPa sin^6(pi*tau/2) for0<tau<2; other pressure ends5MPa",
+      "snapshots_tau": [
+        2,
+        4,
+        6,
+        8
+      ]
+    }
+  ]
+}

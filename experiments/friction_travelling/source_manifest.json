@@ -1,0 +1,111 @@
+{
+  "source_files": [
+    {
+      "path": "experiments/friction_diagnostics/solver/src/gas.cpp",
+      "sha256": "1e6e1d0903658d1313b00d7a442d940988d38f6987fe160f1135e3ee7ed8ef71"
+    },
+    {
+      "path": "experiments/friction_diagnostics/solver/include/v50/compact.hpp",
+      "sha256": "91ad002f35fb5891695ce41fe9eb0ffa7dfd356e207b6ab423f6bd6d7c916720"
+    },
+    {
+      "path": "experiments/friction_diagnostics/solver/include/v50/epanet.hpp",
+      "sha256": "8a234c7f8e007c01b5ddf7015539667d7a10ee3369ee62db21ff3176539af758"
+    },
+    {
+      "path": "experiments/friction_diagnostics/solver/include/v50/gas.hpp",
+      "sha256": "cba238fc52d621ea9fd85ba240ae36cd770ae75e91ea4d3c1d9ee283b8a6d135"
+    },
+    {
+      "path": "experiments/friction_diagnostics/solver/include/v50/gas_composition.hpp",
+      "sha256": "40c380cded9cc50d0c8f456ce666cf6f8cbc2af95ab59a1e973cc025d6f75f71"
+    },
+    {
+      "path": "experiments/friction_diagnostics/solver/include/v50/gas_initial.hpp",
+      "sha256": "0f1dedc7d17d32d5584967f9fef0c20e81cb7a1b804a6dc426b136ec394d064f"
+    },
+    {
+      "path": "experiments/friction_diagnostics/solver/include/v50/gas_io.hpp",
+      "sha256": "bece8e449d3938ed4e168a09569bcb3732593ca0d8450d23b9d966c27f6a10ca"
+    },
+    {
+      "path": "experiments/friction_diagnostics/solver/include/v50/gas_mixture_properties.hpp",
+      "sha256": "64fbfd3584a171f4560e81398196945eede9f2082e96fe3cf1ae9d1a6d16a17c"
+    },
+    {
+      "path": "experiments/friction_diagnostics/solver/include/v50/gas_properties.hpp",
+      "sha256": "14766666f54a50c4e01f82868ee91b284ca5c1fce5699b1fb371b8515db98f5c"
+    },
+    {
+      "path": "experiments/friction_diagnostics/solver/include/v50/gl2.hpp",
+      "sha256": "d502a176fbc5a56d3a8e6f2465adf0444936577a1f869b49f95fe0d656bfffa5"
+    },
+    {
+      "path": "experiments/friction_diagnostics/solver/include/v50/hydro.hpp",
+      "sha256": "fea2814ad64607edc8c85810b4ecdd80ff43aecc6928534b11773acc47c01035"
+    },
+    {
+      "path": "experiments/friction_diagnostics/solver/include/v50/moc_network.hpp",
+      "sha256": "a731115099eab3056bbad8eabbf2c9d341279ba53aca900e07bf8553c2e732c4"
+    },
+    {
+      "path": "experiments/friction_diagnostics/solver/include/v50/model.hpp",
+      "sha256": "bd2e06024c499890d88ccc4a3905d3c1e6de41031ecd306d5fdaef6a7b4e1379"
+    },
+    {
+      "path": "experiments/friction_diagnostics/solver/include/v50/physics.hpp",
+      "sha256": "3b9ee9634af1d6b7099672c045b2c306f76f0ec9c3c95d1103af1dd20f5525fd"
+    },
+    {
+      "path": "experiments/friction_diagnostics/solver/include/v50/prc.hpp",
+      "sha256": "4c386ede8638466b704660fb96b69391df4344064f754ab2cecae1b50788c0a5"
+    },
+    {
+      "path": "experiments/friction_diagnostics/solver/include/v50/research.hpp",
+      "sha256": "be79b7c5daebc8fbf3fd31414ea98ae790643d8123d52af5bca278ebc2df5aa8"
+    },
+    {
+      "path": "experiments/friction_diagnostics/solver/include/v50/steady.hpp",
+      "sha256": "96d3f91822697d60d0adc1413587aff63fec5d7f5a9b4f6e1ca925aa175d94c5"
+    },
+    {
+      "path": "experiments/friction_diagnostics/solver/include/v50/turbine.hpp",
+      "sha256": "f323e96b91dac80a0d1b908d64c9af01b26225ffc5c1e4121d4c16efc50527fc"
+    },
+    {
+      "path": "experiments/friction_diagnostics/solver/src/gas_properties.cpp",
+      "sha256": "99677d9ed962177fc3fdbcc6c388414a85b3b59aefc2aa7e00be8d9854742d39"
+    },
+    {
+      "path": "experiments/friction_diagnostics/solver/src/gas_mixture_properties.cpp",
+      "sha256": "fe74409eeaff4d84a3f79aa1cfc3f9f97193d944fc37356309c079c9d6c57f66"
+    },
+    {
+      "path": "experiments/friction_diagnostics/solver/src/gas_composition.cpp",
+      "sha256": "25745f40b3277b729681220ddbbb57c3220fa245d70be4fc212fcc3ed9e6b3e2"
+    },
+    {
+      "path": "experiments/friction_diagnostics/harness/periodic_runner.cpp",
+      "sha256": "cc57cffe6fef873262862228049d8119b0fc9b4dc827ced9a48b2a9658d17c3c"
+    },
+    {
+      "path": "experiments/friction_diagnostics/harness/ng_eos.csv",
+      "sha256": "846a0a616aeb3c464d8c03d1482ec9e8b1c28c61049355e510cf66cd80288c70"
+    }
+  ],
+  "generated_files": [
+    {
+      "path": "build/gas_smooth.cpp",
+      "sha256": "bfcf475a529e4f4d46ff69d2ace289130cd26557798bacd46564946fa7f3071a"
+    },
+    {
+      "path": "build/include/v50/gas.hpp",
+      "sha256": "ce40e0cf81d2cbe445064fb2ef6e6da0e62ea3461499cf4a9bdf22a90c828dcf"
+    },
+    {
+      "path": "build/wave_runner.cpp",
+      "sha256": "81fdc55022fc3e71de5a69e4f7ec8f797e9ea50378653de52e5ba4707a9260cb"
+    }
+  ],
+  "scope": "Diagnostic source regularization plus periodic nonuniform initial mass-flow vector; time-stepping stencil, pressure assembly, PC stages and condensation unchanged."
+}

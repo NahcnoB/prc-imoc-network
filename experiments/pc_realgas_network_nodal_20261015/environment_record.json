@@ -1,0 +1,8 @@
+{
+  "archived_python": "3.11.10 (main, Sep  7 2024, 01:03:31) [Clang 16.0.0 (clang-1600.0.26.3)]",
+  "numpy": "1.24.2",
+  "scipy": "1.9.3",
+  "original_compiler": "Homebrew clang version 19.1.3\nTarget: arm64-apple-darwin25.6.0\nThread model: posix\nInstalledDir: /opt/homebrew/Cellar/llvm/19.1.3/bin\nConfiguration file: /opt/homebrew/etc/clang/arm64-apple-darwin.cfg\n",
+  "external_dependencies": "C++17 compiler; Eigen3 headers; Python3 with NumPy/SciPy. Frozen EOS tables remove the need for CoolProp at runtime.",
+  "timing_scope": "Accuracy experiment only; archived elapsed fields include output and concurrent jobs and are not performance benchmark values."
+}

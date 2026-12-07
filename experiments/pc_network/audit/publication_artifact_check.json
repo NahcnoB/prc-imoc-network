@@ -1,0 +1,584 @@
+{
+  "status": "PASS",
+  "checks": {
+    "self_orders": 128,
+    "plot_raw_reference_errors": 1344,
+    "reference_pair_errors": 256,
+    "reference_orders": 128,
+    "reference_sensitivity_fraction": 128,
+    "reference_difference": 192
+  },
+  "counts": {
+    "self_rows": 32,
+    "reference_rows": 32,
+    "plotted_nodal_error_rows": 224,
+    "reference_run_metadata": 16
+  },
+  "largest_numeric_relative_difference": 6.778271392881544e-16,
+  "largest_numeric_absolute_difference_mixed_units": 1.4551915228366852e-11,
+  "row_key": [
+    "fluid",
+    "topology",
+    "nominal_CFL",
+    "Darcy_friction"
+  ],
+  "table_numeric_column_order": [
+    "p_rms",
+    "p_max",
+    "M_rms",
+    "M_max"
+  ],
+  "table_matches_exact_two_decimal_rounding": true,
+  "self_triples": {
+    "CFL<=1": [
+      16,
+      32,
+      64
+    ],
+    "CFL>=2": [
+      32,
+      64,
+      128
+    ]
+  },
+  "figure_column_mapping": {
+    "left": "p_max, Pa",
+    "right": "M_max, kg/s"
+  },
+  "figure_row_mapping": [
+    "NG f=0",
+    "NG f=.01",
+    "H2 f=0",
+    "H2 f=.01"
+  ],
+  "figure_data_are_direct_comparisons_to_same_m256_reference_within_each_physical_condition": true,
+  "reference_extrapolation_used": false,
+  "reference_subsampling": "Exact nested points; no spatial interpolation",
+  "visual_second_order_line": "Annotated slope guide only; never used as reference solution",
+  "friction_CFL1_plotted_last_m": 16,
+  "friction_CFL1_independent_error_pair": [
+    8,
+    16
+  ],
+  "friction_CFL1_max_raw_reference_sensitivity_percent": 5.9065951864581345,
+  "friction_nonunit_max_raw_reference_sensitivity_percent": 0.5448645764421074,
+  "friction_CFL1_fine_self_check_triple": [
+    16,
+    32,
+    64
+  ],
+  "qualification": "Reference sensitivity is raw m128-to256 change divided by PC-to-m256 error; it is not a certified bound. Self-order and independent-reference order remain distinct quantities. Four time snapshots, not all-time maxima. The enclosing manuscript caption/header is outside this artifact-only check.",
+  "reference_pairs": [
+    {
+      "fluid": "h2",
+      "topology": "loop",
+      "cfl": 0.5,
+      "friction": 0.0,
+      "m_pair": [
+        16,
+        32
+      ],
+      "reference_m": 256,
+      "max_sensitivity_percent_four_norms": 0.003736934958221834
+    },
+    {
+      "fluid": "h2",
+      "topology": "loop",
+      "cfl": 0.5,
+      "friction": 0.01,
+      "m_pair": [
+        32,
+        64
+      ],
+      "reference_m": 256,
+      "max_sensitivity_percent_four_norms": 0.47596577033025034
+    },
+    {
+      "fluid": "h2",
+      "topology": "loop",
+      "cfl": 1.0,
+      "friction": 0.0,
+      "m_pair": [
+        16,
+        32
+      ],
+      "reference_m": 256,
+      "max_sensitivity_percent_four_norms": 0.48978814526074627
+    },
+    {
+      "fluid": "h2",
+      "topology": "loop",
+      "cfl": 1.0,
+      "friction": 0.01,
+      "m_pair": [
+        8,
+        16
+      ],
+      "reference_m": 256,
+      "max_sensitivity_percent_four_norms": 2.9737923646209103
+    },
+    {
+      "fluid": "h2",
+      "topology": "loop",
+      "cfl": 2.0,
+      "friction": 0.0,
+      "m_pair": [
+        64,
+        128
+      ],
+      "reference_m": 256,
+      "max_sensitivity_percent_four_norms": 0.01710710882532365
+    },
+    {
+      "fluid": "h2",
+      "topology": "loop",
+      "cfl": 2.0,
+      "friction": 0.01,
+      "m_pair": [
+        64,
+        128
+      ],
+      "reference_m": 256,
+      "max_sensitivity_percent_four_norms": 0.528301888298608
+    },
+    {
+      "fluid": "h2",
+      "topology": "loop",
+      "cfl": 4.0,
+      "friction": 0.0,
+      "m_pair": [
+        64,
+        128
+      ],
+      "reference_m": 256,
+      "max_sensitivity_percent_four_norms": 0.0034262706937960657
+    },
+    {
+      "fluid": "h2",
+      "topology": "loop",
+      "cfl": 4.0,
+      "friction": 0.01,
+      "m_pair": [
+        64,
+        128
+      ],
+      "reference_m": 256,
+      "max_sensitivity_percent_four_norms": 0.1276884990725729
+    },
+    {
+      "fluid": "h2",
+      "topology": "star",
+      "cfl": 0.5,
+      "friction": 0.0,
+      "m_pair": [
+        16,
+        32
+      ],
+      "reference_m": 256,
+      "max_sensitivity_percent_four_norms": 0.0036411452350954355
+    },
+    {
+      "fluid": "h2",
+      "topology": "star",
+      "cfl": 0.5,
+      "friction": 0.01,
+      "m_pair": [
+        32,
+        64
+      ],
+      "reference_m": 256,
+      "max_sensitivity_percent_four_norms": 0.46541581728013176
+    },
+    {
+      "fluid": "h2",
+      "topology": "star",
+      "cfl": 1.0,
+      "friction": 0.0,
+      "m_pair": [
+        16,
+        32
+      ],
+      "reference_m": 256,
+      "max_sensitivity_percent_four_norms": 1.0569617189937996
+    },
+    {
+      "fluid": "h2",
+      "topology": "star",
+      "cfl": 1.0,
+      "friction": 0.01,
+      "m_pair": [
+        8,
+        16
+      ],
+      "reference_m": 256,
+      "max_sensitivity_percent_four_norms": 1.770667635405157
+    },
+    {
+      "fluid": "h2",
+      "topology": "star",
+      "cfl": 2.0,
+      "friction": 0.0,
+      "m_pair": [
+        64,
+        128
+      ],
+      "reference_m": 256,
+      "max_sensitivity_percent_four_norms": 0.016687537528968833
+    },
+    {
+      "fluid": "h2",
+      "topology": "star",
+      "cfl": 2.0,
+      "friction": 0.01,
+      "m_pair": [
+        64,
+        128
+      ],
+      "reference_m": 256,
+      "max_sensitivity_percent_four_norms": 0.4567873336359043
+    },
+    {
+      "fluid": "h2",
+      "topology": "star",
+      "cfl": 4.0,
+      "friction": 0.0,
+      "m_pair": [
+        64,
+        128
+      ],
+      "reference_m": 256,
+      "max_sensitivity_percent_four_norms": 0.0033393100708268156
+    },
+    {
+      "fluid": "h2",
+      "topology": "star",
+      "cfl": 4.0,
+      "friction": 0.01,
+      "m_pair": [
+        64,
+        128
+      ],
+      "reference_m": 256,
+      "max_sensitivity_percent_four_norms": 0.12356397347608804
+    },
+    {
+      "fluid": "ng",
+      "topology": "loop",
+      "cfl": 0.5,
+      "friction": 0.0,
+      "m_pair": [
+        16,
+        32
+      ],
+      "reference_m": 256,
+      "max_sensitivity_percent_four_norms": 0.0042395626890905525
+    },
+    {
+      "fluid": "ng",
+      "topology": "loop",
+      "cfl": 0.5,
+      "friction": 0.01,
+      "m_pair": [
+        32,
+        64
+      ],
+      "reference_m": 256,
+      "max_sensitivity_percent_four_norms": 0.5271044368764499
+    },
+    {
+      "fluid": "ng",
+      "topology": "loop",
+      "cfl": 1.0,
+      "friction": 0.0,
+      "m_pair": [
+        16,
+        32
+      ],
+      "reference_m": 256,
+      "max_sensitivity_percent_four_norms": 0.14515481898864352
+    },
+    {
+      "fluid": "ng",
+      "topology": "loop",
+      "cfl": 1.0,
+      "friction": 0.01,
+      "m_pair": [
+        8,
+        16
+      ],
+      "reference_m": 256,
+      "max_sensitivity_percent_four_norms": 5.9065951864581345
+    },
+    {
+      "fluid": "ng",
+      "topology": "loop",
+      "cfl": 2.0,
+      "friction": 0.0,
+      "m_pair": [
+        64,
+        128
+      ],
+      "reference_m": 256,
+      "max_sensitivity_percent_four_norms": 0.01948162461549299
+    },
+    {
+      "fluid": "ng",
+      "topology": "loop",
+      "cfl": 2.0,
+      "friction": 0.01,
+      "m_pair": [
+        64,
+        128
+      ],
+      "reference_m": 256,
+      "max_sensitivity_percent_four_norms": 0.5448645764421074
+    },
+    {
+      "fluid": "ng",
+      "topology": "loop",
+      "cfl": 4.0,
+      "friction": 0.0,
+      "m_pair": [
+        64,
+        128
+      ],
+      "reference_m": 256,
+      "max_sensitivity_percent_four_norms": 0.003880671724709168
+    },
+    {
+      "fluid": "ng",
+      "topology": "loop",
+      "cfl": 4.0,
+      "friction": 0.01,
+      "m_pair": [
+        64,
+        128
+      ],
+      "reference_m": 256,
+      "max_sensitivity_percent_four_norms": 0.13789163507726515
+    },
+    {
+      "fluid": "ng",
+      "topology": "star",
+      "cfl": 0.5,
+      "friction": 0.0,
+      "m_pair": [
+        16,
+        32
+      ],
+      "reference_m": 256,
+      "max_sensitivity_percent_four_norms": 0.005913031572539518
+    },
+    {
+      "fluid": "ng",
+      "topology": "star",
+      "cfl": 0.5,
+      "friction": 0.01,
+      "m_pair": [
+        32,
+        64
+      ],
+      "reference_m": 256,
+      "max_sensitivity_percent_four_norms": 0.4323282966309106
+    },
+    {
+      "fluid": "ng",
+      "topology": "star",
+      "cfl": 1.0,
+      "friction": 0.0,
+      "m_pair": [
+        16,
+        32
+      ],
+      "reference_m": 256,
+      "max_sensitivity_percent_four_norms": 0.32609614201076087
+    },
+    {
+      "fluid": "ng",
+      "topology": "star",
+      "cfl": 1.0,
+      "friction": 0.01,
+      "m_pair": [
+        8,
+        16
+      ],
+      "reference_m": 256,
+      "max_sensitivity_percent_four_norms": 5.490545674200574
+    },
+    {
+      "fluid": "ng",
+      "topology": "star",
+      "cfl": 2.0,
+      "friction": 0.0,
+      "m_pair": [
+        64,
+        128
+      ],
+      "reference_m": 256,
+      "max_sensitivity_percent_four_norms": 0.02821689239536602
+    },
+    {
+      "fluid": "ng",
+      "topology": "star",
+      "cfl": 2.0,
+      "friction": 0.01,
+      "m_pair": [
+        64,
+        128
+      ],
+      "reference_m": 256,
+      "max_sensitivity_percent_four_norms": 0.43172450157926806
+    },
+    {
+      "fluid": "ng",
+      "topology": "star",
+      "cfl": 4.0,
+      "friction": 0.0,
+      "m_pair": [
+        64,
+        128
+      ],
+      "reference_m": 256,
+      "max_sensitivity_percent_four_norms": 0.005636941658697364
+    },
+    {
+      "fluid": "ng",
+      "topology": "star",
+      "cfl": 4.0,
+      "friction": 0.01,
+      "m_pair": [
+        64,
+        128
+      ],
+      "reference_m": 256,
+      "max_sensitivity_percent_four_norms": 0.11486519650174638
+    }
+  ],
+  "reference_source_metadata": [
+    {
+      "folder": "ARCHIVED_WORK/pc_network_accuracy_20261015/reference/runs/h2_loop_m128_cfl0.4_tau8",
+      "metadata_sha256": "c4bed51f819085931ca08bca3a56858e6366b273517838d05e50138c617befad",
+      "method": "Riemann-invariant MOL, SBP(4,2) nodal derivative, classical RK4, weak characteristic SAT at every stage; numerical endpoint trace reconstruction on output copy only",
+      "m": 128,
+      "reference_script_sha256": "360909ad92379394501049a610001e21996a0d92eb4e65f97160c180a4017fc2"
+    },
+    {
+      "folder": "ARCHIVED_WORK/pc_network_accuracy_20261015/reference/runs/h2_loop_m256_cfl0.4_tau8",
+      "metadata_sha256": "de4c3d394fe8474dd1ef1efd85348ca9fc2d9fa85cdac336270063145b77c8dc",
+      "method": "Riemann-invariant MOL, SBP(4,2) nodal derivative, classical RK4, weak characteristic SAT at every stage; numerical endpoint trace reconstruction on output copy only",
+      "m": 256,
+      "reference_script_sha256": "360909ad92379394501049a610001e21996a0d92eb4e65f97160c180a4017fc2"
+    },
+    {
+      "folder": "ARCHIVED_WORK/pc_network_friction_20261015/reference/runs/h2_loop_m128_cfl0.4_tau8",
+      "metadata_sha256": "10cc35f7a1f2db335db4ca86547a9275607d8b2aa44c59401eece3be3519fd13",
+      "method": "Riemann-invariant MOL, SBP(4,2) nodal derivative, classical RK4, weak characteristic SAT at every stage; numerical endpoint trace reconstruction on output copy only",
+      "m": 128,
+      "reference_script_sha256": "137b3aa788a48bf871dcab285b0185c554288853c4d1948ebe4dcbe7a5e77725"
+    },
+    {
+      "folder": "ARCHIVED_WORK/pc_network_friction_20261015/reference/runs/h2_loop_m256_cfl0.4_tau8",
+      "metadata_sha256": "979403957490ead75d2a39401250e00677121dcb5b9e65892fc07968c45dff28",
+      "method": "Riemann-invariant MOL, SBP(4,2) nodal derivative, classical RK4, weak characteristic SAT at every stage; numerical endpoint trace reconstruction on output copy only",
+      "m": 256,
+      "reference_script_sha256": "137b3aa788a48bf871dcab285b0185c554288853c4d1948ebe4dcbe7a5e77725"
+    },
+    {
+      "folder": "ARCHIVED_WORK/pc_network_accuracy_20261015/reference/runs/h2_star_m128_cfl0.4_tau8",
+      "metadata_sha256": "6638852f4bb6ca698f65a839db3b829a37c3fd2f824753beb555e4c7613917a7",
+      "method": "Riemann-invariant MOL, SBP(4,2) nodal derivative, classical RK4, weak characteristic SAT at every stage; numerical endpoint trace reconstruction on output copy only",
+      "m": 128,
+      "reference_script_sha256": "360909ad92379394501049a610001e21996a0d92eb4e65f97160c180a4017fc2"
+    },
+    {
+      "folder": "ARCHIVED_WORK/pc_network_accuracy_20261015/reference/runs/h2_star_m256_cfl0.4_tau8",
+      "metadata_sha256": "f30edf500b62e761b5d5518b879fe36987b8f0ad65619ec7dda449f84032ff61",
+      "method": "Riemann-invariant MOL, SBP(4,2) nodal derivative, classical RK4, weak characteristic SAT at every stage; numerical endpoint trace reconstruction on output copy only",
+      "m": 256,
+      "reference_script_sha256": "360909ad92379394501049a610001e21996a0d92eb4e65f97160c180a4017fc2"
+    },
+    {
+      "folder": "ARCHIVED_WORK/pc_network_friction_20261015/reference/runs/h2_star_m128_cfl0.4_tau8",
+      "metadata_sha256": "751acef558a74001b38b65573103056ff9f9dadb56547353b93aad7268950488",
+      "method": "Riemann-invariant MOL, SBP(4,2) nodal derivative, classical RK4, weak characteristic SAT at every stage; numerical endpoint trace reconstruction on output copy only",
+      "m": 128,
+      "reference_script_sha256": "137b3aa788a48bf871dcab285b0185c554288853c4d1948ebe4dcbe7a5e77725"
+    },
+    {
+      "folder": "ARCHIVED_WORK/pc_network_friction_20261015/reference/runs/h2_star_m256_cfl0.4_tau8",
+      "metadata_sha256": "14818b15b19da91af8c0de0b4ef874e3b9807fb35e75ba01ffd10f40bd6b7dc8",
+      "method": "Riemann-invariant MOL, SBP(4,2) nodal derivative, classical RK4, weak characteristic SAT at every stage; numerical endpoint trace reconstruction on output copy only",
+      "m": 256,
+      "reference_script_sha256": "137b3aa788a48bf871dcab285b0185c554288853c4d1948ebe4dcbe7a5e77725"
+    },
+    {
+      "folder": "ARCHIVED_WORK/pc_network_accuracy_20261015/reference/runs/ng_loop_m128_cfl0.4_tau8",
+      "metadata_sha256": "897200067bc0294f959766d0e6b341f19e74a48f33dd7a9c41621bcee0287cf4",
+      "method": "Riemann-invariant MOL, SBP(4,2) nodal derivative, classical RK4, weak characteristic SAT at every stage; numerical endpoint trace reconstruction on output copy only",
+      "m": 128,
+      "reference_script_sha256": "360909ad92379394501049a610001e21996a0d92eb4e65f97160c180a4017fc2"
+    },
+    {
+      "folder": "ARCHIVED_WORK/pc_network_accuracy_20261015/reference/runs/ng_loop_m256_cfl0.4_tau8",
+      "metadata_sha256": "8ee6c76a0c2e6a5863c1d3d8b6ed9e0bdb686823d47ff561465da09c826ff9c4",
+      "method": "Riemann-invariant MOL, SBP(4,2) nodal derivative, classical RK4, weak characteristic SAT at every stage; numerical endpoint trace reconstruction on output copy only",
+      "m": 256,
+      "reference_script_sha256": "360909ad92379394501049a610001e21996a0d92eb4e65f97160c180a4017fc2"
+    },
+    {
+      "folder": "ARCHIVED_WORK/pc_network_friction_20261015/reference/runs/ng_loop_m128_cfl0.4_tau8",
+      "metadata_sha256": "9a938ef3bd1225605d29d61c5b1b6309a2567d0caf1cad5c4d8ad6c4dc874fdc",
+      "method": "Riemann-invariant MOL, SBP(4,2) nodal derivative, classical RK4, weak characteristic SAT at every stage; numerical endpoint trace reconstruction on output copy only",
+      "m": 128,
+      "reference_script_sha256": "137b3aa788a48bf871dcab285b0185c554288853c4d1948ebe4dcbe7a5e77725"
+    },
+    {
+      "folder": "ARCHIVED_WORK/pc_network_friction_20261015/reference/runs/ng_loop_m256_cfl0.4_tau8",
+      "metadata_sha256": "b7cf5ac1c978f0217e87e14d04083b70111378adeabdfecce070062e60927d13",
+      "method": "Riemann-invariant MOL, SBP(4,2) nodal derivative, classical RK4, weak characteristic SAT at every stage; numerical endpoint trace reconstruction on output copy only",
+      "m": 256,
+      "reference_script_sha256": "137b3aa788a48bf871dcab285b0185c554288853c4d1948ebe4dcbe7a5e77725"
+    },
+    {
+      "folder": "ARCHIVED_WORK/pc_network_accuracy_20261015/reference/runs/ng_star_m128_cfl0.4_tau8",
+      "metadata_sha256": "aba940b7f5ac8dd79047d8596e010461bfbae3d088250dad160520380075e799",
+      "method": "Riemann-invariant MOL, SBP(4,2) nodal derivative, classical RK4, weak characteristic SAT at every stage; numerical endpoint trace reconstruction on output copy only",
+      "m": 128,
+      "reference_script_sha256": "360909ad92379394501049a610001e21996a0d92eb4e65f97160c180a4017fc2"
+    },
+    {
+      "folder": "ARCHIVED_WORK/pc_network_accuracy_20261015/reference/runs/ng_star_m256_cfl0.4_tau8",
+      "metadata_sha256": "5c8361ca3272fcb74e6f932fb31781200d41fec64fe8a2988fe6c8f8086c252d",
+      "method": "Riemann-invariant MOL, SBP(4,2) nodal derivative, classical RK4, weak characteristic SAT at every stage; numerical endpoint trace reconstruction on output copy only",
+      "m": 256,
+      "reference_script_sha256": "360909ad92379394501049a610001e21996a0d92eb4e65f97160c180a4017fc2"
+    },
+    {
+      "folder": "ARCHIVED_WORK/pc_network_friction_20261015/reference/runs/ng_star_m128_cfl0.4_tau8",
+      "metadata_sha256": "84a74b55816122d7da2e7a1f921ae9bd5cb55ca82f49c3f78e7b2ebc0927190f",
+      "method": "Riemann-invariant MOL, SBP(4,2) nodal derivative, classical RK4, weak characteristic SAT at every stage; numerical endpoint trace reconstruction on output copy only",
+      "m": 128,
+      "reference_script_sha256": "137b3aa788a48bf871dcab285b0185c554288853c4d1948ebe4dcbe7a5e77725"
+    },
+    {
+      "folder": "ARCHIVED_WORK/pc_network_friction_20261015/reference/runs/ng_star_m256_cfl0.4_tau8",
+      "metadata_sha256": "bb2a0518e2da4a5508b0e96b35c6ed6c6128abf85dbaee18b687571d5e88c74b",
+      "method": "Riemann-invariant MOL, SBP(4,2) nodal derivative, classical RK4, weak characteristic SAT at every stage; numerical endpoint trace reconstruction on output copy only",
+      "m": 256,
+      "reference_script_sha256": "137b3aa788a48bf871dcab285b0185c554288853c4d1948ebe4dcbe7a5e77725"
+    }
+  ],
+  "publication_artifact_sha256": {
+    "ARCHIVED_WORK/pc_network_friction_20261015/make_artifacts.py": "8d7214472299386ee84762f8eddfc8930b4c16c7a6c65a216e2e08c24abe5b6a",
+    "ARCHIVED_WORK/pc_network_friction_20261015/final_results.json": "41e500b2fc5af6c642addc950152f6caa415de8898197b8ef59f2f15ee729d3f",
+    "ARCHIVED_WORK/pc_network_friction_20261015/artwork/plot_data.json": "31ba67132976697882a0395d2258f9f3b9ef5493ec3e15b74ec1efd64960c1d8",
+    "ARCHIVED_WORK/pc_network_friction_20261015/orders_rows.tex": "0445d3dcdb24f72b355718d1e6aab8ba251f7d3a4eaa2c04e79e47c88e4c7ce9",
+    "ARCHIVED_WORK/pc_network_friction_20261015/artwork/pc-network-convergence.pdf": "04128cf996abd968272ae312efe2fc0464b0d39ead31b4b9ea8715cf52b888e9",
+    "ARCHIVED_WORK/pc_network_friction_20261015/artwork/pc-network-convergence.png": "ffc198f1865bd357a85033886d2fa07aa81820f86cf1e620ee334dfc2b20ecde"
+  },
+  "visual_PNG_check": {
+    "performed": true,
+    "result": "Panel fluid/friction labels, pressure-left versus mass-flow-right layout, CFL colors and solid-star/dashed-loop styles agree with the generation code and data.",
+    "caption_requirement": "State that plotted pressure and mass-flow errors are sampled maximum norms at tau 2,4,6,8; axis labels alone say error."
+  }
+}

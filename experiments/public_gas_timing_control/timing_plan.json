@@ -1,0 +1,416 @@
+{
+  "created_utc": "2026-12-07T10:21:40.936761+00:00",
+  "scope": "Same-session controlled re-timing of six already selected configurations, not a new optimization or change of tolerances.",
+  "duration_s": 86400,
+  "mesh": "Existing public 8-node, 5-km reach mesh",
+  "pressure_gate": "RMS <= 0.5% and maximum <= 2% of the unchanged pressure-excursion reference normalization",
+  "mass_gates": {
+    "global_pm": "max_t abs(sum_e R_e(t)) / sum_e m_e(0) <= 0.001",
+    "pipewise": "max_e max_t abs(R_e(t)) / m_e(0) <= 0.001"
+  },
+  "configs": [
+    {
+      "name": "ng_prc",
+      "fluid": "ng",
+      "method": "prc",
+      "dt": 30,
+      "steps": 2880,
+      "last_step": 30,
+      "pressure_rms_pct": 0.2634735676098696,
+      "pressure_max_pct": 1.0466237938986667,
+      "global_initial_pct": 0.09328446276640207,
+      "worst_pipe_initial_pct": 0.2674889458033072,
+      "pass_pressure": true,
+      "pass_pressure_sensitivity": true,
+      "pass_global_mass": true,
+      "pass_local_mass": false,
+      "selection": "original whole-network gate",
+      "baseline_nodes_sha256": "214cb1289d4106ad2186fe811f8bf2dda2c178d051ec03ae2dbd16b36478a7b5"
+    },
+    {
+      "name": "ng_prc_local_dt18",
+      "fluid": "ng",
+      "method": "prc",
+      "dt": 18,
+      "steps": 4800,
+      "last_step": 18,
+      "pressure_rms_pct": 0.2215298883577297,
+      "pressure_max_pct": 0.7020315321030124,
+      "global_initial_pct": 0.03356293308634285,
+      "worst_pipe_initial_pct": 0.09668834903858908,
+      "pass_pressure": true,
+      "pass_pressure_sensitivity": true,
+      "pass_global_mass": true,
+      "pass_local_mass": true,
+      "selection": "additional pipewise gate",
+      "baseline_nodes_sha256": "98d2031982568d1ec7891c55db5dfd4ee2a5afe5e0e2fa3c04f2e707b3d8e4f4"
+    },
+    {
+      "name": "ng_moc",
+      "fluid": "ng",
+      "method": "moc",
+      "dt": 13.452778555299957,
+      "steps": 6423,
+      "last_step": 6.256117863667896,
+      "pressure_rms_pct": 0.21754986493769465,
+      "pressure_max_pct": 0.6403743624517843,
+      "global_initial_pct": 0.01874306148898469,
+      "worst_pipe_initial_pct": 0.0540390510149306,
+      "pass_pressure": true,
+      "pass_pressure_sensitivity": true,
+      "pass_global_mass": true,
+      "pass_local_mass": true,
+      "selection": "MOC common comparator",
+      "baseline_nodes_sha256": "d9c2e403738efedd8541fb05ec3a0ee1dc5447d57f62c8bf9d8a718bfd8e6fdd"
+    },
+    {
+      "name": "h2_prc",
+      "fluid": "h2",
+      "method": "prc",
+      "dt": 9.75,
+      "steps": 8862,
+      "last_step": 5.25,
+      "pressure_rms_pct": 0.2777767900181322,
+      "pressure_max_pct": 1.218642655524601,
+      "global_initial_pct": 0.09930187817339128,
+      "worst_pipe_initial_pct": 0.2623394245414273,
+      "pass_pressure": true,
+      "pass_pressure_sensitivity": true,
+      "pass_global_mass": true,
+      "pass_local_mass": false,
+      "selection": "original whole-network gate",
+      "baseline_nodes_sha256": "051c7029e28a9551fa6b6d3c384d63200906d3d7c8380839069b6eba8a286b65"
+    },
+    {
+      "name": "h2_prc_local_dt6",
+      "fluid": "h2",
+      "method": "prc",
+      "dt": 6,
+      "steps": 14400,
+      "last_step": 6,
+      "pressure_rms_pct": 0.25966456906232666,
+      "pressure_max_pct": 1.0887392404721887,
+      "global_initial_pct": 0.037599131402912114,
+      "worst_pipe_initial_pct": 0.0993228221970908,
+      "pass_pressure": true,
+      "pass_pressure_sensitivity": true,
+      "pass_global_mass": true,
+      "pass_local_mass": true,
+      "selection": "additional pipewise gate",
+      "baseline_nodes_sha256": "96d93a85c3a96bd9181adcb91edf3c6a5e83e961cc16dfe9dae7a3e674823af4"
+    },
+    {
+      "name": "h2_moc",
+      "fluid": "h2",
+      "method": "moc",
+      "dt": 4.582151323765369,
+      "steps": 18856,
+      "last_step": 3.5367904039740097,
+      "pressure_rms_pct": 0.2566392671729384,
+      "pressure_max_pct": 1.058963689724394,
+      "global_initial_pct": 0.021924082273211475,
+      "worst_pipe_initial_pct": 0.05792392629830873,
+      "pass_pressure": true,
+      "pass_pressure_sensitivity": true,
+      "pass_global_mass": true,
+      "pass_local_mass": true,
+      "selection": "MOC common comparator",
+      "baseline_nodes_sha256": "9d873a658271c33a864cc8ae1f5af7066f36f7b0cecac31195c48f9709c84bef"
+    }
+  ],
+  "blocks": 30,
+  "warmups_per_config": 1,
+  "seed": 2026120702,
+  "orders": [
+    [
+      "h2_prc_local_dt6",
+      "h2_moc",
+      "h2_prc",
+      "ng_prc_local_dt18",
+      "ng_moc",
+      "ng_prc"
+    ],
+    [
+      "ng_prc",
+      "h2_moc",
+      "h2_prc_local_dt6",
+      "ng_moc",
+      "h2_prc",
+      "ng_prc_local_dt18"
+    ],
+    [
+      "h2_moc",
+      "ng_moc",
+      "h2_prc",
+      "h2_prc_local_dt6",
+      "ng_prc_local_dt18",
+      "ng_prc"
+    ],
+    [
+      "ng_prc_local_dt18",
+      "h2_prc",
+      "h2_prc_local_dt6",
+      "h2_moc",
+      "ng_moc",
+      "ng_prc"
+    ],
+    [
+      "ng_moc",
+      "h2_prc",
+      "ng_prc_local_dt18",
+      "h2_prc_local_dt6",
+      "h2_moc",
+      "ng_prc"
+    ],
+    [
+      "h2_prc",
+      "h2_prc_local_dt6",
+      "ng_prc_local_dt18",
+      "ng_prc",
+      "h2_moc",
+      "ng_moc"
+    ],
+    [
+      "h2_moc",
+      "ng_moc",
+      "h2_prc",
+      "ng_prc_local_dt18",
+      "h2_prc_local_dt6",
+      "ng_prc"
+    ],
+    [
+      "ng_prc",
+      "h2_moc",
+      "h2_prc_local_dt6",
+      "ng_moc",
+      "ng_prc_local_dt18",
+      "h2_prc"
+    ],
+    [
+      "ng_prc_local_dt18",
+      "h2_moc",
+      "h2_prc_local_dt6",
+      "ng_prc",
+      "ng_moc",
+      "h2_prc"
+    ],
+    [
+      "ng_moc",
+      "h2_prc",
+      "ng_prc",
+      "h2_moc",
+      "h2_prc_local_dt6",
+      "ng_prc_local_dt18"
+    ],
+    [
+      "ng_moc",
+      "h2_moc",
+      "ng_prc",
+      "h2_prc_local_dt6",
+      "ng_prc_local_dt18",
+      "h2_prc"
+    ],
+    [
+      "ng_prc",
+      "ng_moc",
+      "h2_moc",
+      "h2_prc_local_dt6",
+      "ng_prc_local_dt18",
+      "h2_prc"
+    ],
+    [
+      "h2_prc_local_dt6",
+      "ng_prc_local_dt18",
+      "ng_prc",
+      "h2_prc",
+      "ng_moc",
+      "h2_moc"
+    ],
+    [
+      "h2_prc",
+      "h2_moc",
+      "ng_prc_local_dt18",
+      "ng_prc",
+      "ng_moc",
+      "h2_prc_local_dt6"
+    ],
+    [
+      "h2_prc",
+      "h2_moc",
+      "ng_prc",
+      "ng_moc",
+      "h2_prc_local_dt6",
+      "ng_prc_local_dt18"
+    ],
+    [
+      "h2_prc",
+      "ng_prc",
+      "ng_moc",
+      "h2_prc_local_dt6",
+      "ng_prc_local_dt18",
+      "h2_moc"
+    ],
+    [
+      "ng_prc_local_dt18",
+      "ng_prc",
+      "h2_prc_local_dt6",
+      "h2_prc",
+      "ng_moc",
+      "h2_moc"
+    ],
+    [
+      "h2_prc_local_dt6",
+      "ng_prc",
+      "ng_moc",
+      "h2_moc",
+      "ng_prc_local_dt18",
+      "h2_prc"
+    ],
+    [
+      "h2_prc",
+      "h2_prc_local_dt6",
+      "h2_moc",
+      "ng_moc",
+      "ng_prc",
+      "ng_prc_local_dt18"
+    ],
+    [
+      "ng_moc",
+      "ng_prc_local_dt18",
+      "h2_prc",
+      "ng_prc",
+      "h2_prc_local_dt6",
+      "h2_moc"
+    ],
+    [
+      "h2_prc_local_dt6",
+      "ng_prc_local_dt18",
+      "ng_prc",
+      "ng_moc",
+      "h2_prc",
+      "h2_moc"
+    ],
+    [
+      "ng_prc",
+      "h2_prc",
+      "h2_prc_local_dt6",
+      "ng_moc",
+      "h2_moc",
+      "ng_prc_local_dt18"
+    ],
+    [
+      "ng_prc_local_dt18",
+      "h2_prc",
+      "ng_prc",
+      "ng_moc",
+      "h2_moc",
+      "h2_prc_local_dt6"
+    ],
+    [
+      "h2_moc",
+      "h2_prc",
+      "ng_prc",
+      "h2_prc_local_dt6",
+      "ng_prc_local_dt18",
+      "ng_moc"
+    ],
+    [
+      "h2_prc_local_dt6",
+      "h2_prc",
+      "ng_moc",
+      "h2_moc",
+      "ng_prc_local_dt18",
+      "ng_prc"
+    ],
+    [
+      "h2_prc",
+      "h2_moc",
+      "ng_prc",
+      "ng_prc_local_dt18",
+      "h2_prc_local_dt6",
+      "ng_moc"
+    ],
+    [
+      "ng_prc_local_dt18",
+      "ng_moc",
+      "h2_prc_local_dt6",
+      "ng_prc",
+      "h2_prc",
+      "h2_moc"
+    ],
+    [
+      "h2_prc_local_dt6",
+      "h2_moc",
+      "ng_prc",
+      "ng_moc",
+      "h2_prc",
+      "ng_prc_local_dt18"
+    ],
+    [
+      "h2_moc",
+      "ng_moc",
+      "ng_prc",
+      "h2_prc",
+      "ng_prc_local_dt18",
+      "h2_prc_local_dt6"
+    ],
+    [
+      "ng_prc_local_dt18",
+      "h2_prc_local_dt6",
+      "ng_prc",
+      "h2_moc",
+      "h2_prc",
+      "ng_moc"
+    ]
+  ],
+  "binary_path": "PACKAGE_ROOT/experiments/public_gas_mass_audit/runner_original",
+  "binary_sha256": "53478029c373285493b2fbba8dd6b90011a575ce29b10930420b31cc982394ce",
+  "source_and_input_manifest": "PACKAGE_ROOT/experiments/public_gas_mass_audit/plan.json",
+  "source_and_input_manifest_sha256": "33a9b60669bc23775504e9e277ff9ce95dc770645c066def4d47c0c9c3f5af27",
+  "summary_sha256": "9d4965657d29e364bf2c28a7a5e2a5c80fa8090ec484d45da08e598f7fa553b6",
+  "input_sha256": {
+    "h2/boundaries.csv": "67a8ffe3ff20555f1a715b9a3d4f4e6485ac04a2c191180c6db9c45d0da8332f",
+    "h2/compressor_ratios.csv": "1cf548490f1195e67f9f9c8a1909605350a9eee3f76b523b49d2bc1972afa320",
+    "h2/compressors.csv": "6079540ec41c754d852b7e548aece34eadb1b1d81e7d1d6ff37087690aea8805",
+    "h2/fluid.cfg": "8ee091eae23e840dc4d0e6c5dbfb931e1a808a03974e30c484e1f96f0378941c",
+    "h2/initial_profiles.csv": "3cadff8d3b9c8d813c97d6e9cb68926056da805f5127fbd53beed3ecc93290ce",
+    "h2/nodes.csv": "5859464db3e7650f265a83b0c38842d9e1ce14ee0495fb4593a3d7be9b9d3535",
+    "h2/pipes.csv": "7e1789159731c90e51801a05416a78c51868a53c1ee5a85a0c3e11451b9a2667",
+    "h2/shared_initial_conditions.json": "aa435afd5fd9a8c8c73ca14134dbda1d37d3b464639206c48b298721b0743079",
+    "ng/boundaries.csv": "3d8b2a5a65320d6f37dd39715d5e7b78abf0c74dc838cf13e70ce1342a8d825c",
+    "ng/compressor_ratios.csv": "1cf548490f1195e67f9f9c8a1909605350a9eee3f76b523b49d2bc1972afa320",
+    "ng/compressors.csv": "66fa29810009f28ff4e489cd705fa416ae9cf2f556153f644e97cc8776f8f2a6",
+    "ng/conversion_manifest.json": "a58946e83297c066d0c60f00dfefe0ac5c01bc082546616d3f4eb65cf04930f5",
+    "ng/fluid.cfg": "9d32c4a2f9827ad00e13fd49e7f573e3d6cc8fca3367a3bf1ed63ffb0a1e5583",
+    "ng/initial_profiles.csv": "3cadff8d3b9c8d813c97d6e9cb68926056da805f5127fbd53beed3ecc93290ce",
+    "ng/nodes.csv": "5859464db3e7650f265a83b0c38842d9e1ce14ee0495fb4593a3d7be9b9d3535",
+    "ng/pipes.csv": "9a90205631700069e32a922d995a734bf633b9b06677559d4d78ef15b7b65f28",
+    "ng/shared_initial_conditions.json": "60a2a75cde9aa9206a64d657855233b2b07b01b4ba4bd42facb01229c8ee3393",
+    "ng/source_original/bc.json": "810ac1a9f3c687891ff6a4aa560178d70deb00f3c203e2d42da11eb27c12ba19",
+    "ng/source_original/ic.json": "8b8dfd642128a1155449aa2dbaf8bac01c6e36dabcb7226d0ff715c513f374a1",
+    "ng/source_original/network.json": "cab5b6ab32f410309e2e1faf0cc0810aae0a36f530f533174db22702799db669",
+    "ng/source_original/params.json": "b645b3086197f54ef1f2722d510dfec6d57fef1bb79632c332ae24e49a252694"
+  },
+  "source_sha256": {
+    "include/v50/gas.hpp": "60a60fe4a78b3f28f06e078eadf239cb56dd48d5c7e04ddf5c2621d930dd1c4b",
+    "include/v50/gas_io.hpp": "c0ed15cd8944640b86874324200815deaef51757812f2fa0456911b74e89998d",
+    "source_manifest.json": "bd5da59fc1dc8c00ec804a43b8771e1e8f17aadd3688f6004b2463ccb9c18e34",
+    "src/gas.cpp": "6932d7e4adbabf573f96bf98fa47288dd33c6c7d70379cf4dfa19ba359eb1bea",
+    "src/gas_io.cpp": "f6dd345b35f929f2d447749627e3705cc5d37bd6a5f5076c366afd97cf16ccc8",
+    "src/gas_main.cpp": "84323f6f6f64833c609557776e08450999b0a27358778f2b552e4a4c31ee6a1c"
+  },
+  "benchmark_driver_sha256": "cee587a3a80fe07a0fbf62e1277042760b9c6096de8a1d84eb8082a4af696604",
+  "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)\nTarget: arm64-apple-darwin25.6.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin\n",
+  "flags": "-O3 -DNDEBUG -std=c++17 -DEIGEN_DONT_PARALLELIZE",
+  "thread_environment": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1"
+  },
+  "timing_scope": "Original integration timer, unchanged every-step residual checks and in-memory native node recording included; additional pipewise observer, input parsing, initialization, output-time alignment and disk writes excluded.",
+  "end_time_policy": "Original solver policy, including shortened final steps; exact dt passed with 17 significant digits.",
+  "statistics": "All 30 complete randomized blocks retained; median, inclusive IQR, min/max, within-block MOC/PRC and local/global PRC time ratios, CPU-time ratios and seconds per accepted step; no deletion or post-hoc selection.",
+  "start_rule": "Run only after root confirms that competing numerical work has stopped. Capture process/load context before and after; ordinary OS activity is not controlled."
+}

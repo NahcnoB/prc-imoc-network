@@ -1,0 +1,126 @@
+{
+  "source_checks": [
+    {
+      "fluid": "ng",
+      "topology": "star",
+      "max_rhs_source_abs_difference": 1.2107648217352107e-11,
+      "relative_to_max_source": 4.555128222861997e-14,
+      "rest_rhs_max": 0.0
+    },
+    {
+      "fluid": "ng",
+      "topology": "loop",
+      "max_rhs_source_abs_difference": 2.4584778657299466e-11,
+      "relative_to_max_source": 9.97226975907438e-14,
+      "rest_rhs_max": 0.0
+    },
+    {
+      "fluid": "h2",
+      "topology": "star",
+      "max_rhs_source_abs_difference": 8.29913915367797e-12,
+      "relative_to_max_source": 1.426114142873169e-14,
+      "rest_rhs_max": 0.0
+    },
+    {
+      "fluid": "h2",
+      "topology": "loop",
+      "max_rhs_source_abs_difference": 1.2732925824820995e-11,
+      "relative_to_max_source": 1.6681491694669624e-14,
+      "rest_rhs_max": 0.0
+    }
+  ],
+  "uniform_decay_controls": [
+    {
+      "fluid": "ng",
+      "sign": -1,
+      "steps": 20,
+      "q_max_error": 1.1027623258996755e-11,
+      "pressure_drift_Pa": 0.0
+    },
+    {
+      "fluid": "ng",
+      "sign": -1,
+      "steps": 40,
+      "q_max_error": 6.821210263296962e-13,
+      "pressure_drift_Pa": 0.0,
+      "observed_order": 4.014950341465972
+    },
+    {
+      "fluid": "ng",
+      "sign": -1,
+      "steps": 80,
+      "q_max_error": 5.684341886080802e-14,
+      "pressure_drift_Pa": 0.0,
+      "observed_order": 3.584962500721156
+    },
+    {
+      "fluid": "ng",
+      "sign": 1,
+      "steps": 20,
+      "q_max_error": 1.1027623258996755e-11,
+      "pressure_drift_Pa": 0.0
+    },
+    {
+      "fluid": "ng",
+      "sign": 1,
+      "steps": 40,
+      "q_max_error": 6.821210263296962e-13,
+      "pressure_drift_Pa": 0.0,
+      "observed_order": 4.014950341465972
+    },
+    {
+      "fluid": "ng",
+      "sign": 1,
+      "steps": 80,
+      "q_max_error": 5.684341886080802e-14,
+      "pressure_drift_Pa": 0.0,
+      "observed_order": 3.584962500721156
+    },
+    {
+      "fluid": "h2",
+      "sign": -1,
+      "steps": 20,
+      "q_max_error": 1.7660113371675834e-09,
+      "pressure_drift_Pa": 0.0
+    },
+    {
+      "fluid": "h2",
+      "sign": -1,
+      "steps": 40,
+      "q_max_error": 1.1056044968427159e-10,
+      "pressure_drift_Pa": 0.0,
+      "observed_order": 3.997587310747713
+    },
+    {
+      "fluid": "h2",
+      "sign": -1,
+      "steps": 80,
+      "q_max_error": 6.764366844436154e-12,
+      "pressure_drift_Pa": 0.0,
+      "observed_order": 4.030736676565611
+    },
+    {
+      "fluid": "h2",
+      "sign": 1,
+      "steps": 20,
+      "q_max_error": 1.7660113371675834e-09,
+      "pressure_drift_Pa": 0.0
+    },
+    {
+      "fluid": "h2",
+      "sign": 1,
+      "steps": 40,
+      "q_max_error": 1.1056044968427159e-10,
+      "pressure_drift_Pa": 0.0,
+      "observed_order": 3.997587310747713
+    },
+    {
+      "fluid": "h2",
+      "sign": 1,
+      "steps": 80,
+      "q_max_error": 6.764366844436154e-12,
+      "pressure_drift_Pa": 0.0,
+      "observed_order": 4.030736676565611
+    }
+  ]
+}

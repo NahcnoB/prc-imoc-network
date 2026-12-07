@@ -1,0 +1,8 @@
+{
+  "N": 4096,
+  "cfl": 0.2,
+  "steps": 6410,
+  "snapshots": 1347,
+  "elapsed_s_not_benchmark": 7.99770087498473,
+  "max_density_mean_drift": 7.105427357601002e-15
+}

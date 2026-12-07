@@ -1,0 +1,46 @@
+[
+  {
+    "fluid": "ng",
+    "topology": "star",
+    "m": 32,
+    "RK_stages_checked": 27008,
+    "pressure_min_all_stages_Pa": 3948653.816323103,
+    "pressure_max_all_stages_Pa": 6000003.339611423,
+    "wave_speed_max_all_stages_m_s": 331.3963996190805,
+    "max_actual_CFL": 0.3898730208660644,
+    "fields_preserves_integrated_state_exactly": true
+  },
+  {
+    "fluid": "ng",
+    "topology": "loop",
+    "m": 32,
+    "RK_stages_checked": 27008,
+    "pressure_min_all_stages_Pa": 4044010.852887943,
+    "pressure_max_all_stages_Pa": 6132934.49246706,
+    "wave_speed_max_all_stages_m_s": 330.5517971108624,
+    "max_actual_CFL": 0.3888793838449968,
+    "fields_preserves_integrated_state_exactly": true
+  },
+  {
+    "fluid": "h2",
+    "topology": "star",
+    "m": 32,
+    "RK_stages_checked": 26080,
+    "pressure_min_all_stages_Pa": 3995565.138023225,
+    "pressure_max_all_stages_Pa": 6000003.868643659,
+    "wave_speed_max_all_stages_m_s": 1120.9176469440104,
+    "max_actual_CFL": 0.3950608670430949,
+    "fields_preserves_integrated_state_exactly": true
+  },
+  {
+    "fluid": "h2",
+    "topology": "loop",
+    "m": 32,
+    "RK_stages_checked": 26080,
+    "pressure_min_all_stages_Pa": 4025104.610748126,
+    "pressure_max_all_stages_Pa": 6166975.643699926,
+    "wave_speed_max_all_stages_m_s": 1122.0721627913124,
+    "max_actual_CFL": 0.3954677693992971,
+    "fields_preserves_integrated_state_exactly": true
+  }
+]
