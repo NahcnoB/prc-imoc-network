@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "version": "1.1.0",
+  "platform": "macOS arm64",
+  "base_executables_built": 34,
+  "added_comparator_executables_built": 2,
+  "functional_records": 56,
+  "passed_functional_records": 55,
+  "external_dependency_skips": [
+    "epanet_tests"
+  ],
+  "standalone_workflows": "passed using Python 3.11.10, NumPy 1.24.2 and SciPy 1.9.3",
+  "additional_comparator_checks": 15,
+  "yow_recorded_assertions": 390,
+  "refined_recorded_checks": 60,
+  "numerical_source_changes_from_base_or_overlays": 0,
+  "intentional_base_metadata_changes": [
+    "RESULTS_MAP.csv",
+    "CITATION.cff",
+    "README.md"
+  ],
+  "mapping_rows": 69,
+  "technical_reference_pages": 52,
+  "technical_reference_validation": "compiled without undefined references/citations or overfull boxes; all 52 pages inspected in rendered contact sheets and affected pages inspected after final changes",
+  "text_files_privacy_scanned": 931,
+  "fresh_full_campaigns_rerun": false,
+  "new_Linux_execution_claimed": false,
+  "environment_note": "First optional-workflow attempt used a Python environment without SciPy; rerun with the declared numerical dependencies passed. No solver changes were needed.",
+  "scope": "Fresh integrated build and short functional tests plus recorded-result verification; not a repeat of every full trajectory/convergence/timing campaign."
+}

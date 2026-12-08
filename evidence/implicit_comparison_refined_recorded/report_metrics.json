@@ -1,0 +1,19 @@
+{
+  "created_utc": "2026-12-08T03:32:30.726791+00:00",
+  "native_BE_max_pipe_residual_kg": 2.8361288872957857e-09,
+  "reference_sensitivity": {
+    "ng": {
+      "max_refinement_pct": 0.004077928630131778,
+      "max_export_quadrature_pct": 0.0006552776483818226,
+      "terminal_time_s": 86399.99999606503
+    },
+    "h2": {
+      "max_refinement_pct": 0.00032909002999645246,
+      "max_export_quadrature_pct": 0.0007814800638284445,
+      "terminal_time_s": 86400.0
+    }
+  },
+  "screen_runs": 56,
+  "timing_runs": 280,
+  "maximum_bracket_relative_width": 0.00980392156862745
+}

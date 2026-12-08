@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "Please cite this version of the numerical package and the associated manuscript."
 title: "PRC-iMOC network solver: reproducibility package for water, natural gas and hydrogen transients"
 type: software
-version: 1.0.0
-doi: 10.5281/zenodo.24941359
+version: 1.1.0
+doi: 10.5281/zenodo.24965993
 repository-code: "https://github.com/NahcnoB/prc-imoc-network"
 authors:
   - family-names: Kim

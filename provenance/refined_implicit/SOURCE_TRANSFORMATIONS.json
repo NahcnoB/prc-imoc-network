@@ -1,0 +1,21 @@
+{
+  "original_files": {
+    "runner.cpp": "ca52cc9790e3b16a9b38be3d42b1d88fd35488f20071f355c7946a2729c59450",
+    "box.hpp": "216df9d4b5bcdb2913c971e317b447b857d4aa102d649f06b431d8bc9490e5e6",
+    "campaign.py": "343ea41013e1c076c3cf9ad7c97a29eec79ec3ff3e50f4fdafd2004811158be7",
+    "inventory_terminal.py": "fa671547e500fc23218519f7cc296ccdb205844aedc0115f734ae082883235f6",
+    "report.py": "e2bf1d52ecb486a241a9188832d7e913a8124fe024cbd82a4ec70dc726c508f3"
+  },
+  "hydraulic_driver_unchanged": true,
+  "box_scheme_unchanged": true,
+  "portable_changes": [
+    "fresh evidence root through environment",
+    "rebuild platform binary rather than require historical Mach-O hash",
+    "optional platform metadata commands",
+    "Linux/macOS Eigen discovery",
+    "curated public numerical reference exports instead of local absolute paths",
+    "NumPy1/2 trapezoid compatibility"
+  ],
+  "original_campaign_retained": true,
+  "frozen_v1_0_0_unchanged": true
+}

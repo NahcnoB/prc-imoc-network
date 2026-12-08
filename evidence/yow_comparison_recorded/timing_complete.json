@@ -1,0 +1,10 @@
+{
+  "completed_utc": "2026-12-08T05:47:56.628916+00:00",
+  "measured_runs": 120,
+  "blocks": 20,
+  "warmups": 6,
+  "elapsed_session_s": 28.128381625021575,
+  "all_runs_succeeded": true,
+  "all_node_and_pipe_outputs_identical": true,
+  "binary_sha256": "94a607ce426e33851489614eed2d7ca6a9a8fe9dc50532e7fd18fd6d5cf32629"
+}

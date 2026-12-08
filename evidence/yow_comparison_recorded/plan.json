@@ -1,0 +1,185 @@
+{
+  "created_utc": "2026-12-08T05:46:26.557190+00:00",
+  "status": "prespecified before any screening in this campaign",
+  "study_type": "Independent Yow inertial-multiplier iMOC versus original PRC network comparison",
+  "case_selection": "Retained public NG and H2 cases selected for continuity with the existing network validation and fluid coverage, before observing Yow results.",
+  "comparator": "Yow inertial-multiplier characteristics as written in Koo (2022), Eq. (12); fixed-composition, fixed acoustic speed, no gravity, frozen Darcy factor. Exact implemented formulas are in the separately archived yow.hpp and verification evidence.",
+  "methods": [
+    "prc",
+    "yow"
+  ],
+  "brackets": [
+    {
+      "fluid": "ng",
+      "criterion": "global",
+      "method": "prc",
+      "lower": 20.0,
+      "upper": 80.0
+    },
+    {
+      "fluid": "ng",
+      "criterion": "global",
+      "method": "yow",
+      "lower": 20.0,
+      "upper": 80.0
+    },
+    {
+      "fluid": "ng",
+      "criterion": "pipewise",
+      "method": "prc",
+      "lower": 20.0,
+      "upper": 80.0
+    },
+    {
+      "fluid": "ng",
+      "criterion": "pipewise",
+      "method": "yow",
+      "lower": 20.0,
+      "upper": 80.0
+    },
+    {
+      "fluid": "h2",
+      "criterion": "global",
+      "method": "prc",
+      "lower": 4.0,
+      "upper": 32.0
+    },
+    {
+      "fluid": "h2",
+      "criterion": "global",
+      "method": "yow",
+      "lower": 4.0,
+      "upper": 32.0
+    },
+    {
+      "fluid": "h2",
+      "criterion": "pipewise",
+      "method": "prc",
+      "lower": 4.0,
+      "upper": 32.0
+    },
+    {
+      "fluid": "h2",
+      "criterion": "pipewise",
+      "method": "yow",
+      "lower": 4.0,
+      "upper": 32.0
+    }
+  ],
+  "policy": {
+    "selection": "largest verified passing step, never minimum noisy screening runtime",
+    "initial_brackets": "NG [20,80] s and H2 [4,32] s for both methods and both criteria",
+    "max_lower_halvings": 6,
+    "max_upper_doublings": 6,
+    "maximum_dt_s": 86400.0,
+    "relative_width_target": 0.01,
+    "max_bisections": 14,
+    "bisection": "arithmetic midpoint of a verified passing step and a larger nonpassing step",
+    "numerical_failure": "A solver failure is retained with its reason and counts as nonpassing; it is not labelled an accuracy failure. A search with no passing candidate is reported, without aborting other searches.",
+    "monotonicity": "Check every observed failed point below a passing point. Such a violation restricts any bracket claim to a local observed interval; no global optimum or monotone admissibility claim is made.",
+    "finite_search": "An upper cap, exhausted expansion budget or unmet bracket width is reported explicitly. All selected values remain largest observed passes."
+  },
+  "physics": "Identical 5-km reaches: 8 nodes, 5 pipes, 3 prescribed-ratio compressors",
+  "duration_s": 86400.0,
+  "pressure": {
+    "mask": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "sampling_s": 60,
+    "norm": "RMS reference excursion from t=0 pooled over nodes/time",
+    "rms_gate_pct": 0.5,
+    "max_gate_pct": 2.0,
+    "sensitivity": "Also require reference discrepancy plus output-linear/quadratic indicator added to errors to pass; indicators are not rigorous bounds"
+  },
+  "mass": {
+    "primary": "common trapezoidal inventory-boundary-flux consistency max(abs(sum pipe residuals))/total initial inventory <=0.1%",
+    "sensitivity": "each pipe residual / its initial inventory <=0.1%",
+    "native_yow_residual": "Record the Yow characteristic/Newton residual separately. No backward-Euler native-balance identity is assigned to Yow iMOC."
+  },
+  "thresholds": {
+    "pressure_rms_pct": 0.5,
+    "pressure_max_pct": 2.0,
+    "global_consistency_pct": 0.1,
+    "pipe_consistency_pct": 0.1
+  },
+  "reference_sensitivity": {
+    "ng": {
+      "original_path": "experiments/public_gas_mass_audit/reference/ng/nodes.csv",
+      "sha256": "8d7e6d093048e1f567f29ff3d656062717fc30a3af2e44774c7e1513a5f4cc84",
+      "rms_sensitivity_pa": 103.38142080973391,
+      "maximum_sensitivity_pa_rounded_up": 319
+    },
+    "h2": {
+      "original_path": "experiments/public_gas_mass_audit/reference/h2/nodes.csv",
+      "sha256": "72b37d051bfa97439565caed1185e6843a01f4fa334d137cae2b315b201bcc83",
+      "rms_sensitivity_pa": 210.65802217430317,
+      "maximum_sensitivity_pa_rounded_up": 784
+    }
+  },
+  "pressure_interpretation": "Common acceptance bounds do not imply identical attained errors.",
+  "nonlinear": "Original PRC tolerances unchanged. Yow characteristic and network residual tolerances are specified in the frozen solver; no tolerance is relaxed during screening.",
+  "source_sha256": {
+    "experiments/yow_comparison_20261208/runner.cpp": "683dc6c3ce694793937957b5c7e6046a835d624e8f64d38383ecf4a9fb42ac67",
+    "experiments/yow_comparison_20261208/yow.hpp": "bf2bad0a1982f89c44c40ffef3b072c9087429cfad0c69a6b83c6e0a197b8344",
+    "experiments/yow_comparison_20261208/build.sh": "e3e073da7534ae3e3387ff46a09246da6f3e47ee95b463a8bd258d29f7a6766f",
+    "experiments/yow_comparison_20261208/campaign.py": "9e2bb473527cc4ddb74d24e5afa0047c377a8d80cf04a060eaad34c6536dabf8",
+    "experiments/public_gas_mass_audit/source/src/gas.cpp": "6932d7e4adbabf573f96bf98fa47288dd33c6c7d70379cf4dfa19ba359eb1bea",
+    "experiments/public_gas_mass_audit/source/src/gas_io.cpp": "f6dd345b35f929f2d447749627e3705cc5d37bd6a5f5076c366afd97cf16ccc8",
+    "experiments/public_gas_mass_audit/source/include/v50/gas.hpp": "60a60fe4a78b3f28f06e078eadf239cb56dd48d5c7e04ddf5c2621d930dd1c4b",
+    "experiments/public_gas_mass_audit/source/include/v50/gas_io.hpp": "c0ed15cd8944640b86874324200815deaef51757812f2fa0456911b74e89998d"
+  },
+  "input_sha256": {
+    "h2/boundaries.csv": "67a8ffe3ff20555f1a715b9a3d4f4e6485ac04a2c191180c6db9c45d0da8332f",
+    "h2/compressor_ratios.csv": "1cf548490f1195e67f9f9c8a1909605350a9eee3f76b523b49d2bc1972afa320",
+    "h2/compressors.csv": "6079540ec41c754d852b7e548aece34eadb1b1d81e7d1d6ff37087690aea8805",
+    "h2/fluid.cfg": "8ee091eae23e840dc4d0e6c5dbfb931e1a808a03974e30c484e1f96f0378941c",
+    "h2/initial_profiles.csv": "3cadff8d3b9c8d813c97d6e9cb68926056da805f5127fbd53beed3ecc93290ce",
+    "h2/nodes.csv": "5859464db3e7650f265a83b0c38842d9e1ce14ee0495fb4593a3d7be9b9d3535",
+    "h2/pipes.csv": "7e1789159731c90e51801a05416a78c51868a53c1ee5a85a0c3e11451b9a2667",
+    "h2/shared_initial_conditions.json": "aa435afd5fd9a8c8c73ca14134dbda1d37d3b464639206c48b298721b0743079",
+    "ng/boundaries.csv": "3d8b2a5a65320d6f37dd39715d5e7b78abf0c74dc838cf13e70ce1342a8d825c",
+    "ng/compressor_ratios.csv": "1cf548490f1195e67f9f9c8a1909605350a9eee3f76b523b49d2bc1972afa320",
+    "ng/compressors.csv": "66fa29810009f28ff4e489cd705fa416ae9cf2f556153f644e97cc8776f8f2a6",
+    "ng/conversion_manifest.json": "a58946e83297c066d0c60f00dfefe0ac5c01bc082546616d3f4eb65cf04930f5",
+    "ng/fluid.cfg": "9d32c4a2f9827ad00e13fd49e7f573e3d6cc8fca3367a3bf1ed63ffb0a1e5583",
+    "ng/initial_profiles.csv": "3cadff8d3b9c8d813c97d6e9cb68926056da805f5127fbd53beed3ecc93290ce",
+    "ng/nodes.csv": "5859464db3e7650f265a83b0c38842d9e1ce14ee0495fb4593a3d7be9b9d3535",
+    "ng/pipes.csv": "9a90205631700069e32a922d995a734bf633b9b06677559d4d78ef15b7b65f28",
+    "ng/shared_initial_conditions.json": "60a2a75cde9aa9206a64d657855233b2b07b01b4ba4bd42facb01229c8ee3393",
+    "ng/source_original/bc.json": "810ac1a9f3c687891ff6a4aa560178d70deb00f3c203e2d42da11eb27c12ba19",
+    "ng/source_original/ic.json": "8b8dfd642128a1155449aa2dbaf8bac01c6e36dabcb7226d0ff715c513f374a1",
+    "ng/source_original/network.json": "cab5b6ab32f410309e2e1faf0cc0810aae0a36f530f533174db22702799db669",
+    "ng/source_original/params.json": "b645b3086197f54ef1f2722d510dfec6d57fef1bb79632c332ae24e49a252694"
+  },
+  "reference_sha256": {
+    "ng": "8d7e6d093048e1f567f29ff3d656062717fc30a3af2e44774c7e1513a5f4cc84",
+    "h2": "72b37d051bfa97439565caed1185e6843a01f4fa334d137cae2b315b201bcc83"
+  },
+  "prior_plan_sha256": "56f215bf8cfa1cec8ec79d021e7570eb3a236d1b4545ad0d55c03c142c4a68a2",
+  "binary_sha256": "94a607ce426e33851489614eed2d7ca6a9a8fe9dc50532e7fd18fd6d5cf32629",
+  "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)\nTarget: arm64-apple-darwin25.6.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin\n",
+  "flags": "-O3 -DNDEBUG -std=c++17 -DEIGEN_DONT_PARALLELIZE",
+  "thread_environment": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1"
+  },
+  "run_timeout_s": 180,
+  "timing": {
+    "blocks": 20,
+    "warmups": 1,
+    "seed": 2026120803,
+    "configurations": "All distinct selected configurations, fixed after screening and before timing.",
+    "scope": "Integration including assembly, factorization, solves, nonlinear iterations, each-step residual checks, common per-pipe observers and native sampling. Initialization recorded separately. Input parsing, output alignment and disk output excluded.",
+    "statistics": "Median and linearly interpolated IQR of within-block Yow/PRC time ratios. All 20 blocks retained; a failed run or output identity failure invalidates the confirmatory timing pair and is not silently removed.",
+    "environment": "Parent launches timing only after compilation and competing heavy numerical work stop.",
+    "output_identity": "nodes.csv and pipes.csv must be byte-identical to their screening output.",
+    "scratch": "Run in local scratch and copy evidence only after timed campaign ends."
+  },
+  "publication_note": "Private submission/manuscript invariance manifests and process inventories are omitted; numerical search and acceptance protocol unchanged."
+}

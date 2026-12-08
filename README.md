@@ -1,3 +1,13 @@
+# PRC-iMOC network reproduction package — v1.1.0
+
+Version 1.1.0 combines the published v1.0.0 package with the refined Implicit FDM and Yow iMOC comparisons and a complete public technical reference. The assigned version DOI is **10.5281/zenodo.24965993**; its record becomes resolvable upon publication. See RELEASE_STATUS.json for release provenance. The unchanged previous release is [v1.0.0](https://doi.org/10.5281/zenodo.24941359).
+
+Start with [docs/TECHNICAL_DETAILS.md](docs/TECHNICAL_DETAILS.md), [docs/RESULTS_MAP.md](docs/RESULTS_MAP.md), [docs/REPRODUCTION_SCOPE.md](docs/REPRODUCTION_SCOPE.md), and [WORKFLOWS.md](WORKFLOWS.md). Exact public inputs and full detailed numerical tables remain available here; the journal supplement is a concise overview. SCADA/field-network data and digitized observations are excluded as described in the scope file.
+
+For a fresh build run `python3 scripts/build.py -j 3`, then build the two added comparison runners with `sh experiments/implicit_comparison_refined/build.sh` and `sh experiments/yow_comparison_20261208/build.sh`. The existing smoke scripts remain applicable. This audit is recorded separately from the historical full numerical campaigns.
+
+## Preserved base-package guide
+
 # PRC-iMOC pipe-network research software
 
 Reproducibility package for **A network formulation of the pressure-referenced implicit method of characteristics for water, natural gas and hydrogen transients**. It contains author-developed numerical implementations, public/synthetic inputs, constitutive tables, reference solvers, analysis and timing workflows. It preserves distinct source versions used for the original water/public-gas studies and the nonlinear PC-PRC studies; they are not silently merged.

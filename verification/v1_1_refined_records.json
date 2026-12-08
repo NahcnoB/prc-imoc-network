@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "checks": 60,
+  "timing_rows": 280,
+  "searches": 8,
+  "recorded_screen_configurations": 56,
+  "scope": "All paired FDM/PRC timing summaries, largest-passing selections, bracket widths, and exact curated reference integrals."
+}

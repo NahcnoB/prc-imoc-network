@@ -1,0 +1,221 @@
+{
+  "created_utc": "2026-12-08T05:47:23.305706+00:00",
+  "configs": [
+    {
+      "name": "ng_prc_dt31p015625",
+      "fluid": "ng",
+      "method": "prc",
+      "dt": 31.015625
+    },
+    {
+      "name": "ng_yow_dt154p53125",
+      "fluid": "ng",
+      "method": "yow",
+      "dt": 154.53125
+    },
+    {
+      "name": "ng_prc_dt18p203125",
+      "fluid": "ng",
+      "method": "prc",
+      "dt": 18.203125
+    },
+    {
+      "name": "h2_prc_dt9p7421875",
+      "fluid": "h2",
+      "method": "prc",
+      "dt": 9.7421875
+    },
+    {
+      "name": "h2_yow_dt192p015625",
+      "fluid": "h2",
+      "method": "yow",
+      "dt": 192.015625
+    },
+    {
+      "name": "h2_prc_dt5p96875",
+      "fluid": "h2",
+      "method": "prc",
+      "dt": 5.96875
+    }
+  ],
+  "selection": {
+    "ng_global_prc": "ng_prc_dt31p015625",
+    "ng_global_yow": "ng_yow_dt154p53125",
+    "ng_pipewise_prc": "ng_prc_dt18p203125",
+    "ng_pipewise_yow": "ng_yow_dt154p53125",
+    "h2_global_prc": "h2_prc_dt9p7421875",
+    "h2_global_yow": "h2_yow_dt192p015625",
+    "h2_pipewise_prc": "h2_prc_dt5p96875",
+    "h2_pipewise_yow": "h2_yow_dt192p015625"
+  },
+  "blocks": 20,
+  "orders": [
+    [
+      "ng_prc_dt18p203125",
+      "ng_yow_dt154p53125",
+      "h2_yow_dt192p015625",
+      "h2_prc_dt5p96875",
+      "ng_prc_dt31p015625",
+      "h2_prc_dt9p7421875"
+    ],
+    [
+      "ng_yow_dt154p53125",
+      "ng_prc_dt18p203125",
+      "h2_yow_dt192p015625",
+      "ng_prc_dt31p015625",
+      "h2_prc_dt9p7421875",
+      "h2_prc_dt5p96875"
+    ],
+    [
+      "h2_prc_dt9p7421875",
+      "h2_prc_dt5p96875",
+      "ng_yow_dt154p53125",
+      "h2_yow_dt192p015625",
+      "ng_prc_dt31p015625",
+      "ng_prc_dt18p203125"
+    ],
+    [
+      "h2_prc_dt9p7421875",
+      "h2_prc_dt5p96875",
+      "ng_prc_dt31p015625",
+      "ng_yow_dt154p53125",
+      "h2_yow_dt192p015625",
+      "ng_prc_dt18p203125"
+    ],
+    [
+      "h2_yow_dt192p015625",
+      "h2_prc_dt5p96875",
+      "ng_yow_dt154p53125",
+      "ng_prc_dt18p203125",
+      "ng_prc_dt31p015625",
+      "h2_prc_dt9p7421875"
+    ],
+    [
+      "h2_yow_dt192p015625",
+      "h2_prc_dt5p96875",
+      "ng_yow_dt154p53125",
+      "h2_prc_dt9p7421875",
+      "ng_prc_dt31p015625",
+      "ng_prc_dt18p203125"
+    ],
+    [
+      "h2_prc_dt9p7421875",
+      "ng_prc_dt18p203125",
+      "ng_yow_dt154p53125",
+      "h2_prc_dt5p96875",
+      "h2_yow_dt192p015625",
+      "ng_prc_dt31p015625"
+    ],
+    [
+      "ng_yow_dt154p53125",
+      "ng_prc_dt31p015625",
+      "h2_prc_dt5p96875",
+      "h2_yow_dt192p015625",
+      "ng_prc_dt18p203125",
+      "h2_prc_dt9p7421875"
+    ],
+    [
+      "h2_prc_dt9p7421875",
+      "ng_prc_dt31p015625",
+      "h2_prc_dt5p96875",
+      "h2_yow_dt192p015625",
+      "ng_prc_dt18p203125",
+      "ng_yow_dt154p53125"
+    ],
+    [
+      "ng_prc_dt31p015625",
+      "h2_yow_dt192p015625",
+      "h2_prc_dt9p7421875",
+      "ng_prc_dt18p203125",
+      "h2_prc_dt5p96875",
+      "ng_yow_dt154p53125"
+    ],
+    [
+      "h2_yow_dt192p015625",
+      "ng_prc_dt31p015625",
+      "ng_yow_dt154p53125",
+      "h2_prc_dt9p7421875",
+      "ng_prc_dt18p203125",
+      "h2_prc_dt5p96875"
+    ],
+    [
+      "ng_prc_dt18p203125",
+      "ng_yow_dt154p53125",
+      "ng_prc_dt31p015625",
+      "h2_yow_dt192p015625",
+      "h2_prc_dt5p96875",
+      "h2_prc_dt9p7421875"
+    ],
+    [
+      "ng_yow_dt154p53125",
+      "h2_prc_dt9p7421875",
+      "ng_prc_dt31p015625",
+      "h2_yow_dt192p015625",
+      "h2_prc_dt5p96875",
+      "ng_prc_dt18p203125"
+    ],
+    [
+      "h2_prc_dt5p96875",
+      "ng_prc_dt31p015625",
+      "ng_yow_dt154p53125",
+      "ng_prc_dt18p203125",
+      "h2_yow_dt192p015625",
+      "h2_prc_dt9p7421875"
+    ],
+    [
+      "ng_prc_dt31p015625",
+      "ng_yow_dt154p53125",
+      "h2_prc_dt9p7421875",
+      "h2_yow_dt192p015625",
+      "ng_prc_dt18p203125",
+      "h2_prc_dt5p96875"
+    ],
+    [
+      "ng_prc_dt31p015625",
+      "h2_prc_dt5p96875",
+      "h2_prc_dt9p7421875",
+      "ng_yow_dt154p53125",
+      "h2_yow_dt192p015625",
+      "ng_prc_dt18p203125"
+    ],
+    [
+      "ng_yow_dt154p53125",
+      "h2_yow_dt192p015625",
+      "h2_prc_dt9p7421875",
+      "ng_prc_dt18p203125",
+      "ng_prc_dt31p015625",
+      "h2_prc_dt5p96875"
+    ],
+    [
+      "ng_yow_dt154p53125",
+      "h2_prc_dt9p7421875",
+      "h2_yow_dt192p015625",
+      "ng_prc_dt31p015625",
+      "h2_prc_dt5p96875",
+      "ng_prc_dt18p203125"
+    ],
+    [
+      "h2_yow_dt192p015625",
+      "ng_prc_dt31p015625",
+      "h2_prc_dt5p96875",
+      "ng_prc_dt18p203125",
+      "ng_yow_dt154p53125",
+      "h2_prc_dt9p7421875"
+    ],
+    [
+      "ng_yow_dt154p53125",
+      "ng_prc_dt18p203125",
+      "h2_prc_dt5p96875",
+      "h2_yow_dt192p015625",
+      "ng_prc_dt31p015625",
+      "h2_prc_dt9p7421875"
+    ]
+  ],
+  "warmups": 1,
+  "binary_sha256": "94a607ce426e33851489614eed2d7ca6a9a8fe9dc50532e7fd18fd6d5cf32629",
+  "screen_sha256": "0bce98df0bc1354782d00c57cd798be030facd0796d43647c25f2b89f59cb171",
+  "scope": "Integration including assembly, factorization, solves, nonlinear iterations, each-step residual checks, common per-pipe observers and native sampling. Initialization recorded separately. Input parsing, output alignment and disk output excluded.",
+  "statistics": "Median and linearly interpolated IQR of within-block Yow/PRC time ratios. All 20 blocks retained; a failed run or output identity failure invalidates the confirmatory timing pair and is not silently removed.",
+  "monotonicity_violations": [],
+  "selection_scope": "Largest verified passing candidates within the finite search; no universal optimum claim."
+}

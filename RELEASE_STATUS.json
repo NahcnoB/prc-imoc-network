@@ -1,0 +1,11 @@
+{
+  "version": "1.1.0",
+  "doi": "10.5281/zenodo.24965993",
+  "publication_status": "DOI assigned to v1.1.0; registration becomes public on record publication. Publication verification is maintained separately from this immutable package.",
+  "previous_version": "1.0.0",
+  "previous_published_doi": "10.5281/zenodo.24941359",
+  "base_archive_sha256": "7ea0c20a8d3bae6bc0cb3e672c0b0c20d1a3814a6bb583d008d16b5493535e53",
+  "refined_delta_archive_sha256": "2420c064e1021cd3d379e5c918d76e359231caf73069cb886b5117fd98be5352",
+  "yow_delta_archive_sha256": "a6128d863dd2f6410338aa600208f4af39182023e174f8de59c2469e960b88fd",
+  "build_and_campaign_status": "See verification/V1_1_PORTABILITY.json; full campaigns retained as recorded evidence, not all rerun by this package audit"
+}

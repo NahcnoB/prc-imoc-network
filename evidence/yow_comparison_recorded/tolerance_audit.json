@@ -1,0 +1,48 @@
+{
+  "scale": 0.01,
+  "scope": "Post-selection accuracy sensitivity only; no retiming or reselection.",
+  "rows": [
+    {
+      "name": "ng_prc_dt31p015625",
+      "pressure_rms_difference_pa": 7.450799779019679e-07,
+      "pressure_max_difference_pa": 8.529052138328552e-06,
+      "global_consistency_change_percentage_points": -4.976297152126108e-13,
+      "pipe_consistency_change_percentage_points": 5.407341241436825e-13
+    },
+    {
+      "name": "ng_yow_dt154p53125",
+      "pressure_rms_difference_pa": 8.836853549384263e-06,
+      "pressure_max_difference_pa": 4.987511783838272e-05,
+      "global_consistency_change_percentage_points": 1.2095768830988618e-11,
+      "pipe_consistency_change_percentage_points": 2.2506996266713486e-11
+    },
+    {
+      "name": "ng_prc_dt18p203125",
+      "pressure_rms_difference_pa": 9.79428476879578e-07,
+      "pressure_max_difference_pa": 9.004492312669754e-06,
+      "global_consistency_change_percentage_points": -1.580957587066223e-13,
+      "pipe_consistency_change_percentage_points": -1.3888890038060708e-13
+    },
+    {
+      "name": "h2_prc_dt9p7421875",
+      "pressure_rms_difference_pa": 1.3970694219592357e-06,
+      "pressure_max_difference_pa": 1.422874629497528e-05,
+      "global_consistency_change_percentage_points": -4.696243394164412e-14,
+      "pipe_consistency_change_percentage_points": 1.2423395645555502e-13
+    },
+    {
+      "name": "h2_yow_dt192p015625",
+      "pressure_rms_difference_pa": 3.8555453419554364e-05,
+      "pressure_max_difference_pa": 0.0002944357693195343,
+      "global_consistency_change_percentage_points": 3.0907078979458547e-11,
+      "pipe_consistency_change_percentage_points": 4.103763162621732e-11
+    },
+    {
+      "name": "h2_prc_dt5p96875",
+      "pressure_rms_difference_pa": 2.7327453749928854e-06,
+      "pressure_max_difference_pa": 1.9033439457416534e-05,
+      "global_consistency_change_percentage_points": 6.888933867799096e-14,
+      "pipe_consistency_change_percentage_points": 1.5690226895515025e-13
+    }
+  ]
+}

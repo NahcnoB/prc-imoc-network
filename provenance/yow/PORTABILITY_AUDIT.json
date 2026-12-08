@@ -1,0 +1,64 @@
+{
+  "scope": "Clean macOS overlay build, portable preparation, short hydraulic tests and archived-data recalculation only; no full new screening or timing campaign; Linux execution not tested.",
+  "checks": [
+    {
+      "name": "clean_overlay_Cpp17_build",
+      "returncode": 0,
+      "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)\nTarget: arm64-apple-darwin25.6.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin\n",
+      "scope": "Base v1.0.0 plus this overlay in a fresh temporary directory."
+    },
+    {
+      "name": "portable_prepare",
+      "returncode": 0,
+      "stdout": "Prepared eight symmetric searches; no solver run.\n",
+      "stderr": ""
+    },
+    {
+      "name": "verification_ng",
+      "returncode": 0,
+      "stdout": "verification passed\n",
+      "stderr": ""
+    },
+    {
+      "name": "120s_smoke_ng_yow",
+      "returncode": 0,
+      "stdout": "yow dt=1 steps=120 wall=0.0111292 global%=0.000208911 pipe%=0.00221405\n",
+      "stderr": ""
+    },
+    {
+      "name": "120s_smoke_ng_prc",
+      "returncode": 0,
+      "stdout": "prc dt=1 steps=120 wall=0.00444567 global%=1.17521e-06 pipe%=1.22541e-05\n",
+      "stderr": ""
+    },
+    {
+      "name": "verification_h2",
+      "returncode": 0,
+      "stdout": "verification passed\n",
+      "stderr": ""
+    },
+    {
+      "name": "120s_smoke_h2_yow",
+      "returncode": 0,
+      "stdout": "yow dt=1 steps=120 wall=0.00999058 global%=0.000164147 pipe%=0.000838226\n",
+      "stderr": ""
+    },
+    {
+      "name": "120s_smoke_h2_prc",
+      "returncode": 0,
+      "stdout": "prc dt=1 steps=120 wall=0.00412221 global%=7.85265e-06 pipe%=4.00082e-05\n",
+      "stderr": ""
+    },
+    {
+      "name": "recorded_pressure_gates_and_paired_timings",
+      "returncode": 0,
+      "stdout": "{\n  \"passed\": true,\n  \"checks\": 390,\n  \"screen_configurations\": 59,\n  \"timing_rows\": 120,\n  \"searches\": 8\n}\n",
+      "stderr": ""
+    },
+    {
+      "name": "python_ast_parse",
+      "returncode": 0
+    }
+  ],
+  "passed": true
+}

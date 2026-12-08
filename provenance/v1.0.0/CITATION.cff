@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Please cite this version of the numerical package and the associated manuscript."
+title: "PRC-iMOC network solver: reproducibility package for water, natural gas and hydrogen transients"
+type: software
+version: 1.0.0
+doi: 10.5281/zenodo.24941359
+repository-code: "https://github.com/NahcnoB/prc-imoc-network"
+authors:
+  - family-names: Kim
+    given-names: Seong Min
+  - family-names: You
+    given-names: Jiho
+  - family-names: Han
+    given-names: Junhee
+  - family-names: Kim
+    given-names: Jinwook
+  - family-names: Koo
+    given-names: Bonchan
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - pipe networks
+  - implicit method of characteristics
+  - waterhammer
+  - natural gas
+  - hydrogen

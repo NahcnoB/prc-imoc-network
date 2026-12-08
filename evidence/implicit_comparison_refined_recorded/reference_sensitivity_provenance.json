@@ -1,0 +1,27 @@
+{
+  "formula": "successive_difference / (2**observed_order-1)",
+  "note": "Richardson estimates are sensitivity indicators, not rigorous bounds. The predeclared maximum indicators exceed the recomputed Richardson maxima; they are not exact ceiling values.",
+  "fluids": {
+    "ng": {
+      "observed_order": 0.9995940094278509,
+      "raw_successive_rms_pa": 103.32324361237845,
+      "richardson_rms_estimate_pa": 103.38142080973391,
+      "raw_successive_max_pa": 317.5475029218942,
+      "richardson_max_estimate_pa": 317.72630125517657,
+      "predeclared_max_indicator_pa": 319
+    },
+    "h2": {
+      "observed_order": 1.004036253139282,
+      "raw_successive_rms_pa": 211.83839584377006,
+      "richardson_rms_estimate_pa": 210.65802217430317,
+      "raw_successive_max_pa": 786.9083385509439,
+      "richardson_max_estimate_pa": 782.5236476670756,
+      "predeclared_max_indicator_pa": 784
+    }
+  },
+  "source_sha256": {
+    "public_convergence_finish.py": "6b5c9301f74ebbddb3527aa4ce05c10ab653a23faec87dba92e550c36bb65e85",
+    "summary.json": "da8786bcc409ea4aec3e7c988543712bf90e11d3ac291f10f4c35519474e6e6c",
+    "reference_refinement.csv": "6d103bbe6f8bd5c379ae0d2c431588b57f4827170d63f9f954f713a3ea9584be"
+  }
+}

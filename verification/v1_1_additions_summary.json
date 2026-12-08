@@ -1,0 +1,69 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "name": "implicit_comparison_refined_prepare",
+      "returncode": 0
+    },
+    {
+      "name": "implicit_comparison_refined_ng_verify",
+      "returncode": 0
+    },
+    {
+      "name": "implicit_comparison_refined_ng_prc",
+      "returncode": 0
+    },
+    {
+      "name": "implicit_comparison_refined_ng_box",
+      "returncode": 0
+    },
+    {
+      "name": "implicit_comparison_refined_h2_verify",
+      "returncode": 0
+    },
+    {
+      "name": "implicit_comparison_refined_h2_prc",
+      "returncode": 0
+    },
+    {
+      "name": "implicit_comparison_refined_h2_box",
+      "returncode": 0
+    },
+    {
+      "name": "yow_comparison_20261208_prepare",
+      "returncode": 0
+    },
+    {
+      "name": "yow_comparison_20261208_ng_verify",
+      "returncode": 0
+    },
+    {
+      "name": "yow_comparison_20261208_ng_prc",
+      "returncode": 0
+    },
+    {
+      "name": "yow_comparison_20261208_ng_yow",
+      "returncode": 0
+    },
+    {
+      "name": "yow_comparison_20261208_h2_verify",
+      "returncode": 0
+    },
+    {
+      "name": "yow_comparison_20261208_h2_prc",
+      "returncode": 0
+    },
+    {
+      "name": "yow_comparison_20261208_h2_yow",
+      "returncode": 0
+    },
+    {
+      "name": "yow_archived_checks",
+      "returncode": 0
+    }
+  ],
+  "check_count": 15,
+  "scope": "Fresh integrated package builds; two fresh preparation/hash guards; NG/H2 short hydraulics and algebraic checks for each added comparator; 390 recorded Yow checks. Full convergence/timing campaigns not rerun.",
+  "platform": "darwin",
+  "python": "3.11.10"
+}

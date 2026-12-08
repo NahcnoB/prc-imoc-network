@@ -1,0 +1,2014 @@
+\documentclass[11pt,a4paper]{article}
+\def\RoneClean{1}
+\usepackage[margin=22mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,booktabs,array,longtable,graphicx,microtype,xcolor,placeins,needspace}
+\usepackage{mathptmx}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[colorlinks=true,linkcolor=blue,urlcolor=blue]{hyperref}
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd{\l@section}{1.5em}{2em}{}{\PackageError{supplement}{Cannot widen section TOC labels}{}}
+\renewcommand*\l@subsection{\@dottedtocline{2}{1.5em}{3.5em}}
+\makeatother
+\graphicspath{{Fig/}}
+\setlength{\emergencystretch}{2em}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlength{\LTpre}{0pt}
+\setlength{\LTpost}{0pt}
+\renewcommand{\thesection}{S\arabic{section}}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\numberwithin{equation}{section}
+\ifdefined\RoneClean
+  \newcommand{\change}[1]{#1}
+\else
+  \newcommand{\change}[1]{{\color{blue}#1}}
+\fi
+\newcommand{\revisioncolor}{\ifdefined\RoneClean\else\color{blue}\fi}
+\pdfstringdefDisableCommands{\def\change#1{#1}}
+\title{Technical reference for the public reproduction archive\\\large A network formulation of the pressure-referenced implicit method of characteristics for water, natural gas and hydrogen transients}
+\author{Seong Min Kim, Jiho You, Junhee Han, Jinwook Kim and Bonchan Koo}
+\date{Version 1.1.0 --- 8 December 2026}
+\begin{document}
+\maketitle
+This document retains the mathematical derivations, public numerical inputs and detailed result tables supporting the companion article. Its S1--S11 section identifiers and table/figure numbers follow the detailed technical record; omitted observational material leaves intentional gaps. It is an archive reference, not the journal's concise supplementary PDF. The scope and file map are in \path{REPRODUCTION_SCOPE.md} and \path{FULL_SUPPLEMENT_MAP.csv}. The assigned v1.1.0 DOI is \url{https://doi.org/10.5281/zenodo.24965993}; the record becomes resolvable upon publication; release metadata are recorded in \path{RELEASE_STATUS.json}.
+\tableofcontents
+\clearpage
+\change{
+\section{Ideal-network nodal convergence}
+\label{sup:sec-ideal-proof}
+This section gives the complete proof of the ideal-network theorem in the main article. The graph, pipe lengths and positive pipewise constants $\beta_e,c_e$ are fixed. Every pipe has $N_e\ge1$ equal reaches of length $\Delta x_e=L_e/N_e$; spacings may differ arbitrarily between pipes. One common positive time step is held constant within each run. The solution is jointly $C^4$ on each closed pipe strip $[0,L_e]\times[0,T]$, with bounded mixed derivatives through total order four and compatible initial, exterior and junction data. No spatial derivative across a junction is used. Exterior pressure or flow is prescribed exactly, junctions are ideal, initial nodal data are exact, and the algebraic systems are solved exactly. Friction, variable properties, composition transport and dynamic devices are outside this theorem.
+
+\subsection{Residual estimates under C4 regularity}
+For a reach with endpoints $L,R$, define
+\begin{equation}
+ \delta_x f=\frac{f_R-f_L}{\Delta x},\quad
+ \mu_x f=\frac{f_R+f_L}{2},\quad
+ \delta_t f=\frac{f'-f}{\Delta t},\quad
+ \mu_t f=\frac{f'+f}{2}.
+ \label{sup:eq-differences}
+\end{equation}
+These operators act on nodal samples. The crossed characteristic identities are
+\begin{align}
+ a_e\delta_t\mu_xy+\delta_x\mu_tv+\frac{\Delta t^2}{4}\delta_t\delta_xS&=0,
+ \label{sup:eq-box-cont}\\
+ \delta_t\mu_xv+\beta_e\delta_x\mu_ty+\mu_t\mu_xS&=0,
+ \label{sup:eq-box-mom}
+\end{align}
+where $a_e=\beta_e/c_e^2$. At a space--time midpoint, centered integral-remainder bounds give
+\begin{align}
+ |\delta_t\mu_xf-f_t|
+ &\le \frac{\Delta t^2}{24}\sup|f_{ttt}|+
+          \frac{\Delta x^2}{8}\sup|f_{xxt}|,\label{sup:eq-integral-time}\\
+ |\delta_x\mu_tf-f_x|
+ &\le \frac{\Delta x^2}{24}\sup|f_{xxx}|+
+          \frac{\Delta t^2}{8}\sup|f_{xtt}|.\label{sup:eq-integral-space}
+\end{align}
+For example, $\delta_tf$ is the time average of $f_t$; centered quadrature bounds applied to this average and the endpoint average $\mu_x$ give Eq.~\eqref{sup:eq-integral-time}. These inequalities require only third derivatives. Apply them to the homogeneous PDE with $S=0$, and let $R^n=(\tau_c/a_e,\tau_m)^T$ be the resulting normalized differential residual. With $h=\max_e\Delta x_e$ and $\varepsilon_h=h^2+\Delta t^2$, they imply $\|R^n\|_h\le C\varepsilon_h$ in the weighted norm defined below.
+
+The constant-coefficient residual operator is linear and invariant under time translation. For adjacent available steps,
+\begin{equation}
+ \delta_tR^n[U]
+ =\frac1{\Delta t}\int_0^{\Delta t}
+ R^n[U_t(\cdot,\cdot+s)]\,\mathrm ds.
+ \label{sup:eq-residual-time-difference}
+\end{equation}
+The integration stays within the given time interval. Applying Eqs.~\eqref{sup:eq-integral-time}--\eqref{sup:eq-integral-space} to $U_t$ requires derivatives of $U$ through total order four. The finite total pipe length and fixed property bounds therefore give
+\begin{equation}
+ \sup_n\|R^n\|_h+\sup_n\|\delta_tR^n\|_h\le C\varepsilon_h.
+ \label{sup:eq-c4-residual}
+\end{equation}
+
+A more detailed formal expansion is a separate statement. With a $C^5$ solution and $C^4$ source, the continuity residual has the expansion
+\begin{equation}
+\begin{aligned}
+ \tau_c={}&a_e\left(\frac{\Delta t^2}{24}y_{ttt}
+              +\frac{\Delta x^2}{8}y_{xxt}\right)
+ +\frac{\Delta x^2}{24}v_{xxx}
+ +\frac{\Delta t^2}{8}v_{xtt}
+ +\frac{\Delta t^2}{4}S_{xt}\\
+ &+O\bigl((\Delta x^2+\Delta t^2)^2\bigr).
+\end{aligned}
+\label{sup:eq-cell-truncation}
+\end{equation}
+The fourth-order remainder in this expansion uses stronger regularity than Eq.~\eqref{sup:eq-c4-residual}. The convergence proof uses the latter bounds with $S=0$, not this higher-order remainder.
+
+\subsection{Energy, spatial gradient and nodal maximum norm}
+For $U=(y,v)^T$ define reach operators
+\begin{equation}
+ \mathcal AU=(\mu_xy,\mu_xv)^T,
+ \qquad
+ \mathcal DU=(a_e^{-1}\delta_xv,\beta_e\delta_xy)^T
+ \label{sup:eq-ideal-operators}
+\end{equation}
+and
+\begin{equation}
+ \langle Z,W\rangle_h=\sum_{e,j}\Delta x_e
+ (a_e Z_1W_1+\beta_e^{-1}Z_2W_2).
+ \label{sup:eq-network-weighted-product}
+\end{equation}
+The exact discrete product rule gives
+\begin{equation}
+ \langle\mathcal AU,\mathcal DU\rangle_h
+ =\sum_e[yv]_0^{L_e}
+ =-\sum_{\text{junctions }s} y_s\sum_{e\sim s}r_{es}=0
+ \label{sup:eq-network-junction-cancellation}
+\end{equation}
+for homogeneous nodal errors. The last equality uses common junction pressure and zero summed outward flow. Exterior terms vanish because either pressure or flow error is zero. Set $\mathcal L_\pm=\mathcal A\pm(\Delta t/2)\mathcal D$. Then
+\begin{equation}
+\begin{aligned}
+ \|\mathcal L_\pm U\|_h^2
+ &=\|\mathcal AU\|_h^2+\frac{\Delta t^2}{4}\|\mathcal DU\|_h^2=:\|U\|_P^2\\
+ &=\sum_{e,j}\Delta x_e\left\{
+ a_e\left[(\mu_xy)^2+\frac{\alpha_e^2}{4}(y_R-y_L)^2\right]
+ +\frac1{\beta_e}\left[(\mu_xv)^2+
+ \frac{\alpha_e^2}{4}(v_R-v_L)^2\right]\right\},
+\end{aligned}
+\label{sup:eq-network-nodal-energy}
+\end{equation}
+where $\alpha_e=c_e\Delta t/\Delta x_e>0$. This is a norm: the averages and differences together determine both endpoint values on every reach. The linear pressure solvability established in the main text supplies a well-defined update.
+
+Let $e^n$ denote numerical values minus exact nodal samples. Subtraction of the sampled equations gives
+\begin{equation}
+ \mathcal L_+e^{n+1}=\mathcal L_-e^n-\Delta tR^n,
+ \qquad
+ \|e^{n+1}\|_P\le\|e^n\|_P+\Delta t\|R^n\|_h.
+ \label{sup:eq-network-error-energy}
+\end{equation}
+Exact initialization and Eq.~\eqref{sup:eq-c4-residual} yield $\|e^n\|_P\le CT\varepsilon_h$. To obtain a maximum-norm estimate without a mesh inverse inequality, set $q^n=(e^{n+1}-e^n)/\Delta t$. Constant step size and exact initialization give
+\begin{equation}
+ \mathcal L_+q^0=-R^0,
+ \qquad
+ \mathcal L_+q^{n+1}=\mathcal L_-q^n-\Delta t\delta_tR^n.
+ \label{sup:eq-time-error-equation}
+\end{equation}
+Every $q^n$ satisfies homogeneous boundary/junction constraints. Applying the same norm identity gives $\|q^n\|_P\le C_T\varepsilon_h$. The midpoint error equation yields
+\begin{equation}
+ \mathcal De^{n+1}=-\mathcal Aq^n-R^n+\frac{\Delta t}{2}\mathcal Dq^n,
+ \qquad
+ \|\mathcal De^{n+1}\|_h\le\|R^n\|_h+2\|q^n\|_P\le C_T\varepsilon_h.
+ \label{sup:eq-network-nodal-gradient}
+\end{equation}
+This is an unscaled spatial-gradient estimate; $\Delta t\|\mathcal Dq^n\|_h/2$ is already controlled by the $P$ norm.
+
+Let $\mathcal I_he$ be the pipewise linear interpolant of the nodal error, with component weights $(a_e,\beta_e^{-1})$ in $L^2_w$. Exact integration on each reach gives
+\begin{equation}
+\begin{aligned}
+ \|\mathcal I_he\|_{L^2_w}^2
+ =\sum_{e,j}\Delta x_e\biggl[
+ &a_e(\mu_xe_y)^2+\beta_e^{-1}(\mu_xe_v)^2\\
+ &+\frac{\Delta x_e^2}{12}
+ \{a_e(\delta_xe_y)^2+\beta_e^{-1}(\delta_xe_v)^2\}\biggr].
+\end{aligned}
+\label{sup:eq-interpolant-exact}
+\end{equation}
+Consequently, with $c_{\min}=\min_e c_e>0$,
+\begin{align}
+ \|\mathcal I_he\|_{L^2_w}^2
+ &\le\|\mathcal Ae\|_h^2+
+ \frac{h^2}{12c_{\min}^2}\|\mathcal De\|_h^2,
+ \label{sup:eq-network-interpolant-bound}\\
+ \|\partial_x\mathcal I_he\|_{L^2_w}^2
+ &\le c_{\min}^{-2}\|\mathcal De\|_h^2.
+ \label{sup:eq-interpolant-gradient}
+\end{align}
+Thus $\|\mathcal I_he^n\|_{H^1_w}\le C_T\varepsilon_h$. On each fixed pipe interval, $\|f\|_\infty\le L_e^{-1/2}\|f\|_{L^2}+\sqrt{L_e}\|f_x\|_{L^2}$. The fixed positive weights and finite graph therefore give
+\begin{equation}
+ \max_{n\Delta t\le T}\max_{e,j}
+ (|e_{y,ej}^n|+|e_{v,ej}^n|)\le C_T(h^2+\Delta t^2),
+ \label{sup:eq-network-order-bound}
+\end{equation}
+including pipe endpoints. The proof needs neither a CFL restriction nor a bound on spacing ratios between pipes. It applies as $h,\Delta t\to0$ and does not assert small error at a fixed large time step. Exact Schur elimination leaves the discrete solution unchanged. For approximate initialization, the same proof begins with $\mathcal L_+q^0=-\mathcal De^0-R^0$; compatible errors satisfying both $\|e^0\|_P=O(\varepsilon_h)$ and $\|\mathcal De^0\|_h=O(\varepsilon_h)$ suffice.
+
+For comparison, uniform equivalence between the $P$ norm and the trapezoidal nodal $L^2$ norm \emph{does} require a compact CFL interval. If $0<\alpha_0\le\alpha_e\le\alpha_1<\infty$, the identity $(u_L^2+u_R^2)/2=(\mu_xu)^2+(u_R-u_L)^2/4$ gives
+\begin{equation}
+ \min(1,\alpha_0^2)\|U\|_{\mathrm{trap}}^2
+ \le\|U\|_P^2
+ \le\max(1,\alpha_1^2)\|U\|_{\mathrm{trap}}^2.
+ \label{sup:eq-fixed-cfl-equivalence}
+\end{equation}
+The preceding $H^1$ argument does not invoke this equivalence.
+
+\section{A restricted real-gas hydraulic-stage estimate}
+\label{sup:sec-pc-stage}
+This result provides sufficient conditions for the stage estimate used in the main article's PC-PRC consistency argument. It concerns a single hydraulic stage with its shared reach coefficient $\chi_c$ frozen, the same old nodal state in both compared equations, and homogeneous new-time pressure/flow and ideal-junction error conditions. All quantities use fixed nondimensionalization.
+
+\subsection{Assumptions and pressure inversion}
+For each reach $c$, write $c_c=\chi_c^{-1/2}$, $Y_c=\beta\sqrt{\chi_c}$ and $\alpha_c=c_c\Delta t/\Delta x_c$, with $\beta=A$ for gas. Assume uniform bounds
+\begin{equation}
+ 0<\beta_{\min}\le\beta\le\beta_{\max},\quad
+ 0<\chi_{\min}\le\chi_c\le\chi_{\max},\quad
+ 0<\alpha_{\min}\le\alpha_c\le\alpha_{\max}<\infty.
+ \label{sup:eq-stage-coefficient-bounds}
+\end{equation}
+Sources are local in nodal pressure and signed flow. For $G(v,p)=v+\Delta tS(v,p)/2$, assume the relevant branch exists in a neighbourhood where
+\begin{equation}
+ 0<g_0\le G_v\le g_1,\qquad |S_p|\le L_p.
+ \label{sup:eq-stage-source-bounds}
+\end{equation}
+Every free pressure node is incident to a pipe. These bounds may be mean-value derivatives between two states in that neighbourhood. The characteristic coefficients obey
+\begin{equation}
+ k_c-|\ell_c|=Y_c\min(\alpha_c,\alpha_c^{-1})\ge d_0,
+ \qquad
+ d_0=\beta_{\min}\sqrt{\chi_{\min}}
+       \min(\alpha_{\min},\alpha_{\max}^{-1})>0.
+ \label{sup:eq-stage-margin}
+\end{equation}
+Take $\Delta t$ sufficiently small that $\Delta tL_p/2\le d_0/2$. This condition is vacuous when $L_p=0$. The coefficient bounds also bound $k_c$ and $\ell_c$ uniformly. CFL here is computed from each stage's actual frozen property.
+
+Let $r_c,r_m$ be the differential residuals in the continuity and momentum box equations, respectively. Equivalent fixed positive normalizations change only constants. Recombination into the two crossed characteristics gives
+\begin{equation}
+ f_+=\Delta t r_m+\Delta x r_c,\quad
+ f_-=\Delta t r_m-\Delta x r_c,\quad
+ F=\max_{c,\,\sigma\in\{+,-\}}|f_{\sigma,c}|\le C_f\Delta t\|r\|_\infty.
+ \label{sup:eq-stage-residual-scaling}
+\end{equation}
+The last inequality uses $\Delta x/\Delta t=c_c/\alpha_c\le c_{\max}/\alpha_{\min}$. In particular, a junction Newton residual alone is not the differential residual $r$ in this estimate.
+
+At an ordinary interior node, subtraction cancels the identical new-time $G$ in the two incident relations. The pressure row has diagonal $k_L+k_R$, neighbouring coefficients $-\ell_L,-\ell_R$, forcing bounded by $2F$, and diagonal-dominance margin at least $2d_0$. At a physical junction, the outward pipe-end relation gives
+\begin{equation}
+ \delta v_e=\change{\mathsf{D}_e}[(k_e-G_{p,e})\delta p_s
+                    -\ell_e\delta p_{\mathrm{adj}}+f_e],
+ \qquad \change{\mathsf{D}_e}=1/G_{v,e}>0.
+ \label{sup:eq-stage-junction-row}
+\end{equation}
+Summing the flows produces a pressure row whose diagonal-dominance margin is at least $(d_0/2)\sum_e\change{\mathsf{D}_e}$ and whose forcing is bounded by $F\sum_e\change{\mathsf{D}_e}$. A prescribed-flow exterior end has the same single-connection row. Eliminating zero prescribed-pressure errors can only increase these margins. Repeated columns from parallel connections are covered by the triangle inequality.
+
+Choose a pressure component of largest absolute value and apply its row inequality. Interior and boundary/junction rows both satisfy
+\begin{equation}
+ \|\delta p\|_\infty\le\frac{2F}{d_0}
+                         \le C_p\Delta t\|r\|_\infty.
+ \label{sup:eq-stage-pressure-bound}
+\end{equation}
+No sign condition on $\ell$ was used. This argument applies to the full pressure equations; exact Schur condensation has the same solution, without requiring a new diagonal-dominance claim for the condensed matrix. One characteristic relation and Eq.~\eqref{sup:eq-stage-source-bounds} then give
+\begin{equation}
+ |\delta v|\le g_0^{-1}
+ [F+(2k_{\max}+|G_p|)\|\delta p\|_\infty]
+ \le C_v\Delta t\|r\|_\infty.
+ \label{sup:eq-stage-flow-bound}
+\end{equation}
+Together these prove $\|\delta U\|_\infty\le C\Delta t\|r\|_\infty$, uniformly over the stated refinement family. The finite-difference interpretation requires all mean-value segments to remain in the assumed neighbourhood; alternatively the statement applies to the linearized stage. It does not assert global branch existence or cover arbitrary compressor, control or nonlocal-source constraints.
+
+\subsection{Consequence for one PC-PRC step}
+Assume bounded mixed space--time derivatives of $p,M$ through order three and of $\chi(p)$ and $S(p,M)$ along the exact solution through order two, locally Lipschitz $\chi$ in the stage neighbourhood, compatible source/boundary data, and both hydraulic stages satisfying the preceding hypotheses. Start from exact old nodal values. If $\chi_m=\chi(x_c,t_{n+1/2})$, the old endpoint average satisfies
+\begin{equation}
+ \chi_c^{(0)}=\chi_m-\tfrac{\Delta t}{2}\partial_t\chi_m
+                  +O(\Delta x_c^2+\Delta t^2).
+ \label{sup:eq-predictor-chi}
+\end{equation}
+The predictor differential residual is $O(\Delta t+h^2)$, hence its nodal error is $O(\Delta t^2+\Delta t h^2)$. Local Lipschitz continuity of $\chi$ transfers the predicted pressure error to the property. The exact four-corner space--time average differs from the midpoint by $O(\Delta x_c^2+\Delta t^2)$, so
+\begin{equation}
+ \chi_c^{\mathrm{PC}}=\chi_m+O(\Delta x_c^2+\Delta t^2).
+ \label{sup:eq-pc-midpoint}
+\end{equation}
+The corrector differential residual is therefore $O(h^2+\Delta t^2)$, and its nodal one-step defect is $O(\Delta t(h^2+\Delta t^2))$ for both pressure and mass flow. This conclusion concerns one complete step from exact old data. Repeated steps also propagate errors through the predictor-dependent coefficients; a global theorem needs a refinement-uniform estimate for that complete update, such as a $1+C\Delta t$ error-propagation factor in an appropriate norm. A bounded stage inverse alone is insufficient. The smooth-EOS hypothesis is also stronger than the regularity guaranteed by a generic piecewise-cubic interpolation table.
+
+\subsection{Frozen-property energy and boundary work}
+\label{sup:sec-frozen-energy}
+Consider pressure and mass-flow perturbations $U=(P,Q)^T$ within one source-free hydraulic stage. In each reach, the same positive $\chi_c$ appears in both characteristic relations and is held fixed for the whole stage; it may vary between reaches. Write the stage equations, allowing explicit forcing or differential residuals, as
+\begin{equation}
+ A\chi_c\delta_t\mu_xP+\delta_x\mu_tQ=G,
+ \qquad
+ \delta_t\mu_xQ+A\delta_x\mu_tP=F.
+ \label{sup:eq-frozen-stage}
+\end{equation}
+Define
+\begin{equation}
+ \mathcal AU=(\mu_xP,\mu_xQ)^T,\quad
+ \mathcal DU=((A\chi_c)^{-1}\delta_xQ,A\delta_xP)^T,\quad
+ R=(G/(A\chi_c),F)^T,
+ \label{sup:eq-frozen-operators}
+\end{equation}
+with inner product $\langle Z,W\rangle_h=\sum_c\Delta x_c[A\chi_cZ_1W_1+A^{-1}Z_2W_2]$. Then $\mathcal L_+U'=\mathcal L_-U+\Delta tR$, where $\mathcal L_\pm=\mathcal A\pm\Delta t\mathcal D/2$. The product rule yields
+\begin{equation}
+ \langle\mathcal AU,\mathcal DU\rangle_h=B(P,Q),
+ \qquad B(P,Q)=\sum_e[PQ]_0^{L_e}.
+ \label{sup:eq-boundary-work}
+\end{equation}
+Set $E_A(U)=\|\mathcal AU\|_h^2/2$ and $\|U\|_P^2=\|\mathcal AU\|_h^2+\Delta t^2\|\mathcal DU\|_h^2/4$. For $R=0$, three exact identities follow:
+\begin{align}
+ E_A(U')-E_A(U)&=-\Delta t B(\mu_tP,\mu_tQ),
+ \label{sup:eq-average-energy}\\
+ \|U'\|_P^2-\|U\|_P^2
+ &=-\Delta t[B(P',Q')+B(P,Q)],
+ \label{sup:eq-frozen-p-energy}\\
+ \tfrac{\Delta t}{2}(\|\mathcal DU'\|_h^2-\|\mathcal DU\|_h^2)
+ &=-B(P'-P,Q'-Q).
+ \label{sup:eq-frozen-gradient-energy}
+\end{align}
+The first follows by pairing $\mathcal A\delta_tU+\mathcal D\mu_tU=0$ with $\mathcal A\mu_tU$. Expanding $\|\mathcal L_+U'\|_h^2=\|\mathcal L_-U\|_h^2$ gives the second. Pairing $\mathcal A(U'-U)+\Delta t\mathcal D\mu_tU=0$ with $\mathcal D(U'-U)$ gives the third. The second is twice the first plus $\Delta t/2$ times the third.
+
+A separate algebra check assembled the two characteristic relations directly for 40 source-free stages with 3--9 reaches, positive randomly sampled area, spacing, time step and reachwise $\chi_c$, random old nodal fields and new pressure boundaries (random seed 120710). The maximum normalized residuals of Eqs.~\eqref{sup:eq-average-energy}--\eqref{sup:eq-frozen-gradient-energy} were $6.59\times10^{-16}$, $1.27\times10^{-15}$ and $7.16\times10^{-15}$, respectively. These finite checks corroborate the identities; the stability result follows from the energy argument, not the samples.
+
+At an ideal junction, common pressure and zero summed outward mass-flow perturbations cancel $B$. Exactly prescribed pressure or flow likewise cancels exterior error work. Under these homogeneous conditions at both time levels, the frozen-stage $P$ norm is preserved, without a CFL or cross-pipe spacing-ratio restriction. This is a quadratic perturbation energy for frozen coefficients, not the nonlinear EOS-based physical inventory.
+
+For $R\ne0$, Eq.~\eqref{sup:eq-average-energy} contains the additional term
+\begin{equation}
+ \Delta t\langle\mathcal A\mu_tU,R\rangle_h
+ =\Delta t\sum_c\Delta x_c
+ [ (\mu_t\mu_xP)G+A^{-1}(\mu_t\mu_xQ)F].
+ \label{sup:eq-source-work}
+\end{equation}
+Source differences and consistency defects therefore cannot be omitted from an energy argument. Updating $\chi_c$ between stages changes the norm; the fixed-stage identity does not prove stability of repeated nonlinear PC-PRC updates.
+
+For pressure-dependent friction, even the pointwise linearized flow-energy contribution has an indefinite cross term. If $\delta S=S_QQ+S_pP$, it is
+\begin{equation}
+ -Q\delta S/A=-(S_QQ^2+S_pPQ)/A.
+ \label{sup:eq-source-cross-term}
+\end{equation}
+For the nondimensional Darcy source $S(m,p)=m|m|/p$ at $m=p=1$, $(S_m,S_p)=(2,-1)$. Taking $(P,Q)=(3\varepsilon,\varepsilon)$ gives $Q\delta S=-\varepsilon^2$ although $S_m>0$. Thus a nonnegative flow derivative alone does not establish dissipation in this norm. The bounded-source stage estimate in Section~\ref{sup:sec-pc-stage} uses a different argument and does not assume this dissipation.
+}
+
+\FloatBarrier
+\ifdefined\RoneClean\else\color{blue}\fi
+
+\section{Pipewise physical mass balance}
+We use $G=\epsilon_G$ and $P=\epsilon_P$ for the main article's global and worst-pipe relative mass residuals.\label{sm:mass}
+\subsection{Definition and aggregation}
+For an oriented pipe $e$, with positive mass flow from its left to right end, the computed physical inventory is
+\begin{equation}
+ m_e^n=A_e\Delta x_e\sum_{j=0}^{N_e}\omega_j\rho(p_{ej}^n),
+ \qquad \omega_0=\omega_{N_e}=\tfrac12,\quad \omega_j=1\ (0<j<N_e).
+ \label{eq:sm-inventory}
+\end{equation}
+The interval between adjacent grid points is used for quadrature; pressure and mass flow remain point values. The step and cumulative pipe residuals are
+\begin{align}
+ r_e^n&=m_e^{n+1}-m_e^n-\frac{\Delta t_n}{2}
+       (M_{eL}^{n+1}+M_{eL}^n-M_{eR}^{n+1}-M_{eR}^n),\\
+ R_e^k&=\sum_{n=0}^{k-1}r_e^n.\label{eq:sm-mass-balance}
+\end{align}
+Each step uses its actual duration, including shortened final steps. The principal normalized quantities are
+\begin{equation}
+ G=\max_k\frac{|\sum_eR_e^k|}{\sum_e m_e^0},\qquad
+ P=\max_{e,k}\frac{|R_e^k|}{m_e^0},\qquad
+ A_R=\max_k\sum_e|R_e^k|.
+ \label{eq:sm-mass-metrics}
+\end{equation}
+Tables report $100G$ and $100P$ as percentages. The triangle inequality gives $G\le P$, but a small global residual does not bound each pipe residual by the same percentage. A residual measures the balance between computed EOS inventory and integrated boundary flux, not error against an independently known inventory history. The auxiliary normalization by inventory excursion uses $\max_k m_e^k-\min_k m_e^k$. Throughput, where recorded, is $\frac12\int(|M_{eL}|+|M_{eR}|)\,dt$; it is not used as the sole acceptance criterion.
+
+For fixed-composition real-gas tests, density is evaluated by a monotone cubic Hermite interpolant of the HEOS table, and $\chi=d\rho/dp$ is the derivative of that same interpolant. The temperature is 283.15 K. The NG mole fractions are methane 0.9307, nitrogen 0.0020, ethane 0.0449, propane 0.0153, isobutane 0.0033, n-butane 0.0036 and isopentane 0.0002; the hydrogen tests use pure H$_2$. The synthetic-network EOS tables have 1901 pressure samples over 0.5--10 MPa. EOS tables, interpolation coefficients and the initial states are retained in the reproducibility files.
+
+\subsection{Synthetic real-gas network refinement}
+The star contains three pipes and one free junction; the loop contains six pipes and four free junctions. Pipe dimensions and connectivity are listed in Table~\ref{tab:sm-real-network-input}. Initially $p=p_0=5$ MPa and $M=0$. At B0,
+\begin{equation}
+ p_B(\tau)=p_0+(1\,\mathrm{MPa})\sin^6(\pi\tau/2),\quad 0\le\tau\le2,
+ \qquad p_B(\tau)=p_0\quad(\tau>2),
+ \label{eq:sm-pulse}
+\end{equation}
+where $\tau=c_0t/(1000\,\mathrm m)$ and $c_0=\chi(p_0)^{-1/2}$. All other pressure boundaries hold $p_0$; ideal junctions have zero withdrawal. The end time is $\tau=8$, gravity is absent and pipe efficiency is one. Each refinement uses $\Delta x=100/m$ m and $\Delta t=\alpha_0\Delta x/c_0$. The nominal CFL values are $\alpha_0=1,2$ and $m=4,8,16$. The 48 PC-PRC conditions comprise both fluids, both topologies, Darcy $f=0,0.01$, both CFL values and all three grids. They use exactly two property stages per step.
+
+\setcounter{table}{0}
+\begin{table}[htbp]\centering\small
+\caption{Real-gas network geometry. B denotes a prescribed-pressure boundary and J an ideal junction.}
+\label{tab:sm-real-network-input}
+\begin{tabular}{@{}llllrr@{}}\toprule
+Network & Pipe & Start & End & $L$ (m) & $D$ (m)\\\midrule
+Star & P0 & B0 & J1 & 1000 & 0.5\\
+Star & P1 & J1 & B2 & 800 & 0.4\\
+Star & P2 & J1 & B3 & 1200 & 0.6\\
+Loop & P0 & B0 & J1 & 1000 & 0.5\\
+Loop & P1 & J1 & J2 & 800 & 0.4\\
+Loop & P2 & J2 & J3 & 1400 & 0.4\\
+Loop & P3 & J1 & J4 & 1200 & 0.5\\
+Loop & P4 & J4 & J3 & 600 & 0.5\\
+Loop & P5 & J3 & B5 & 1000 & 0.6\\
+\bottomrule\end{tabular}
+\end{table}
+
+\setcounter{table}{1}
+\begin{table}[htbp]\centering\small
+\caption{All 48 PC-PRC mass-balance tests. Each grid column gives the global/pipewise residuals in units of $10^{-4}\%$ of initial inventory.}
+\label{tab:sm-mass48}
+\begin{tabular}{@{}llrrrrr@{}}\toprule
+Fluid & Network & $f$ & $\alpha_0$ & $m=4$ & $m=8$ & $m=16$\\\midrule
+NG & Star & 0 & 1 & 2.015 / 7.269 & 0.505 / 1.82 & 0.1263 / 0.4556\\
+NG & Star & 0 & 2 & 2.562 / 8.82 & 0.6524 / 2.263 & 0.1639 / 0.5695\\
+NG & Star & 0.01 & 1 & 15.45 / 50.05 & 3.862 / 12.51 & 0.9658 / 3.129\\
+NG & Star & 0.01 & 2 & 60.27 / 195.3 & 15.06 / 48.8 & 3.765 / 12.2\\
+NG & Loop & 0 & 1 & 1.208 / 4.083 & 0.3034 / 1.024 & 0.07597 / 0.2562\\
+NG & Loop & 0 & 2 & 1.848 / 5.041 & 0.4704 / 1.275 & 0.1181 / 0.3188\\
+NG & Loop & 0.01 & 1 & 8.862 / 50.05 & 2.215 / 12.51 & 0.5541 / 3.129\\
+NG & Loop & 0.01 & 2 & 34.58 / 195.3 & 8.64 / 48.8 & 2.16 / 12.2\\
+H$_2$ & Star & 0 & 1 & 0.3365 / 1.202 & 0.08419 / 0.301 & 0.02105 / 0.07526\\
+H$_2$ & Star & 0 & 2 & 0.3064 / 1.115 & 0.07733 / 0.2783 & 0.01938 / 0.06979\\
+H$_2$ & Star & 0.01 & 1 & 11.15 / 36.12 & 2.792 / 9.046 & 0.698 / 2.261\\
+H$_2$ & Star & 0.01 & 2 & 44.92 / 145.6 & 11.23 / 36.38 & 2.811 / 9.108\\
+H$_2$ & Loop & 0 & 1 & 0.1822 / 0.6868 & 0.04575 / 0.172 & 0.01144 / 0.043\\
+H$_2$ & Loop & 0 & 2 & 0.1816 / 0.7182 & 0.04627 / 0.1804 & 0.01163 / 0.04518\\
+H$_2$ & Loop & 0.01 & 1 & 6.396 / 36.12 & 1.602 / 9.046 & 0.4004 / 2.261\\
+H$_2$ & Loop & 0.01 & 2 & 25.77 / 145.6 & 6.441 / 36.38 & 1.613 / 9.108\\
+\bottomrule\end{tabular}
+\end{table}
+
+For these 48 conditions, the maximum pipe residual is below 0.0196\% of its initial inventory, and below 0.00122\% on the finest grid. From $m=8$ to 16, the reduction orders are 1.992--2.000 for the maximum global cumulative residual, 1.993--2.000 for $A_R$, 1.965--2.019 for the maximum interval residual divided by $A_e\Delta x_e\Delta t_n$, and 1.990--2.038 for the final sum of absolute interval cumulative residuals. These are reduction rates of balance diagnostics, not pressure or flow convergence orders.
+
+The final NG star residuals for $f=0.01$, $\alpha_0=1$, $m=16$ are approximately $+3.21\times10^{-4}$, $-2.84\times10^{-4}$ and $-2.54\times10^{-5}$ kg in P0, P1 and P2. Their signed sum is $1.19\times10^{-5}$ kg, compared with $6.30\times10^{-4}$ kg for the sum of magnitudes. Thus approximately 98.1\% cancellation occurs in the final signed sum. Both the time maximum and pipewise quantities are consequently reported.
+
+Twelve original-PRC loop runs use the same NG/H$_2$, $f=0.01$, CFL and grid conditions as the corresponding twelve PC-PRC runs (Table~\ref{tab:sm-original-pc-mass}). Original PRC uses EOS derivatives at the previous time level; PC-PRC averages them over the reach endpoints and two time levels. The physical-inventory diagnostic is identical for the two methods.
+
+\setcounter{table}{2}
+\begin{table}[htbp]\centering\small
+\caption{\change{Matched original PRC and PC-PRC loop results, $f=0.01$. Headers PRC/PC denote original PRC/PC-PRC; G and P are percentages of initial inventory.}}
+\label{tab:sm-original-pc-mass}
+\begin{tabular}{@{}lrrrrrr@{}}\toprule
+Fluid & $\alpha_0$ & $m$ & PRC G & PRC P & PC G & PC P\\\midrule
+NG & 1 & 4 & 0.01103 & 0.033 & 0.0008862 & 0.005005\\
+NG & 1 & 8 & 0.005534 & 0.01656 & 0.0002215 & 0.001251\\
+NG & 1 & 16 & 0.002769 & 0.008286 & $5.541\times10^{-5}$ & 0.0003129\\
+NG & 2 & 4 & 0.02202 & 0.06537 & 0.003458 & 0.01953\\
+NG & 2 & 8 & 0.01108 & 0.03304 & 0.000864 & 0.00488\\
+NG & 2 & 16 & 0.005542 & 0.01656 & 0.000216 & 0.00122\\
+H$_2$ & 1 & 4 & 0.002393 & 0.007963 & 0.0006396 & 0.003612\\
+H$_2$ & 1 & 8 & 0.001201 & 0.003472 & 0.0001602 & 0.0009046\\
+H$_2$ & 1 & 16 & 0.0006013 & 0.001737 & $4.004\times10^{-5}$ & 0.0002261\\
+H$_2$ & 2 & 4 & 0.004737 & 0.0202 & 0.002577 & 0.01456\\
+H$_2$ & 2 & 8 & 0.002397 & 0.007956 & 0.0006441 & 0.003638\\
+H$_2$ & 2 & 16 & 0.001202 & 0.003473 & 0.0001613 & 0.0009108\\
+\bottomrule\end{tabular}
+\end{table}
+
+The final refinement order of $A_R$ is 0.996--1.000 for original PRC and 1.997--2.000 for PC-PRC. In the NG loop at $\alpha_0=2$, $m=16$, the original-PRC final global residual is $+2.59848$ kg: the crossed-source, nonlinear-density and unequal-coefficient contributions are respectively $+0.0004165$, $+2.59866$ and $-0.0005963$ kg. The corresponding hydrogen total is $-0.0553606$ kg, dominated by a $-0.0554013$-kg density contribution. The old-time density linearization therefore dominates these fast-wave tests. PC-PRC reduces that contribution but does not impose exact physical-mass conservation. At $\alpha_0=2$, $m=16$, the worst pipe residual normalized by its own inventory excursion is 0.129/0.00953\% for NG original/PC-PRC and 0.0311/0.00815\% for hydrogen.
+
+Summing interval residuals independently agrees with the existing global diagnostic to less than $2.50\times10^{-12}$ kg per step in the 48-run \change{PC-PRC} set and $1.69\times10^{-12}$ kg in the original-PRC set. An independent density-interpolation and endpoint-flux calculation for selected finest cases agrees within $9.54\times10^{-14}$ kg per pipe. These checks verify evaluation of the discrete balance; they do not turn a nonzero physical residual into a conservation identity.
+
+\subsection{Field-network conditions (external records)}
+The observational field inputs and field-derived trajectories are outside this public archive. See the article and its concise supplement for the reported findings; supporting field records are available from the corresponding author upon reasonable request. This archive does not independently reproduce the field comparison.
+
+\subsection{Public ideal-gas network}
+The public benchmark has eight nodes, five pipes and three zero-volume compressor connections. The cost mesh has 48 reaches with 5-km spacing and a duration of 86,400 s. The ideal EOS is $\rho=p/b^2$ with $b=c_T$ for each fluid. Pressure errors use nodes 2--5 at 1441 one-minute output times and are normalized by the RMS reference-pressure change: $D_p=641{,}348.1350763164$ Pa for NG and $766{,}186.468151456$ Pa for H$_2$. The pressure criteria are RMS$/D_p\le0.5\%$ and maximum$/D_p\le2\%$. Compressor-imposed pressure ratios do not supply independent validation observations.
+
+Table~\ref{tab:sm-public-sensitivity} includes the original choices and the additional fixed-grid time-step scan. The original global criterion $G\le0.1\%$ is distinguished from the added $P\le0.1\%$ criterion. The final time step is shortened where needed to end at the specified final time. Summed pipe and global balances agree after accounting for junction residuals to within $3.25\times10^{-12}$ kg per step in the four original selections. The six configurations repeated for timing are specified in Section~\ref{sm:timing}; the additional pipewise mass-balance calculation is excluded from the timing runs.
+
+\setcounter{table}{4}
+\begin{table}[htbp]\centering\small
+\caption{Public-network sensitivity on the fixed 5-km mesh. All listed settings pass the pressure criteria; the final column applies the additional pipewise criterion.}
+\label{tab:sm-public-sensitivity}
+\begin{tabular}{@{}llrrrrrl@{}}\toprule
+Fluid & Method & $\Delta t$ (s) & RMS/$D_p$ (\%) & Max/$D_p$ (\%) & G (\%) & P (\%) & Pass\\\midrule
+NG & MOC & 13.452779 & 0.2175 & 0.6404 & 0.01874 & 0.05404 & Yes\\
+NG & Original PRC & 15 & 0.2186 & 0.6592 & 0.02331 & 0.06719 & Yes\\
+NG & Original PRC & 17.5 & 0.2208 & 0.6943 & 0.03172 & 0.09140 & Yes\\
+NG & Original PRC & 18 & 0.2215 & 0.7020 & 0.03356 & 0.09669 & Yes\\
+NG & Original PRC & 20 & 0.2248 & 0.7396 & 0.04144 & 0.11931 & No\\
+NG & Original PRC & 30 & 0.2635 & 1.0466 & 0.09328 & 0.26749 & No\\
+H$_2$ & MOC & 4.5821513 & 0.2566 & 1.0590 & 0.02192 & 0.05792 & Yes\\
+H$_2$ & Original PRC & 5.5 & 0.2584 & 1.0767 & 0.03159 & 0.08346 & Yes\\
+H$_2$ & Original PRC & 6 & 0.2597 & 1.0887 & 0.03760 & 0.09932 & Yes\\
+H$_2$ & Original PRC & 6.25 & 0.2604 & 1.0953 & 0.04080 & 0.10777 & No\\
+H$_2$ & Original PRC & 6.5 & 0.2611 & 1.1021 & 0.04413 & 0.11657 & No\\
+H$_2$ & Original PRC & 9.5 & 0.2759 & 1.2078 & 0.09429 & 0.24905 & No\\
+H$_2$ & Original PRC & 9.75 & 0.2778 & 1.2186 & 0.09930 & 0.26234 & No\\
+H$_2$ & Original PRC & 9.9 & 0.2789 & 1.2251 & 0.10239 & 0.27048 & No\\
+\bottomrule\end{tabular}
+\end{table}
+
+\FloatBarrier
+\section{Frictional convergence and diagnostic controls}\label{sm:friction}
+\subsection{Network refinement and norm definitions}
+For a field $u=p$ or $M$, the common-grid, space--time norm used for the star and loop is
+\begin{align}
+ \|v\|_{2,\mathcal T}&=\left[
+ \frac{\sum_{t\in\mathcal T}\sum_e\Delta x_e\sum_{j=0}^{N_e}\omega_j|v_{ej}(t)|^2}
+ {|\mathcal T|\sum_e L_e}\right]^{1/2},\\
+ \|v\|_{\infty,\mathcal T}&=\max_{t\in\mathcal T,e,j}|v_{ej}(t)|.
+ \label{eq:sm-network-errors}
+\end{align}
+For the network tests, $\mathcal T$ corresponds to $\tau=2,4,6,8$. At each fixed nominal CFL, $m$ doubles and both $\Delta x$ and $\Delta t$ halve. A self-convergence order is
+\begin{equation}
+ r_u=\log_2\!\left(\frac{D_m(u)}{D_{2m}(u)}\right),\qquad
+ D_m(u)=\|u_m-u_{2m}\|,
+ \label{eq:sm-self-order}
+\end{equation}
+where comparison uses shared grid points and times without spatial interpolation. Independent-reference orders instead use $\log_2(E_m/E_{2m})$, where $E_m=\|u_m-u_{\rm ref}\|$. Neither quantity is a local truncation error. Table~\ref{tab:pc-network-orders} preserves the full star/loop self-refinement results; they remain empirical properties of the stated conditions rather than a nonlinear network convergence theorem.
+
+\setcounter{table}{5}
+\begin{table}[htbp]\centering\small
+\caption{PC-PRC self-orders on shared three-grid $m$ sequences; entries pair $f=0/0.01$. Norms follow Eq.~\eqref{eq:sm-network-errors}.}
+\label{tab:pc-network-orders}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llrrcccc@{}}\toprule
+&&&&\multicolumn{2}{c}{Pressure}&\multicolumn{2}{c}{Mass flow}\\
+Fluid&Network&$\alpha_0$&$m$ sequence&RMS&Maximum&RMS&Maximum\\\midrule
+NG&Star&0.5&16/32/64&2.00 / 1.90&2.00 / 1.51&2.00 / 1.93&2.00 / 2.29\\
+NG&Star&1&16/32/64&2.00 / 2.00&2.00 / 2.00&2.00 / 2.00&2.00 / 2.00\\
+NG&Star&2&32/64/128&2.00 / 1.92&2.00 / 1.56&2.00 / 1.93&2.00 / 1.60\\
+NG&Star&4&32/64/128&2.00 / 1.91&2.00 / 1.86&2.00 / 1.97&1.99 / 1.97\\
+\addlinespace[2pt]
+NG&Loop&0.5&16/32/64&2.00 / 1.90&2.01 / 1.84&2.00 / 1.90&1.98 / 1.82\\
+NG&Loop&1&16/32/64&2.00 / 2.00&2.00 / 2.00&2.00 / 2.00&2.00 / 1.96\\
+NG&Loop&2&32/64/128&2.00 / 1.97&1.98 / 1.71&2.00 / 1.98&2.02 / 1.75\\
+NG&Loop&4&32/64/128&1.99 / 1.86&1.92 / 1.57&2.01 / 1.97&2.06 / 1.68\\
+\addlinespace[2pt]
+H$_2$&Star&0.5&16/32/64&2.00 / 1.94&2.00 / 1.54&2.00 / 1.93&2.00 / 1.81\\
+H$_2$&Star&1&16/32/64&2.00 / 2.00&2.00 / 2.00&2.00 / 2.00&2.00 / 2.00\\
+H$_2$&Star&2&32/64/128&2.00 / 1.94&2.00 / 1.68&2.00 / 1.95&2.00 / 1.54\\
+H$_2$&Star&4&32/64/128&2.00 / 1.94&2.00 / 1.75&2.00 / 1.98&1.98 / 1.86\\
+\addlinespace[2pt]
+H$_2$&Loop&0.5&16/32/64&2.00 / 1.92&2.00 / 1.78&2.00 / 1.92&2.00 / 1.86\\
+H$_2$&Loop&1&16/32/64&2.00 / 2.00&2.00 / 2.00&2.00 / 2.00&2.00 / 2.00\\
+H$_2$&Loop&2&32/64/128&2.00 / 1.98&2.00 / 1.90&2.00 / 1.98&2.00 / 1.76\\
+H$_2$&Loop&4&32/64/128&2.00 / 1.91&2.00 / 1.61&2.00 / 1.99&2.00 / 1.69\\
+\bottomrule\end{tabular}
+\end{table}
+
+\subsection{Controls for EOS, boundaries and source treatment}
+The controls retain the PRC spatial equations, crossed trapezoidal source integration, pressure assembly and Schur condensation. PC-PRC always uses two property stages. An affine EOS is matched to the NG density and derivative at $p_0=5$ MPa:
+\begin{equation}
+ \rho(p)=\rho_0+\chi_0(p-p_0),\qquad c_0=\chi_0^{-1/2}.
+ \label{eq:sm-affine}
+\end{equation}
+
+Here $\rho_0=42.28174638736248$ kg/m$^3$ and $\chi_0=9.627992233073133\times10^{-6}$ kg/(m$^3$\,Pa), giving $c_0\approx322.28$ m/s. The derivative is constant, but Darcy friction retains its $1/\rho(p)$ dependence. These controls isolate source and waveform effects; they do not test nonlinear property sampling.
+
+Pressure-pulse controls use Eq.~\eqref{eq:sm-pulse} and the star or a 1000-m, 0.5-m-diameter single pipe. Periodic controls use the same single pipe with a common zero-withdrawal endpoint junction and no prescribed-pressure boundary. Except where stated, $f=0.01$, $\alpha_0=2$, gravity is absent and efficiency is one. A separate linear-drag control replaces Darcy friction by \change{$S=(0.5\,\mathrm{s^{-1}})M$}; it changes the source model rather than correcting the Darcy model.
+
+\setcounter{table}{6}
+\begin{table}[htbp]\centering\small
+\caption{Self-orders for the source controls. Periodic rows pool $\tau=2.1,4.3,6.5,7.7$; other rows pool $2,4,6,8$. $M_0$ is in kg/s.}
+\label{tab:sm-friction-controls}
+\begin{tabular}{@{}lrrcccc@{}}\toprule
+Control & CFL & $m$ triple & $p$ RMS & $p$ max & $M$ RMS & $M$ max\\\midrule
+HEOS, star, Darcy & 2 & 16/32/64 & 1.931 & 1.849 & 1.959 & 1.921\\
+Affine, star, Darcy & 2 & 16/32/64 & 1.941 & 1.835 & 1.969 & 1.896\\
+Affine, star, Darcy & 1 & 16/32/64 & 2.001 & 2.000 & 2.000 & 2.000\\
+Affine, star, no friction & 2 & 16/32/64 & 1.999 & 1.998 & 1.999 & 1.998\\
+Affine, single pipe, Darcy & 2 & 16/32/64 & 1.920 & 1.674 & 1.871 & 1.639\\
+Affine, single pipe, Darcy & 2 & 32/64/128 & 1.953 & 1.876 & 1.932 & 1.883\\
+Affine, single pipe, linear drag & 2 & 32/64/128 & 1.999 & 2.000 & 2.003 & 2.002\\
+Periodic, $\delta p=1$ MPa, $M_0=0$ & 2 & 16/32/64 & 1.986 & 1.771 & 2.008 & 1.920\\
+Periodic, $\delta p=10$ kPa, $M_0=50$ & 2 & 16/32/64 & 1.997 & 1.994 & 2.002 & 2.002\\
+\bottomrule\end{tabular}
+\end{table}
+
+The affine single-pipe and periodic controls reproduce reduced maximum-norm rates without nonlinear EOS interpolation, network branching or an externally imposed pressure boundary. These features are therefore not necessary for the reduction. The small-amplitude periodic case remains forward-flowing at every time step and grid point (minimum flow approximately 17.8 kg/s); both amplitude and mean flow differ from the reversing case, so it does not isolate reversal alone.
+
+For a smooth positive-flow periodic reference, direct evaluation of the crossed characteristic residuals on refined grids gives raw-residual orders 2.944--3.006, PDE-normalized residual orders 1.939--2.130 and crossed-source correction orders 1.943--1.994. The nondimensional reference equations are $p_t+q_x=0$, $q_t+p_x+\gamma q|q|/p=0$, with $\gamma=0$ or 5, initial $p=5+0.05\cos(2\pi x)$ and $q=0.2+0.03\sin(2\pi x)$, and CFL values $0.5,1,2,4$. Fourier collocation and DOP853 references at 512 and 1024 points differ by at most $1.71\times10^{-13}$ over the checked states. This local consistency diagnostic does not establish nonlinear global stability or a global order for reversing flows.
+
+\subsection{Standing-wave refinement and a smooth-source control}
+The periodic standing-wave initial state is $p(x,0)=5\,\mathrm{MPa}+(1\,\mathrm{MPa})\sin(2\pi x/L)$ and $M(x,0)=0$, with $L=1000$ m and $D=0.5$ m. The affine EOS of Eq.~\eqref{eq:sm-affine}, $f=0.01$, CFL two and $\tau\in[0,8]$ are used. The number of reaches is $N=10m$, with $m=16,32,64,128,256$.
+
+The original Darcy source and a regularized diagnostic source are
+\begin{equation}
+ S_0=\frac{fM|M|}{2DA\rho(p)},\qquad
+ S_\epsilon=\frac{fM\sqrt{M^2+\epsilon^2}}{2DA\rho(p)}.
+ \label{eq:sm-smooth-source}
+\end{equation}
+For fixed $\epsilon>0$, the second expression defines a different PDE. It is a smoothness control, not a proposed replacement for physical Darcy friction. Both forms use a safeguarded monotone scalar solve with the corresponding flow and pressure derivatives; the crossed quadrature and spatial equations are unchanged. The $\epsilon=0$ scalar solve agrees with the original quadratic inverse to $3.07\times10^{-8}$ Pa and $2.03\times10^{-11}$ kg/s in the checked run.
+
+\setcounter{table}{7}
+\begin{table}[htbp]\centering\small
+\caption{Standing-wave self-orders at $\tau=2.1,4.3,6.5,7.7$. Fixed $\epsilon$ is in kg/s.}
+\label{tab:sm-standing-orders}
+\begin{tabular}{@{}rrcccc@{}}\toprule
+$\epsilon$ & $m$ triple & $p$ RMS & $p$ max & $M$ RMS & $M$ max\\\midrule
+0 & 16/32/64 & 1.986 & 1.771 & 2.008 & 1.920\\
+0 & 32/64/128 & 1.986 & 1.887 & 2.010 & 2.004\\
+0 & 64/128/256 & 1.996 & 1.971 & 2.003 & 2.003\\
+25 & 16/32/64 & 1.989 & 1.786 & 2.006 & 1.924\\
+25 & 32/64/128 & 1.987 & 1.889 & 2.010 & 2.004\\
+25 & 64/128/256 & 1.996 & 1.971 & 2.003 & 2.003\\
+\bottomrule\end{tabular}
+\end{table}
+
+At $m=128/256$, the pressure maximum successive differences are 56.46 Pa for Darcy and 55.53 Pa for $\epsilon=25$ kg/s; the mass-flow maximum differences are 0.04486 and 0.04455 kg/s. Extending the samples to $\tau=0.1,0.2,\ldots,8$ retains finest maximum-norm orders 1.971 for pressure and 2.003 for mass flow for both sources. Thus this standing-wave reduction approaches second order under refinement even without smoothing. It cannot be generalized to every initial waveform.
+
+A mean-flow control with the same 1-MPa pressure amplitude and $M_0=1000$ kg/s reverses at approximately $\tau=1.24$. On $m=32/64/128$, the pressure/mass-flow maximum self-orders are 1.996/1.998 before reversal ($\tau=0.1$--1.2) and 1.995/1.941 afterwards ($1.3$--8). Its maximum Mach number is approximately 0.484. This is neither a positive-flow control over the complete interval nor experimental validation of the low-Mach model.
+
+\subsection{Travelling-wave refinement}
+The travelling-wave control retains the geometry, affine EOS, fixed Darcy coefficient, periodic boundary, CFL and end time above, but imposes
+\begin{equation}
+ p(x,0)=p_0+\delta p\sin(2\pi x/L),\qquad
+ M(x,0)=\frac{A\delta p}{c_0}\sin(2\pi x/L),\qquad \delta p=1\,\mathrm{MPa}.
+ \label{eq:sm-travelling-ic}
+\end{equation}
+The initial mass-flow amplitude is approximately 609 kg/s and the maximum computed Mach number is 0.295. Six grids $m=16,32,64,128,256,512$ are combined with $\epsilon=0,25,150$ kg/s, giving 18 conditions. Each run takes exactly $40m$ time steps and $80m$ property stages. Output times do not split time steps.
+
+The primary samples are $\mathcal T_6=\{0.5,1,2.1,4.3,6.5,7.7\}$ in $\tau$; the dense sensitivity set is $\mathcal T_{80}=\{0.1,0.2,\ldots,8\}$. At each time, the periodic endpoint is counted only once. Pooled RMS is the square root of the mean of squared per-time RMS values; pooled maximum is the largest difference over the listed times. Table~\ref{tab:sm-travelling-pooled} gives every pooled three-grid order for both sets; Table~\ref{tab:sm-travelling-per-time} gives all six primary-time orders on every triple. These nested-grid differences are not errors against a continuous exact solution, and the sampled maxima are not continuous-time error bounds.
+
+\setcounter{figure}{0}
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{r1-travelling-refinement.pdf}
+\caption{Travelling-wave refinement: (a,b) maximum successive-grid differences at $\tau=0.5$; (c,d) maximum-norm self-orders at six times on the finest three-grid sequence. Dotted lines indicate second-order scaling. Positive $\epsilon$ changes the source law and is a diagnostic control.}
+\label{fig:sm-travelling}\end{figure}
+\setcounter{table}{8}
+\begin{table}[htbp]\centering\small
+\caption{Travelling-wave pooled self-orders. $\epsilon=0$ is original Darcy friction; positive fixed $\epsilon$ changes the source law.}
+\label{tab:sm-travelling-pooled}
+\begin{tabular}{@{}rlrcccc@{}}\toprule
+$\epsilon$ (kg/s) & Times & $m$ triple & $p$ RMS & $p$ max & $M$ RMS & $M$ max\\\midrule
+0 & $\mathcal T_6$ & 16/32/64 & 0.920 & 0.510 & 0.922 & 0.517\\
+0 & $\mathcal T_6$ & 32/64/128 & 1.039 & 0.614 & 1.039 & 0.614\\
+0 & $\mathcal T_6$ & 64/128/256 & 1.206 & 0.826 & 1.206 & 0.826\\
+0 & $\mathcal T_6$ & 128/256/512 & 1.412 & 1.031 & 1.412 & 1.031\\
+0 & $\mathcal T_{80}$ & 16/32/64 & 0.952 & 0.521 & 0.954 & 0.522\\
+0 & $\mathcal T_{80}$ & 32/64/128 & 1.080 & 0.600 & 1.080 & 0.599\\
+0 & $\mathcal T_{80}$ & 64/128/256 & 1.249 & 0.805 & 1.249 & 0.806\\
+0 & $\mathcal T_{80}$ & 128/256/512 & 1.454 & 1.013 & 1.454 & 1.013\\
+25 & $\mathcal T_6$ & 16/32/64 & 0.962 & 0.573 & 0.964 & 0.580\\
+25 & $\mathcal T_6$ & 32/64/128 & 1.114 & 0.700 & 1.114 & 0.700\\
+25 & $\mathcal T_6$ & 64/128/256 & 1.336 & 0.968 & 1.336 & 0.968\\
+25 & $\mathcal T_6$ & 128/256/512 & 1.612 & 1.237 & 1.612 & 1.237\\
+25 & $\mathcal T_{80}$ & 16/32/64 & 0.993 & 0.583 & 0.995 & 0.582\\
+25 & $\mathcal T_{80}$ & 32/64/128 & 1.155 & 0.694 & 1.155 & 0.694\\
+25 & $\mathcal T_{80}$ & 64/128/256 & 1.378 & 0.950 & 1.378 & 0.951\\
+25 & $\mathcal T_{80}$ & 128/256/512 & 1.648 & 1.219 & 1.648 & 1.219\\
+150 & $\mathcal T_6$ & 16/32/64 & 1.585 & 1.298 & 1.592 & 1.303\\
+150 & $\mathcal T_6$ & 32/64/128 & 1.830 & 1.626 & 1.832 & 1.628\\
+150 & $\mathcal T_6$ & 64/128/256 & 1.967 & 1.834 & 1.968 & 1.832\\
+150 & $\mathcal T_6$ & 128/256/512 & 1.999 & 1.963 & 1.999 & 1.963\\
+150 & $\mathcal T_{80}$ & 16/32/64 & 1.593 & 1.368 & 1.596 & 1.374\\
+150 & $\mathcal T_{80}$ & 32/64/128 & 1.842 & 1.635 & 1.843 & 1.634\\
+150 & $\mathcal T_{80}$ & 64/128/256 & 1.972 & 1.819 & 1.972 & 1.819\\
+150 & $\mathcal T_{80}$ & 128/256/512 & 1.999 & 1.954 & 1.999 & 1.955\\
+\bottomrule\end{tabular}
+\end{table}
+
+\FloatBarrier
+\begingroup\small
+\setcounter{table}{9}
+\begin{longtable}{@{}rrrcccc@{}}
+\caption{Travelling-wave self-orders at each primary time, for all refined triples. The per-time RMS and maximum use shared spatial points.}\label{tab:sm-travelling-per-time}\\
+\toprule
+$\epsilon$ (kg/s) & $m$ triple & $\tau$ & $p$ RMS & $p$ max & $M$ RMS & $M$ max\\\midrule
+\endfirsthead
+\multicolumn{7}{c}{Table~\thetable\ continued}\\\toprule
+$\epsilon$ (kg/s) & $m$ triple & $\tau$ & $p$ RMS & $p$ max & $M$ RMS & $M$ max\\\midrule
+\endhead
+\midrule\multicolumn{7}{r}{Continued on next page}\\\endfoot
+\bottomrule\endlastfoot
+
+0 & 16/32/64 & 0.5 & 1.773 & 1.478 & 1.783 & 1.489\\
+
+0 & 16/32/64 & 1 & 1.614 & 1.298 & 1.620 & 1.302\\
+
+0 & 16/32/64 & 2.1 & 1.348 & 1.051 & 1.351 & 1.055\\
+
+0 & 16/32/64 & 4.3 & 1.026 & 0.730 & 1.032 & 0.732\\
+
+0 & 16/32/64 & 6.5 & 0.850 & 0.537 & 0.853 & 0.540\\
+
+0 & 16/32/64 & 7.7 & 0.791 & 0.479 & 0.790 & 0.480\\
+
+\addlinespace[2pt]
+
+0 & 32/64/128 & 0.5 & 1.873 & 1.619 & 1.884 & 1.627\\
+
+0 & 32/64/128 & 1 & 1.774 & 1.465 & 1.778 & 1.468\\
+
+0 & 32/64/128 & 2.1 & 1.521 & 1.233 & 1.522 & 1.236\\
+
+0 & 32/64/128 & 4.3 & 1.201 & 0.907 & 1.202 & 0.908\\
+
+0 & 32/64/128 & 6.5 & 1.005 & 0.700 & 1.006 & 0.702\\
+
+0 & 32/64/128 & 7.7 & 0.929 & 0.614 & 0.929 & 0.614\\
+
+\addlinespace[2pt]
+
+0 & 64/128/256 & 0.5 & 1.901 & 1.731 & 1.907 & 1.757\\
+
+0 & 64/128/256 & 1 & 1.945 & 1.743 & 1.949 & 1.747\\
+
+0 & 64/128/256 & 2.1 & 1.749 & 1.433 & 1.749 & 1.435\\
+
+0 & 64/128/256 & 4.3 & 1.410 & 1.127 & 1.410 & 1.127\\
+
+0 & 64/128/256 & 6.5 & 1.200 & 0.914 & 1.200 & 0.915\\
+
+0 & 64/128/256 & 7.7 & 1.114 & 0.826 & 1.114 & 0.826\\
+
+\addlinespace[2pt]
+
+0 & 128/256/512 & 0.5 & 1.894 & 1.733 & 1.889 & 1.723\\
+
+0 & 128/256/512 & 1 & 1.930 & 2.072 & 1.931 & 2.084\\
+
+0 & 128/256/512 & 2.1 & 1.967 & 1.780 & 1.967 & 1.780\\
+
+0 & 128/256/512 & 4.3 & 1.651 & 1.311 & 1.651 & 1.310\\
+
+0 & 128/256/512 & 6.5 & 1.429 & 1.110 & 1.429 & 1.110\\
+
+0 & 128/256/512 & 7.7 & 1.336 & 1.031 & 1.336 & 1.031\\
+
+\addlinespace[2pt]
+
+25 & 16/32/64 & 0.5 & 1.807 & 1.527 & 1.818 & 1.537\\
+
+25 & 16/32/64 & 1 & 1.652 & 1.350 & 1.658 & 1.355\\
+
+25 & 16/32/64 & 2.1 & 1.387 & 1.097 & 1.390 & 1.100\\
+
+25 & 16/32/64 & 4.3 & 1.064 & 0.772 & 1.070 & 0.774\\
+
+25 & 16/32/64 & 6.5 & 0.889 & 0.582 & 0.892 & 0.586\\
+
+25 & 16/32/64 & 7.7 & 0.831 & 0.525 & 0.830 & 0.527\\
+
+\addlinespace[2pt]
+
+25 & 32/64/128 & 0.5 & 1.907 & 1.703 & 1.918 & 1.718\\
+
+25 & 32/64/128 & 1 & 1.822 & 1.542 & 1.827 & 1.546\\
+
+25 & 32/64/128 & 2.1 & 1.591 & 1.312 & 1.592 & 1.314\\
+
+25 & 32/64/128 & 4.3 & 1.273 & 0.987 & 1.274 & 0.989\\
+
+25 & 32/64/128 & 6.5 & 1.078 & 0.781 & 1.079 & 0.783\\
+
+25 & 32/64/128 & 7.7 & 1.003 & 0.700 & 1.002 & 0.700\\
+
+\addlinespace[2pt]
+
+25 & 64/128/256 & 0.5 & 1.962 & 1.889 & 1.967 & 1.909\\
+
+25 & 64/128/256 & 1 & 1.966 & 1.817 & 1.970 & 1.822\\
+
+25 & 64/128/256 & 2.1 & 1.829 & 1.548 & 1.830 & 1.551\\
+
+25 & 64/128/256 & 4.3 & 1.532 & 1.255 & 1.532 & 1.254\\
+
+25 & 64/128/256 & 6.5 & 1.329 & 1.056 & 1.329 & 1.058\\
+
+25 & 64/128/256 & 7.7 & 1.245 & 0.968 & 1.245 & 0.968\\
+
+\addlinespace[2pt]
+
+25 & 128/256/512 & 0.5 & 1.985 & 2.020 & 1.986 & 2.023\\
+
+25 & 128/256/512 & 1 & 1.993 & 2.082 & 1.994 & 2.090\\
+
+25 & 128/256/512 & 2.1 & 1.990 & 1.854 & 1.989 & 1.854\\
+
+25 & 128/256/512 & 4.3 & 1.807 & 1.506 & 1.807 & 1.506\\
+
+25 & 128/256/512 & 6.5 & 1.626 & 1.313 & 1.627 & 1.312\\
+
+25 & 128/256/512 & 7.7 & 1.544 & 1.237 & 1.544 & 1.237\\
+
+\addlinespace[2pt]
+
+150 & 16/32/64 & 0.5 & 1.962 & 1.857 & 1.972 & 1.872\\
+
+150 & 16/32/64 & 1 & 1.922 & 1.762 & 1.930 & 1.772\\
+
+150 & 16/32/64 & 2.1 & 1.799 & 1.574 & 1.803 & 1.571\\
+
+150 & 16/32/64 & 4.3 & 1.587 & 1.298 & 1.598 & 1.303\\
+
+150 & 16/32/64 & 6.5 & 1.468 & 1.174 & 1.472 & 1.175\\
+
+150 & 16/32/64 & 7.7 & 1.426 & 1.114 & 1.424 & 1.121\\
+
+\addlinespace[2pt]
+
+150 & 32/64/128 & 0.5 & 1.989 & 1.956 & 1.993 & 1.965\\
+
+150 & 32/64/128 & 1 & 1.983 & 1.906 & 1.987 & 1.912\\
+
+150 & 32/64/128 & 2.1 & 1.955 & 1.799 & 1.956 & 1.810\\
+
+150 & 32/64/128 & 4.3 & 1.858 & 1.626 & 1.862 & 1.628\\
+
+150 & 32/64/128 & 6.5 & 1.775 & 1.493 & 1.778 & 1.494\\
+
+150 & 32/64/128 & 7.7 & 1.740 & 1.433 & 1.739 & 1.433\\
+
+\addlinespace[2pt]
+
+150 & 64/128/256 & 0.5 & 1.997 & 1.989 & 1.998 & 1.993\\
+
+150 & 64/128/256 & 1 & 1.997 & 1.982 & 1.998 & 1.984\\
+
+150 & 64/128/256 & 2.1 & 1.997 & 1.941 & 1.997 & 1.940\\
+
+150 & 64/128/256 & 4.3 & 1.981 & 1.834 & 1.981 & 1.832\\
+
+150 & 64/128/256 & 6.5 & 1.955 & 1.747 & 1.956 & 1.747\\
+
+150 & 64/128/256 & 7.7 & 1.941 & 1.709 & 1.941 & 1.705\\
+
+\addlinespace[2pt]
+
+150 & 128/256/512 & 0.5 & 1.999 & 1.997 & 2.000 & 1.999\\
+
+150 & 128/256/512 & 1 & 1.999 & 1.998 & 2.000 & 1.999\\
+
+150 & 128/256/512 & 2.1 & 2.000 & 1.993 & 2.000 & 1.992\\
+
+150 & 128/256/512 & 4.3 & 2.001 & 1.963 & 2.001 & 1.963\\
+
+150 & 128/256/512 & 6.5 & 1.998 & 1.925 & 1.999 & 1.926\\
+
+150 & 128/256/512 & 7.7 & 1.996 & 1.905 & 1.996 & 1.905\\
+
+\addlinespace[2pt]
+
+\end{longtable}\endgroup
+
+\setcounter{table}{10}
+\begin{table}[htbp]\centering\small
+\caption{Finest adjacent-grid differences ($m=256/512$), pooled over the six primary times. Each row compares two solutions of its own source model.}
+\label{tab:sm-travelling-differences}
+\begin{tabular}{@{}rrrrr@{}}\toprule
+$\epsilon$ (kg/s) & $p$ RMS (Pa) & $p$ max (Pa) & $M$ RMS (kg/s) & $M$ max (kg/s)\\\midrule
+0 & 454.53 & 5386.9 & 0.27691 & 3.282\\
+25 & 318.71 & 3591.9 & 0.19417 & 2.1888\\
+150 & 22.65 & 140.15 & 0.013827 & 0.085763\\
+\bottomrule\end{tabular}
+\end{table}
+
+For original Darcy friction, the primary pooled pressure maximum order rises from 0.51 to 1.03 over the tested triples, while the finest RMS order is 1.41 for both variables. At $\tau=0.5$, the same finest triple gives pressure/mass-flow maximum orders 1.73/1.72; the lower late-time rates would be missed by assessing that early time alone. The 80-time set gives finest maximum orders approximately 1.01 and RMS orders 1.45. With $\epsilon=150$ kg/s, primary pooled maximum and RMS orders approach 1.96 and 2.00, respectively, but the changed PDE prevents interpreting that row as a reduction of error against the original Darcy solution.
+
+A separate Fourier pressure solve of the same discrete characteristic equations agrees with all 18 solutions within $1.26\times10^{-6}$ Pa and $1.03\times10^{-10}$ kg/s at stored points. Independent recomputation of norms and orders agrees within $7.40\times10^{-13}$ in relative norm and $1.07\times10^{-12}$ in order. The agreement supports implementation consistency of the observed rate reduction. It does not identify a unique physical mechanism or prove the asymptotic order. In particular, the affine EOS and periodic boundary show that EOS interpolation and junction complexity alone cannot explain it. Source regularity, damping and waveform resolution remain coupled in the fixed-$\epsilon$ comparison. No universal $h^2\log(1/h)$ law is inferred.
+
+\FloatBarrier
+\section{Controlled timing of the public gas network}\label{sm:timing}
+\subsection{Configurations and measurement}
+The six settings in Table~\ref{tab:sm-timing-config} are fixed before the repeated measurements. NG and H$_2$ each have one original-PRC setting selected with the global mass criterion, one with the added pipewise criterion, and their original MOC comparator. All use the same 5-km spatial grid, initial state, boundary histories and 24-h duration within each fluid. The pressure criteria are identical tolerances, not identical realized errors. The repeated timing does not search for a new global optimum.
+
+\setcounter{table}{11}
+\begin{table}[htbp]\centering\small
+\caption{Time-step settings and actual last-step durations retained in the controlled timing.}
+\label{tab:sm-timing-config}
+\begin{tabular}{@{}llrrr@{}}\toprule
+Fluid & Selection & Nominal $\Delta t$ (s) & Steps & Last $\Delta t$ (s)\\\midrule
+NG & Original PRC, global & 30 & 2880 & 30\\
+NG & Original PRC, pipewise & 18 & 4800 & 18\\
+NG & MOC & 13.45277855529996 & 6423 & 6.256117863667896\\
+H$_2$ & Original PRC, global & 9.75 & 8862 & 5.25\\
+H$_2$ & Original PRC, pipewise & 6 & 14400 & 6\\
+H$_2$ & MOC & 4.582151323765369 & 18856 & 3.53679040397401\\
+\bottomrule\end{tabular}
+\end{table}
+
+Both sessions use the same single-thread executable, compiled with Apple clang 21.0.0, \texttt{-O3 -DNDEBUG -std=c++17 -DEIGEN\_DONT\_PARALLELIZE}, on an Apple M1 Pro with 32 GiB memory. Thread-related environment variables are set to one. The integration timer includes time advancement, the existing residual checks and in-memory node recording. It excludes input parsing, initialization, output-time alignment and disk writes; the additional pipewise mass-balance calculation is excluded.
+
+Each session starts with one complete warm-up per configuration and then 30 complete blocks. Every block runs all six settings in randomized order, using the same order in both sessions (seed 2026120702); each run is a separate process. All 180 measured runs per session are retained. Table~\ref{tab:sm-timing-distributions} reports medians and inclusive interquartile ranges. For each block $b$, the paired speed ratio is $s_b=T_{{\rm MOC},b}/T_{{\rm PRC},b}$ for the same fluid. Table~\ref{tab:sm-timing-ratios} gives the median and quartiles of these ratios, which need not equal the ratio of marginal median times.
+
+Session A writes outputs to the cloud-synchronized working directory. Session B repeats the same settings with outputs in a local temporary directory outside that synchronization tree, archiving them after measurements finish. The one-minute system load increased from 3.15 to 98.87 during A, while it ranged from 2.14 to 2.70 in B. System activity is not eliminated, and the storage location alone is not established as the cause of the variation. B is used for the principal controlled comparison; A is retained as a sensitivity result.
+
+\setcounter{table}{12}
+\begin{table}[htbp]\centering\small
+\caption{Integration-time distributions, seconds: median [lower quartile, upper quartile], 30 measured runs per setting and session.}
+\label{tab:sm-timing-distributions}
+\begin{tabular}{@{}lllll@{}}\toprule
+Session & Fluid & Selection & Wall time (s) & CPU time (s)\\\midrule
+A & NG & Original PRC, global & 0.1201 [0.1180, 0.1260] & 0.1185 [0.1171, 0.1209]\\
+A & NG & Original PRC, pipewise & 0.1951 [0.1929, 0.2205] & 0.1938 [0.1914, 0.1984]\\
+A & NG & MOC & 0.2189 [0.2154, 0.2333] & 0.2169 [0.2139, 0.2210]\\
+A & H$_2$ & Original PRC, global & 0.3523 [0.3487, 0.3700] & 0.3485 [0.3461, 0.3528]\\
+A & H$_2$ & Original PRC, pipewise & 0.5558 [0.5482, 0.6083] & 0.5491 [0.5446, 0.5588]\\
+A & H$_2$ & MOC & 0.5892 [0.5809, 0.6189] & 0.5806 [0.5769, 0.5935]\\
+B & NG & Original PRC, global & 0.1187 [0.1182, 0.1200] & 0.1181 [0.1176, 0.1194]\\
+B & NG & Original PRC, pipewise & 0.1933 [0.1927, 0.1967] & 0.1926 [0.1918, 0.1957]\\
+B & NG & MOC & 0.2177 [0.2159, 0.2213] & 0.2166 [0.2148, 0.2203]\\
+B & H$_2$ & Original PRC, global & 0.3511 [0.3488, 0.3557] & 0.3494 [0.3471, 0.3539]\\
+B & H$_2$ & Original PRC, pipewise & 0.5504 [0.5482, 0.5584] & 0.5477 [0.5452, 0.5553]\\
+B & H$_2$ & MOC & 0.5863 [0.5814, 0.5962] & 0.5835 [0.5783, 0.5933]\\
+\bottomrule\end{tabular}
+\end{table}
+
+\setcounter{table}{13}
+\begin{table}[htbp]\centering\small
+\caption{Paired MOC/PRC integration-time ratios. Quartiles and full ranges retain every measured block; a ratio above one favours PRC.}
+\label{tab:sm-timing-ratios}
+\begin{tabular}{@{}lllllll@{}}\toprule
+Session & Fluid & Selection & Wall ratio [IQR] & CPU ratio [IQR] & Faster & Wall range\\\midrule
+A & NG & Original PRC, global & 1.837 [1.810, 1.861] & 1.822 [1.813, 1.857] & 30/30 & 1.297--2.453\\
+A & NG & Original PRC, pipewise & 1.119 [1.097, 1.144] & 1.118 [1.099, 1.139] & 24/30 & 0.670--1.404\\
+A & H$_2$ & Original PRC, global & 1.662 [1.611, 1.710] & 1.664 [1.649, 1.698] & 30/30 & 1.247--2.284\\
+A & H$_2$ & Original PRC, pipewise & 1.055 [1.039, 1.083] & 1.058 [1.042, 1.069] & 24/30 & 0.726--1.522\\
+B & NG & Original PRC, global & 1.826 [1.813, 1.858] & 1.827 [1.813, 1.858] & 30/30 & 1.761--1.910\\
+B & NG & Original PRC, pipewise & 1.125 [1.114, 1.133] & 1.124 [1.115, 1.133] & 30/30 & 1.078--1.167\\
+B & H$_2$ & Original PRC, global & 1.669 [1.649, 1.695] & 1.667 [1.648, 1.694] & 30/30 & 1.618--1.726\\
+B & H$_2$ & Original PRC, pipewise & 1.066 [1.053, 1.077] & 1.066 [1.052, 1.077] & 30/30 & 1.037--1.099\\
+\bottomrule\end{tabular}
+\end{table}
+
+The added pipewise criterion shortens the selected time step and reduces the speed advantage. In session B, median wall ratios are 1.826/1.669 for NG/H$_2$ under the original global criterion and 1.125/1.066 under the added pipewise criterion. The latter two settings are faster in all 30 measured blocks of B and 24 of 30 in A. This is a comparison of these settings and measurement distributions, not a claim of faster execution for every machine or every flow regime.
+
+Within each block, dividing pipewise-criterion PRC time by global-criterion PRC time gives the paired cost increase in Table~\ref{tab:sm-step-cost}. Dividing that ratio by the actual step-count ratio gives a per-step comparison. Ratios near one show that the added cost largely follows the increased number of time steps under the stricter balance criterion.
+
+\setcounter{table}{14}
+\begin{table}[htbp]\centering\small
+\caption{Effect of the pipewise criterion relative to the global criterion, session B. Timing ratios are paired within blocks.}
+\label{tab:sm-step-cost}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+Fluid & Step-count ratio & Wall ratio [IQR] & CPU ratio [IQR] & Wall ratio / steps\\\midrule
+NG & 1.6667 & 1.634 [1.615, 1.655] & 1.634 [1.614, 1.654] & 0.980 [0.969, 0.993]\\
+H$_2$ & 1.6249 & 1.566 [1.557, 1.585] & 1.564 [1.557, 1.584] & 0.964 [0.958, 0.975]\\
+\bottomrule\end{tabular}
+\end{table}
+
+The stored node-pressure histories agree exactly with the corresponding pre-timing solutions in all warm-up and measured runs. A separate analysis of the raw timing records reproduces all reported statistics to rounding precision. The inequalities $T_{\rm CPU}\le1.05T_{\rm wall}+0.002$ s and $T_{\rm wall}\le1.2T_{\rm CPU}+0.005$ s flag 21/180 measured runs in A and 0/180 in B. These flags describe wall/CPU discrepancy and are not exclusion rules. Instrumented accuracy-run elapsed times are not used in any speed comparison.
+
+\subsection{Original candidate scans}
+The original gas scan used Clang 19.1.3, \texttt{-O3 -DNDEBUG}, disabled Eigen parallelism, one warmup and at least three runs per pressure-passing case, with seven for the selected medians. Its integration timer included every-step inventory/residual diagnostics and in-memory nodal recording; parsing, copying, construction, alignment and disk I/O were excluded. The historical gas panels in Fig.~\ref{sm:extra:fig:cost-summary} retain those measurements. They are separate from the new same-executable sessions A and B above.
+
+The extended hydrogen scan used seven randomized complete blocks for eighteen original-PRC time steps from 5 to 20 s on the 5-km mesh, and MOC at CFL one. Under the global inventory criterion, the lowest measured runtime occurred at 9.75 s, with maximum CFL 2.13 and a paired speedup of 1.67. A 9.5-s step gave a 0.0943\% global defect and speedup 1.61; 9.9 s did not satisfy the criterion. These historical global selections do not imply satisfaction of the pipewise criterion.
+
+\setcounter{table}{15}
+\begin{table}[htbp]\centering\small
+\caption{Historical gas selections retained for comparison with the original candidate-scan figure. Pressure errors are percentages of the reference RMS pressure change; mass is the global residual percentage of initial inventory.}
+\label{tab:sm-historical-cost}
+\begin{tabular}{@{}llrrrrrr@{}}\toprule
+Fluid&Method / criterion&$\Delta x$ (km)&$\Delta t$ (s)&Time (s)&RMS (\%)&Max (\%)&Mass (\%)\\\midrule
+NG&Original PRC / global&5&30&0.111&0.263&1.05&0.0933\\
+NG&MOC / global&5&13.5&0.202&0.218&0.640&0.0187\\
+H$_2$&Original PRC / pressure&2&20&0.270&0.387&1.55&0.418\\
+H$_2$&Original PRC / global&5&9.75&0.322&0.278&1.22&0.0993\\
+H$_2$&MOC / global&5&4.58&0.537&0.257&1.06&0.0219\\\bottomrule
+\end{tabular}\end{table}
+
+\FloatBarrier
+\Needspace{8\baselineskip}
+\subsection{Reproducibility files}
+\change{Version 1.1.0 integrates the refined Implicit FDM and Yow comparisons in Sections~\ref{sm:implicit-refined} and \ref{sm:yow-results}, with their additional drivers, screening and timing records. The published v1.0.0 archive is preserved separately.}
+
+\change{The reproducibility package identifies the public and synthetic numerical studies and the observational cases that require external data. \path{RESULTS_MAP.csv} links the main-article evidence families to distributed inputs, source files, references and workflows. \path{WORKFLOWS.md} gives commands, dependencies, expected outputs and the scope of each verification. Exact EOS tables, time steps, sampling settings and timing protocols are retained separately from rounded manuscript values.}
+
+\change{\path{MANIFEST.json} records distributed-file checksums; \path{ALLOWLIST_SOURCE_MANIFEST.json} records source origins and packaging changes. The original public-gas/water kernels and nonlinear PC-PRC kernels remain separately identified. \path{LICENSE_SCOPE.md} and \path{THIRD_PARTY.md} specify the licensing of author-developed and third-party material. The package contains archived summaries and selected numerical reference histories; larger trajectories are regenerated by the workflows. Build and functional-check records establish the tested package configuration, not completion of every convergence campaign or reproduction of historical timings.}
+
+\change{The numerical workflows cover analytical water-network checks, TNET3, source-free and frictional NG/H$_2$ networks, pipewise physical-mass balances, the external implicit comparator, composition controls and the four-method nonlinear-wave cost study. Fresh timing comparisons use the same new environment for all methods. EPANET, CoolProp and the documented Python dependencies are installed separately where required.}
+
+\change{Case~1 SCADA observations, field-network inputs and field-derived trajectories are not distributed in the public package and are available from the corresponding author upon reasonable request. For \c{C}atalan, \path{experiments/catalan_external/README.md} identifies the source paper, PDF checksum, extraction scripts, scalar inputs and prescribed-motion workflow. The source PDF and digitized plotted curves are not redistributed; this observational comparison requires a separately obtained source document. These exclusions do not affect the supplied public and synthetic numerical workflows.}
+
+\FloatBarrier
+\section{Additional input and reference details}\label{sm:additional-inputs}
+This section specifies refinement, reference-solution and timing settings for the cases in the main article. Numerical constants retain the precision used to generate each configuration.
+
+\subsection{Public-gas refinement and reference resolution}\label{sm:extra-1}
+
+Eight conditions per fluid separate temporal refinement (20/10/5/2.5 s at 1000 m; 5/2.5/1.25 s at 250 m) from spatial refinement (1000/500/250 m at 5 s). Successive temporal RMS differences at 1000 m are 344/86.1/21.5 Pa (NG) and 2080/519/130 Pa (H$_2$), supporting second-order convergence (Fig.~\ref{sm:extra:fig:core-convergence}).
+
+The staggered-grid reference jointly refines space/time through four step halvings from 0.625 s (NG) and three from 0.25 s (H$_2$). Finest spacings are 16.13--16.16/37.90--38.02 m; observed orders are $r_{\rm obs}=1.00/1.00$. Dividing final differences by $2^{r_{\rm obs}}-1$ estimates reference RMS at 103/211 Pa (NG/H$_2$). Finest PRC discrepancies, 105/220 Pa, approach reference resolution, while PRC self-orders are 2.00 in time on both meshes and in space for both fluids.
+
+\subsection{Real-gas waves and network references}\label{sm:extra-2}
+
+The source-free periodic pipe uses the Case~1 HEOS mixture at 283.15 K, $L=1000$ m, $D=0.5$ m, $p(x,0)=[5+\cos(2\pi x/L)]$ MPa and $M(x,0)=0$. With $c_0\approx322$ m/s, it runs to $L/(4c_0)\approx0.776$ s on 32--512 reaches at nominal CFL $0.5,1,2,4$. The independent reference combines 4096-point Fourier differentiation, filtering beyond $N/3$, and RK4 at CFL 0.2 with the same EOS interpolant. The main article defines coincident-point pressure and mass-flow errors, excluding the duplicated periodic endpoint.
+
+The star and loop shown in Fig.~\ref{sm:extra:fig:pc-network-topologies} test scattering and wave recombination for the Case~1 natural-gas mixture and pure hydrogen at 283.15 K. Initially $p=p_0=5$ MPa and $M=0$. With $\tau=c_0t/L_0$, $L_0=1000$ m and $c_0=\chi(p_0)^{-1/2}$, boundary B0 imposes $p_B=p_0+(1\,\mathrm{MPa})\sin^6(\pi\tau/2)$ for $0\le\tau\le2$, then $p_0$; other boundaries hold $p_0$. Source-free/Darcy cases use $f=0$ and $0.01$, respectively, with zero gravity and unit pipe efficiency. Friction is $S=fM|M|/(2DA\rho(p))$ with unchanged crossed trapezoidal integration. Both rest states are stationary. The pulse matches its constant continuation through the fifth derivative; unequal 2200/1800-m loop paths separate arrivals.
+
+Refinement begins at $m=1$ and doubles $m$ at fixed nominal CFL $\alpha_0=0.5,1,2,4$, halving both $\Delta x=100/m$ m and $\Delta t=\alpha_0\Delta x/c_0$. The analytic boundary condition is evaluated at each step. The independent nonlinear Riemann-invariant reference uses summation-by-parts differences of fourth order in the interior and second order at boundaries, characteristic penalty coupling~\cite{strand1994,carpenter1994} and RK4, with finest $m=256$ and CFL $\le0.4$. Its verification includes exact linear-network scattering and separate spatial and temporal refinement. The friction source is the same as in PRC, and an independent uniform-flow decay test recovers the analytical Darcy solution.
+
+\subsection{Composition-transport initial and boundary data}\label{sm:extra-3}
+
+Variable-composition verification uses the five topologies in Fig.~\ref{sm:extra:fig:mixture-networks}. Defaults are $(L,D)=(1000,0.5)$ m, $T=283.15$ K, $\mu=1.1\times10^{-5}$ Pa s and zero gravity. The ideal binary EOS uses $(W_b,W_h)=(0.017376,0.00201588)$ kg mol$^{-1}$ and $R=8.314462618$ J mol$^{-1}$ K$^{-1}$. Initial pressures satisfy stationary PRC equations at prescribed composition/flow.
+
+
+The coupled single-pipe refinement test uses 6-MPa supply, 20-kg/s withdrawal, $f=0.01$,
+initially pure base gas and
+\[
+ y_{h,T}(t)=
+ \begin{cases}
+  0.1[1-\cos(\pi t/100)],&0\le t\le100\ \mathrm{s},\\
+  0.2,&t>100\ \mathrm{s}.
+ \end{cases}
+\]
+
+\change{Eleven temporal, spatial and joint-refinement runs reach acoustic CFL 16.2 at $t_f=600$ s.
+}Successive differences decrease; final temporal order is 0.90.
+The apparent spatial order 1.92 reflects the late, nearly uniform profile; transport uses the first-order upwind scheme in the main article's composition-transport method. Joint refinement decreases physical H$_2$ defects from 0.203 to 0.0872 kg (0.0761 to 0.0327\% of accumulated positive influx; Fig.~\ref{sm:fig-k11-verification}d). Per-step closure errors in Eq.~\eqref{sm:extra:eq:species-split-audit} and its total/base-gas counterparts remain $\le7.23\times10^{-12}$ kg.
+
+
+\setcounter{figure}{1}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=150mm]{imoc-k11-verification.pdf}
+\caption{Composition verification: (a) analytic advection; (b,c) final mass-fraction successive differences under time/space refinement; (d) physical H$_2$ inventory defect/accumulated positive FV H$_2$ influx. Coupled tests use the single-pipe topology in Fig.~\ref{sm:extra:fig:mixture-networks}(a) and half-cosine injection; (d) uses $\Delta t=\Delta x/(25\,\mathrm{m/s})$.}
+\label{sm:fig-k11-verification}
+\end{figure}
+\setcounter{table}{16}
+\begin{table}[htbp]
+\centering\small
+\caption{Mixture inputs and maximum inter-implementation pressure difference $E_p$ over all pipe grid points/output times. $N/J/B/P$: total nodes/unknown-pressure nodes/prescribed-pressure nodes/pipes; $n$: reaches per pipe; $f$: Darcy friction. The compressor adds one constant-ratio link between distinct nodes.}
+\label{sm:tab-mixture-cases}
+\begin{tabular}{@{}lcrrrrr@{}}
+\toprule
+Condition&$N/J/B/P$&$n$&$f$&$\Delta t$ (s)&$T$ (s)&$E_p$ (Pa)\\
+\midrule
+Smooth ramp&2/1/1/1&40&0.01&1&600&$3.40\times10^{-7}$\\
+Compressor&3/2/1/1&20&0&2&200&$7.15\times10^{-7}$\\
+Merge/injection&4/2/2/3&20&0&2&200&$1.03\times10^{-6}$\\
+Reversed pipe&2/1/1/1&20&0.01&2&200&$2.39\times10^{-7}$\\
+Circulating loop&4/3/1/4&20&0&2&200&$4.27\times10^{-7}$\\
+Subcycling&2/1/1/1&40&0&5&50&$7.78\times10^{-7}$\\
+Real EOS&2/1/1/1&20&0.01&2&200&$1.83\times10^{-7}$\\
+\bottomrule
+\end{tabular}
+\end{table}
+The real-EOS case uses Case~1 base gas ($W_b=0.017427296738$ kg mol$^{-1}$), preserving relative fractions. HEOS 8.0.0 tables have 81 pressure knots (4--8 MPa), seven hydrogen-fraction knots (0--0.3), and the pressure--composition interpolation defined in the main article.
+All seven comparisons meet pressure/mass-flow maximum--RMS tolerances of $10^{-4}/(2\times10^{-5})$ Pa and $10^{-7}/10^{-8}$ kg/s. Maximum differences are $<10^{-10}$ for both fractions and $<10^{-7}$ kg for species inventories and individual/cumulative balance terms.
+
+
+
+Analytic advection uses $(A,\rho,u,L,t_f)=(1,1,\pm2,1000,100)$ in SI units
+and $N=80,160,320,640$, with
+$\Delta t=100/\lceil100/(0.2\Delta x/|u|)\rceil$ s.
+The smooth profile is $\change{w_{h,0}}=0.1+0.03\sin(2\pi x/L)$; the front has
+$\change{w_{h,0}}=0.3$ on $x<L/4$ (forward) or $x>3L/4$ (reverse), and 0.1 elsewhere.
+Inlets sample $\change{w_{h,0}}(x-ut)$ at substep left endpoints. Final trapezoidal
+$L_1$ errors against exact translation, divided by $L$, give orders
+0.97--0.99 for smooth transport and approximately 0.50 for the diffusing front
+(Fig.~\ref{sm:fig-k11-verification}a), consistent with first-order upwind
+transport.
+
+At $t_f=600$ s, temporal refinement fixes $\Delta x=25$ m with
+$\Delta t=4,2,1,0.5$ s; spatial refinement fixes $\Delta t=0.125$ s with
+$\Delta x=100,50,25,12.5$ m. Joint refinement pairs those spacings with 4, 2, 1 and 0.5 s, giving eleven distinct runs and maximum acoustic CFL approximately 16.2.
+
+Table~\ref{sm:tab-mixture-cases} compares identical initial fields and sampled boundaries. Supplies are 6 MPa; D withdrawals are 20 kg/s, except merge/subcycling (22/100 kg/s). Other withdrawals vanish except J injection. Initial flows (kg/s) are 20 in ordinary single-pipe/compressor cases, $-20$ for reversed storage, 100 for subcycling, $(10,10,22)$ on merge links (A--J,B--J,J--D) and $(20,30,10,20)$ on loop links (T--J1,J1--J2,J2--J1,J2--D). Compressor U/D initialize at 7.2 MPa.
+
+Supply $y_h$ ramps linearly over 20--80 s from 0 to 0.2 for
+compressor, merge-A, reversed and real-EOS cases, and from 0.1 to 0.2
+for the loop; subcycling uses the latter range over 10--30 s.
+Values remain constant outside these intervals. Initial fractions equal
+initial supplies, except merge J--D, J and D, where $y_h\approx0.2724$
+follows $w_{h,J}=[10w_h(0)+10w_h(0.2)+2w_h(0.8)]/22$.
+Merge B/J supplies remain 0.2/0.8, with B--J initially 0.2;
+unspecified external fractions are zero. The smooth half-cosine case above uses
+exact integer-second half-cosine samples and one transport substep per
+pressure step; subcycling exercises up to six synchronized substeps.
+
+\subsection{Water and ideal-gas cost settings}\label{sm:extra-4}
+
+The two 20-s events are evaluated at the five probes defined in the water-network response section of the main article. Common samples for RMS errors are spaced by one eighth of the 2507-reach MOC time step (approximately 1.43 ms) and include the final time. Extrema are evaluated at computational steps, retaining the initial drift. PRC uses 2507 reaches with maximum CFL $1,2,4,8,16,32,64$ ($\Delta t\approx0.0115$--$0.734$ s). MOC uses 2507/4930 reaches with $\Delta t=\min_e[L_e/(N_ec_e)]$, approximately 0.0115/0.00764 s. For the selected slow-event configuration, MOC interpolates characteristic departure points at local CFL 0.75--1. For the rapid event, MOC aligns at CFL one without wave-speed adjustment. The reference solutions use 9860/19720 reaches with limiting CFL-one steps of approximately 0.00382/0.00191 s. The difference between these references is at most 0.219\% of the strictest tolerance, and the selected configurations satisfy the criteria when this difference is added to their errors.
+
+The selected water configurations were each timed three times after warm-up, including initialization and integration but excluding EPANET import and disk output. For the slow event, the PRC/MOC ranges were 0.100--0.104/0.608--0.613 s; for the rapid event they were 0.797--0.803/1.48--1.52 s. These are ranges from the original three-run measurements, not the 30-block gas experiment.
+
+Ideal-isothermal methods share an executable, EOS, friction, compressors, initial profiles, nonlinear tolerances, diagnostics and junction/compressor solve. For spacings 1, 2, 5 and 10 km, MOC uses $\Delta t=\Delta x/c_T$; PRC tests 5, 10, 20, 30 and 60 s, giving 40 PRC/eight MOC configurations across both fluids. A 5-km hydrogen extension resolves the inventory-limited step. MOC shortens its final step to end at 24 h.
+
+Richardson estimates of the finest-reference RMS/maximum errors are 103/318 Pa for NG and 211/783 Pa for H$_2$. Pressure histories are aligned by linear interpolation after timing. Characteristic interpolation occurs only in MOC's shortened final step. All 26 configurations satisfy the pressure criterion when reference and quadratic-alignment sensitivities are added to the errors, and also when the final sample is omitted. The comparisons retain the initial drift.
+
+The original scan shown in Fig.~\ref{sm:extra:fig:cost-summary} uses the historical executable and repeated integration timings. The additional controlled comparison uses the same executable and inputs across all six settings, one thread, 30 randomized complete blocks and one warm-up per configuration. The integration timer includes EOS evaluation, pressure assembly, condensation, the junction solve, interior recovery, every-step global diagnostics and in-memory node recording. It excludes parsing, initialization, output alignment, disk writes and the additional pipewise mass-balance calculation. Section~\ref{sm:timing} provides hardware, compiler flags, wall/CPU distributions, both output-location sessions and the output-identity checks; it is the detailed record for the new controlled comparison.
+
+\subsection{Real-gas cost settings}\label{sm:extra-5}
+
+\change{For the source-free periodic single-pipe wave of Section S6.2, configurations are selected} using the pressure and inventory limits in the real-gas cost table in the main article. Pressure errors are evaluated at 32 common spatial locations, both at computational steps and at 64 common times; the common-time errors include linear alignment error. Of the 95 candidate configurations ($N=32$--512), 50 satisfy the criteria and are included in the timing comparison. PRC uses CFL $0.5,1,2,4,8$. MOC uses fractions $0.5,0.9,1$ of the table-wide wave-speed limit and an initial-pressure-range limit with a 1\% speed margin, with the actual CFL checked at every step. The independent reference is evaluated directly at the comparison times. Coupled refinement changes the reference by $1.37\times10^{-5}$ Pa RMS and $1.36\times10^{-4}$ Pa maximum.
+
+The field-network cost configurations are outside this public archive; their results are not independently reproducible from the distributed numerical inputs.
+
+\subsection{Synthetic turbine and rotor inputs}\label{sm:extra-6}
+
+The synthetic map uses $Q_{11}=yq_0$, $T_{11}=yt_0(2-x)$ and $x=n_{11}/n_0$, where
+\[
+\begin{aligned}
+q_0&=0.08203795505,\\
+t_0&=0.6409570924,\\
+n_0&=9.592156263.
+\end{aligned}
+\]
+Bilinear interpolation is exact on $0\leq y\leq1$, $0.2\leq x\leq1.8$. Runner diameter is 1 m, connection areas $\pi/4$ m$^2$, inertia $10^5$ kg m$^2$, and initial speed 10 rad/s; initially $H_T=99.1083564$ m and efficiency 0.8. Load torque 63524.2039 N m falls linearly to zero over 0.20--0.22 s; gate opening falls linearly from one to zero over 0.30--3.00 s. Closed-gate flow/torque vanish; governor and shaft drag are absent.
+
+\change{In the synthetic maps, $y$ is normalized gate opening, $x$ is normalized runner speed, $Q_{11}$ has units m$^{1/2}$/s, $n_{11}$ has units m$^{1/2}$/min, and $T_{11}=T_h/(\rho D_r^3H_T)$ has units m/s$^2$. A separate constant-map rotor test} fixes $H_T=100$ m, $Q=0.2$ m$^3$/s, $I=2$ kg m$^2$, \change{$c_\omega=5$ N m s}, $T_h=99.82$ N m and $\omega(0)=10$ rad/s. Electrical torque 49.82 N m halves linearly over 0.20--0.21 s. Against the piecewise-exponential solution of $\change{I\dot\omega+c_\omega\omega}=T_h-T_e(t)$, errors at 0.6 s are $1.21\times10^{-6}$/$3.03\times10^{-7}$/$7.58\times10^{-8}$ rad/s for steps 0.01/0.005/0.0025 s, giving orders 2.00/2.00.\par
+
+\subsection{Dispersion sampling}\label{sm:extra-7}
+
+Fourier synthesis propagates a unit front over $n_x=50$ cells with \change{$\theta(w)=2\arctan[\tan(w/2)/\alpha]$, $\theta=\kappa\Delta x$}, $w=\Omega\Delta t$. Error against the continuous front delayed by $n_x\Delta x/c$ is $\varepsilon_1=\max_n|s_{\rm PRC}(t_n)-s_{\rm exact}(t_n)|$, sampled at computational times over $0\le tc/\Delta x\le n_x+N_f+100$ on a $49\times49$ grid: $0.3\le\alpha\le20$, $1\le N_f\le3000$. Thirteen direct PRC runs agree within $1.5\times10^{-11}$ of imposed amplitude. The empirical fits in Eq.~\eqref{sm:extra:eq:regime-fits} apply for $N_f/\alpha\ge4$ and $10^{-7}\le|\xi|\le10^{-2}$.
+
+
+\clearpage
+\change{
+\section{Measurement provenance and deterministic input sensitivity}\label{sm:uncertainty}
+The Case 1 SCADA observations, field geometry and field-derived trajectories are not distributed. The \c{C}atalan source article and digitized observation curves are also not redistributed. The companion article and concise supplement report the measurement/input sensitivity findings. For an independently obtained \c{C}atalan source article, extraction and hydraulic-reproduction instructions are in \path{experiments/catalan_external/README.md}. These exclusions concern observational evidence; the synthetic and public numerical workflows below are supplied.
+}
+\FloatBarrier
+\change{
+\section{Comparisons with other implicit methods}
+\label{sm:implicit}
+Two separately implemented implicit methods are considered: the backward-Euler box scheme and Yow's inertial-multiplier characteristics. Both comparisons retain the fixed-composition ideal-isothermal public networks and use common pressure and inventory--flux criteria. Their paired timing campaigns are reported separately.
+
+\subsection{Implicit FDM: published scheme and independent implementation}
+Implicit FDM is a new implementation of the backward-Euler box discretization in Domschke, Kolb and Lang~\cite{domschke2022box}, Section 3.1, Eq.~(11), with the convective flux omitted as in their semilinear model M2. It is not the authors' Anaconda implementation. The scheme is first order in time and second order in space for smooth solutions. With $M$ denoting mass flow, our specialization is
+\begin{align}
+ \frac{(p_j^{n+1}-p_j^n)+(p_{j+1}^{n+1}-p_{j+1}^n)}{2\Delta t}
+ +\frac{c^2}{A\Delta x}(M_{j+1}^{n+1}-M_j^{n+1})&=0,
+ \label{eq:sm-box-cont}\\
+ \frac{(M_j^{n+1}-M_j^n)+(M_{j+1}^{n+1}-M_{j+1}^n)}{2\Delta t}
+ +\frac{A}{\Delta x}(p_{j+1}^{n+1}-p_j^{n+1})
+ +\frac{S_j^{n+1}+S_{j+1}^{n+1}}2&=0,
+ \label{eq:sm-box-mom}\\
+ S(p,M)&=\frac{fc^2M|M|}{2DAp}.
+\end{align}
+For constant pipe properties without source terms, PRC and the time-centred box scheme are algebraically equivalent reach by reach. Identical discrete junction and boundary conditions then give the same network update. With sources, PRC retains the crossed-characteristic quadrature: its continuity equation contains the additional $\Delta t^2\delta_t\delta_xS/4$ term in Eqs.~\eqref{sup:eq-box-cont}--\eqref{sup:eq-box-mom}. This term is absent from the usual time-centred box continuity equation.
+
+All pipe endpoints share their junction pressure and satisfy the same nodal mass balance and prescribed compressor pressure ratios used by PRC and MOC. The original PRC discretization and source quadrature are unchanged. The fixed-composition ideal-isothermal cases avoid introducing an additional real-gas adaptation of the published box equations.
+
+The Implicit FDM system is solved by damped Newton with an analytical Jacobian and sparse LU; symbolic analysis is reused. It contains 107 pressure/flow unknowns, compared with 11 global unknowns after PRC condensation. Pressure variables are scaled by $10^6$~Pa and mass-flow variables by $100$~kg/s. The time-step-scaled momentum residual and junction mass-balance tolerance is $10^{-9}+10^{-10}M_*$~kg/s, where $M_*$ is the largest old or prescribed flow magnitude, with a lower scale of $1$~kg/s. Time-step-scaled Implicit FDM continuity and prescribed-pressure residuals are limited to $10^{-5}$~Pa. Reducing all these thresholds by a factor of 100 changed the six whole-network-criterion selections' nodal pressures by less than $4\times10^{-5}$~Pa.
+
+An independent physical-unit residual check, finite-difference Jacobian check including reversed pipe flows, and per-pipe mass-identity check were performed. For the frictionless periodic test, the Implicit FDM amplification factors are $[1\pm2\mathrm{i}\alpha\tan(\theta/2)]^{-1}$; nine grid/CFL combinations reproduced this result within $6\times10^{-13}$. The original six PRC/MOC configurations reproduced all previously saved node pressures exactly.
+
+\subsection{Common benchmark, acceptance criteria and mass quadrature}
+The comparison uses the existing 24-h public network: eight nodes, five frictional pipes, three prescribed-ratio compressors and one loop. Both gases use the same 5-km reach mesh, supplied initial fields and physical boundary histories. Pressure errors are evaluated at nodes 2--5 every 60~s against the previously refined GasTranSim reference. The reference resolutions are approximately $16.1$~m/$0.0391$~s for natural gas and $37.9$~m/$0.03125$~s for hydrogen. The existing RMS reference excursions normalize both RMS and maximum pressure errors. The thresholds remain $0.5\%$ and $2\%$, respectively. Adding the prior Richardson-based reference-sensitivity allowance and the linear-versus-quadratic output-sampling indicator does not change any selected configuration's acceptance; these indicators are not rigorous error bounds.
+
+The retained RMS/maximum reference allowances are 103.381/319 Pa for NG and 210.658/784 Pa for hydrogen. The RMS values are Richardson estimates from the last three reference levels; the maximum allowances conservatively exceed the corresponding 317.726/782.524-Pa estimates. They are distinct from direct differences between the last two references. Replacing them by independently recomputed last-two-level differences leaves all 56 additional screening decisions unchanged.
+
+The predeclared box time steps were 2, 5, 10, 20, 40, 80 and 160 s for natural gas, and 1, 2, 4, 8, 16, 32 and 64 s for hydrogen. The original PRC and MOC settings were re-evaluated without change. We selected the largest tested step passing the pressure and whole-network inventory criteria, then repeated selection with the additional pipewise criterion. This is a comparison over the stated candidates, not an optimization over all meshes and time steps.
+
+For every method, the common inventory--flux diagnostic uses trapezoidal physical inventory and trapezoidal time integration of endpoint net inflow $F_e=M_{e,0}-M_{e,N}$. The whole-network and pipewise criteria are
+\begin{align}
+ R_{e,\mathrm{trap}}^n&=\sum_{k<n}\left[\Delta m_e^k-\frac{\Delta t_k}{2}(F_e^{k+1}+F_e^k)\right],\\
+ \frac{\max_n|\sum_e R_{e,\mathrm{trap}}^n|}{\sum_e m_e^0}&\leq0.001,
+ \qquad \max_e\frac{\max_n|R_{e,\mathrm{trap}}^n|}{m_e^0}\leq0.001.
+\end{align}
+The second condition is an additional sensitivity criterion. For Implicit FDM,
+\begin{equation}
+ \Delta m_e^n-\frac{\Delta t_n}{2}(F_e^{n+1}+F_e^n)
+ =\underbrace{\Delta m_e^n-\Delta t_n F_e^{n+1}}_{\text{native backward-Euler residual}}
+ +\frac{\Delta t_n}{2}(F_e^{n+1}-F_e^n).
+\end{equation}
+Thus a nonzero common diagnostic does not imply failure of discrete conservation by Implicit FDM. Its native cumulative per-pipe residual remained below $7\times10^{-9}$~kg over all Implicit FDM candidates. Initial-field adjustment was also checked without altering initialization: with all external data held at their initial values for one hour, maximum nodal drifts for Implicit FDM/PRC/MOC were $163/163/488$~Pa for natural gas and $389/391/507$~Pa for hydrogen. No drift was subtracted from the transient errors.
+
+\subsection{Timing and results for the initial candidates}
+All three methods were compiled into the same executable with the same compiler and optimization flags and evaluated in 20 randomized complete blocks after one full-run warmup per configuration. The timer includes assembly, factorization, linear/nonlinear solution, every-step residual checks and a common per-pipe observer with native nodal sampling. Parsing, initialization, output-time alignment and file writes are outside the integration timer; initialization is reported separately in the reproducibility records. Including initialization does not change the ranking. This campaign includes the common pipewise observer, whereas the earlier PRC/MOC timing in Section~\ref{sm:timing} excluded that observer; the two campaigns are reported separately. All repetitions and their paired ratios are retained. The Implicit FDM timings describe this coupled sparse implementation, not the original published software.
+
+\setcounter{table}{20}
+\begin{table}[ht]
+\centering\small
+\caption{Initial candidate-set external-implicit comparison configurations. Pressure and inventory columns are percentages under the common definitions above; time is the median [interquartile range] in seconds. G denotes selection under the whole-network criterion, and L under the additional pipewise criterion. MOC is shared by both selections. Displayed steps are rounded; exact steps are retained in the reproducibility files.}
+\label{tab:sm-implicit-selected}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrrrl}
+\toprule
+Method & $\Delta t$ (s) & $E_{p,\mathrm{RMS}}$ & $E_{p,\max}$ & $R_{\mathrm{global}}$ & $R_{\mathrm{pipe}}$ & Integration time \\
+\midrule
+\multicolumn{7}{l}{Natural gas}\\
+Original PRC (G) & 30 & 0.263 & 1.047 & 0.0933 & 0.2675 & 0.114 [0.111, 0.137] \\
+Implicit FDM (G) & 80 & 0.266 & 0.905 & 0.0669 & 0.2171 & 0.127 [0.120, 0.143] \\
+MOC & 13.5 & 0.218 & 0.640 & 0.0187 & 0.0540 & 0.206 [0.202, 0.220] \\
+Original PRC (L) & 18 & 0.222 & 0.702 & 0.0336 & 0.0967 & 0.185 [0.180, 0.209] \\
+Implicit FDM (L) & 20 & 0.214 & 0.612 & 0.0168 & 0.0545 & 0.422 [0.409, 0.437] \\
+\midrule
+\multicolumn{7}{l}{Hydrogen}\\
+Original PRC (G) & 9.75 & 0.278 & 1.219 & 0.0993 & 0.2623 & 0.329 [0.327, 0.360] \\
+Implicit FDM (G) & 32 & 0.251 & 0.992 & 0.0518 & 0.1250 & 0.275 [0.267, 0.286] \\
+MOC & 4.58 & 0.257 & 1.059 & 0.0219 & 0.0579 & 0.595 [0.554, 0.620] \\
+Original PRC (L) & 6 & 0.260 & 1.089 & 0.0376 & 0.0993 & 0.532 [0.513, 0.590] \\
+Implicit FDM (L) & 16 & 0.247 & 1.004 & 0.0259 & 0.0626 & 0.542 [0.511, 0.603] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+For the initial candidate set, the paired Implicit FDM/PRC time ratios (median [interquartile range]) are $1.08$ [$1.03,1.14$] for natural gas and $0.833$ [$0.808,0.855$] for hydrogen under the whole-network criterion. With the additional pipewise criterion they are $2.28$ [$2.12,2.38$] and $1.01$ [$0.928,1.11$], respectively. A ratio above one favors PRC. The hydrogen pipewise comparison therefore does not establish a consistent timing advantage for either implicit method. The first-order Implicit FDM integration can take larger accepted steps in these slow gas transients, while PRC benefits from its smaller condensed system. The resulting balance is case- and criterion-dependent.
+
+\setcounter{table}{21}
+\begin{table}[ht]
+\centering\small
+\caption{Complete declared screening results on the 5-km grid. Pressure errors and common trapezoidal inventory residuals are percentages. G and L indicate passage of the sensitivity-checked pressure criterion plus, respectively, the global and additional pipewise inventory criteria. Screening runtimes are not used as performance evidence.}
+\label{tab:sm-implicit-screen}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{llrrrrcc}
+\toprule
+Gas/method & $\Delta t$ (s) & RMS & Maximum & Global & Pipe & G & L\\
+\midrule
+NG Implicit FDM & 2 & 0.216 & 0.571 & 0.0017 & 0.0055 & Y & Y \\
+NG Implicit FDM & 5 & 0.215 & 0.578 & 0.0042 & 0.0136 & Y & Y \\
+NG Implicit FDM & 10 & 0.214 & 0.589 & 0.0084 & 0.0273 & Y & Y \\
+NG Implicit FDM & 20 & 0.214 & 0.612 & 0.0168 & 0.0545 & Y & Y \\
+NG Implicit FDM & 40 & 0.222 & 0.663 & 0.0335 & 0.1089 & Y & N \\
+NG Implicit FDM & 80 & 0.266 & 0.905 & 0.0669 & 0.2171 & Y & N \\
+NG Implicit FDM & 160 & 0.412 & 1.789 & 0.1336 & 0.4266 & N & N \\
+H$_2$ Implicit FDM & 1 & 0.253 & 1.022 & 0.0016 & 0.0039 & Y & Y \\
+H$_2$ Implicit FDM & 2 & 0.252 & 1.021 & 0.0032 & 0.0078 & Y & Y \\
+H$_2$ Implicit FDM & 4 & 0.251 & 1.018 & 0.0065 & 0.0157 & Y & Y \\
+H$_2$ Implicit FDM & 8 & 0.249 & 1.013 & 0.0130 & 0.0313 & Y & Y \\
+H$_2$ Implicit FDM & 16 & 0.247 & 1.004 & 0.0259 & 0.0626 & Y & Y \\
+H$_2$ Implicit FDM & 32 & 0.251 & 0.992 & 0.0518 & 0.1250 & Y & N \\
+H$_2$ Implicit FDM & 64 & 0.287 & 1.370 & 0.1033 & 0.2487 & N & N \\
+NG PRC & 30 & 0.263 & 1.047 & 0.0933 & 0.2675 & Y & N \\
+NG PRC & 18 & 0.222 & 0.702 & 0.0336 & 0.0967 & Y & Y \\
+NG MOC & 13.5 & 0.218 & 0.640 & 0.0187 & 0.0540 & Y & Y \\
+H$_2$ PRC & 9.75 & 0.278 & 1.219 & 0.0993 & 0.2623 & Y & N \\
+H$_2$ PRC & 6 & 0.260 & 1.089 & 0.0376 & 0.0993 & Y & Y \\
+H$_2$ MOC & 4.58 & 0.257 & 1.059 & 0.0219 & 0.0579 & Y & Y \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\setcounter{table}{22}
+\begin{table}[ht]
+\centering\small
+\caption{Within-block integration-time ratios: median [interquartile range] over 20 paired blocks. Ratios above one favor PRC. These statistics differ from ratios of unpaired medians.}
+\label{tab:sm-implicit-paired}
+\begin{tabular}{llll}
+\toprule
+Gas & Inventory criterion & Implicit FDM/PRC & MOC/PRC\\
+\midrule
+NG & Whole network & 1.081 [1.025, 1.135] & 1.817 [1.607, 1.842] \\
+NG & Each pipe & 2.284 [2.115, 2.380] & 1.126 [1.008, 1.168] \\
+H$_2$ & Whole network & 0.833 [0.808, 0.855] & 1.739 [1.683, 1.792] \\
+H$_2$ & Each pipe & 1.008 [0.928, 1.107] & 1.059 [0.991, 1.183] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+}
+
+\FloatBarrier
+\change{
+\subsection{Refinement of time-step selection}\label{sm:implicit-refined}
+The initial comparison used a coarse Implicit FDM ladder and previously refined PRC settings. To assess this asymmetry, an additional plan was frozen before new numerical screening on 8 December 2026. The same physical inputs, 5-km grid, fixed-composition ideal-isothermal equations, source treatment, pressure masks, reference histories and acceptance criteria were retained. This study changes time-step selection only; it does not modify either hydraulic solver.
+
+For each fluid, method and global/pipewise criterion, one passing and one failing time step bracketed the transition. The initial PRC brackets were [30,60]/[18,20] s for NG and [9.75,10]/[6,6.25] s for hydrogen. The Implicit FDM brackets were [80,160]/[20,40] s for NG and [32,64]/[16,32] s for hydrogen. Arithmetic bisection stopped when $(\Delta t_{\rm fail}-\Delta t_{\rm pass})/\Delta t_{\rm pass}\le0.01$, with at most 12 bisections. The selection was the largest verified passing step, not the fastest screening run. All 56 evaluated configurations were retained. All eight brackets met the common stopping rule, with no observed failure below a larger passing candidate. This empirical ordering over the sampled points is not a monotonicity theorem or a global optimization over grids and time steps.
+
+\setcounter{table}{23}
+\begin{table}[htbp]\centering\small
+\caption{Refined pass/fail time-step brackets. Error columns refer to the passing step; pressure errors and common inventory--flux diagnostics are percentages. Pressure columns include the unchanged reference and output-alignment sensitivity indicators; their limits are 0.5\% RMS and 2\% maximum.}
+\label{tab:sm-implicit-refined-brackets}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lllrrrr}\toprule
+Fluid&Criterion&Method&Pass/fail step (s)&$\epsilon_G$&$\epsilon_P$&Pressure RMS/max\\\midrule
+NG&PM$_G$&PRC&30.9375/31.171875&0.09918&0.28367&0.287/1.190\\
+NG&PM$_G$&Implicit FDM&119.375/120&0.09954&0.32200&0.362/1.725\\
+NG&PM$_P$&PRC&18.25/18.375&0.03450&0.09918&0.239/0.799\\
+NG&PM$_P$&Implicit FDM&36.875/37.1875&0.03088&0.09989&0.238/0.785\\
+H$_2$&PM$_G$&PRC&9.75/9.8125&0.09930&0.26234&0.306/1.336\\
+H$_2$&PM$_G$&Implicit FDM&61.5/62&0.09920&0.23910&0.314/1.544\\
+H$_2$&PM$_P$&PRC&6/6.03125&0.03760&0.09932&0.287/1.191\\
+H$_2$&PM$_P$&Implicit FDM&25.5/25.75&0.04128&0.09966&0.276/1.129\\
+\bottomrule\end{tabular}\end{table}
+
+The 14 distinct refined and original selections were fixed before one untimed full-run warm-up per setting and 20 randomized complete blocks (seed 2026120801). All 280 measured runs are retained. The unchanged executable, compiler flags and single-thread settings were used throughout. The integration timer includes the same per-pipe observer, native pressure sampling, source evaluation, assembly, linear/nonlinear solves and residual checks as the initial external comparison. Parsing, initialization, output alignment and disk writes are excluded. Outputs were written to local scratch, then archived after timing. Every repeated pressure history and pipe diagnostic was byte-identical to its screening counterpart. Ratios are medians of within-block time ratios; brackets denote the interquartile range.
+
+\setcounter{table}{24}
+\begin{table}[htbp]\centering\small
+\caption{Refined selections: paired computational cost and terminal EOS inventory accuracy. Terminal errors are measured against the archived fine-reference pressure field at 24 h, not against integrated endpoint flux. G/P in panel (b) denotes whole-network/worst-pipe terminal error, normalized by the corresponding reference initial inventory. PRC/FDM pairs retain method order.}
+\label{tab:sm-implicit-refined-cost-inventory}
+\begin{tabular}{llrrl}\toprule
+\multicolumn{5}{l}{(a) Integration medians and paired time ratios}\\
+Fluid&Criterion&PRC (s)&FDM (s)&FDM/PRC [IQR]\\\midrule
+NG&PM$_G$&0.1071&0.0876&0.821 [0.797, 0.826]\\
+NG&PM$_P$&0.1779&0.2316&1.299 [1.288, 1.331]\\
+H$_2$&PM$_G$&0.3242&0.1509&0.465 [0.458, 0.473]\\
+H$_2$&PM$_P$&0.5103&0.3331&0.650 [0.639, 0.657]\\
+\bottomrule\end{tabular}
+\par\medskip
+\begin{tabular}{llrr}\toprule
+\multicolumn{4}{l}{(b) Terminal inventory errors (\%): PRC/FDM}\\
+Fluid&Criterion&Whole network&Worst pipe\\\midrule
+NG&PM$_G$&0.0114/0.0602&0.0163/0.0929\\
+NG&PM$_P$&0.0142/0.0294&0.0216/0.0455\\
+H$_2$&PM$_G$&0.0128/0.0121&0.0179/0.0169\\
+H$_2$&PM$_P$&0.0107/0.0106&0.0147/0.0144\\
+\bottomrule\end{tabular}\end{table}
+
+Over the 56 new screening runs, the largest native backward-Euler cumulative pipe residual was $2.84\times10^{-9}$ kg. The last step is shortened to end at 24 h; each flux balance uses its actual step duration, so the variable-step quadrature sum is retained.
+
+In the same timing session, the original selections gave FDM/PRC ratios 1.076/2.272 for the NG global/pipewise criteria and 0.837/0.997 for hydrogen. Their agreement with the initial campaign, contrasted with the refined ratios, supports attributing the principal ranking changes to candidate resolution rather than a different timing session. All refined selections satisfy the same criteria, but their attained pressure errors and inventory--flux diagnostics differ. The next tested step fails the applicable inventory criterion in all eight refined brackets; this observation does not identify an optimum outside those brackets.
+
+\FloatBarrier
+\subsection{Independent terminal-inventory comparison}
+The archived GasTranSim reference provides final pipe pressure profiles at 1-km export spacing, resampled from native grids of approximately 16/38 m for NG/hydrogen. It does not retain full-time interior inventory histories. The separate terminal measure is
+\begin{align}
+ m_{e,\rm ref}(T)&=\frac{A_e}{c^2}\sum_j\frac{p_j(T)+p_{j+1}(T)}{2}(x_{j+1}-x_j),\\
+ E_{m,P}(T)&=100\max_e\frac{|m_e(T)-m_{e,\rm ref}(T)|}{m_{e,\rm ref}(0)}.
+\end{align}
+Here $c$ is the constant model wave speed of the gas. The whole-network measure uses the absolute signed sum of these inventory differences divided by total reference initial inventory. These quantities are terminal solution errors, whereas the previous $\epsilon_G,\epsilon_P$ are inventory--flux consistency diagnostics. They were not used to select or retune the methods. Initial reference inventory is integrated from the preserved native density field. The common 5-km initial quadrature differs by at most 0.00863\% per pipe (0.00378\% globally), which is retained in the terminal comparison rather than subtracted.
+
+The finest and next-coarser references differ at the terminal time by at most 0.00408\% of initial pipe inventory for NG and 0.000329\% for hydrogen. Decimating the 1-km exported pressure profiles to 2 km gives separate quadrature-sensitivity indicators of 0.0006553\% and 0.0007815\%. These are sensitivity indicators, not rigorous error bounds; the archived export is not a native-grid inventory integral. The NG terminal timestamp differs from 86400 s by approximately 4 microseconds; the hydrogen timestamp is exact. The terminal results show lower NG errors for PRC, with much closer hydrogen errors. They do not establish an all-time inventory-error ranking.
+
+\FloatBarrier
+\subsection{Yow's inertial-multiplier characteristics}
+\label{sm:yow}
+A second comparator implements the conventional inertial-multiplier iMOC written in Koo~\cite{koo2022}, Eq.~(12), with a new network assembly. This tests the method compared with PRC in the original single-pipe study; it does not reproduce that study's real-gas executable. For a reach $L\to R$ with constant $c$ and Darcy factor, set
+\begin{equation}
+ \alpha=\frac{c\Delta t}{\Delta x},\qquad
+ K_Y=\frac{1+\alpha^{-2}}2,\quad L_Y=\frac{1-\alpha^{-2}}2,\quad
+ B_Y=\frac{A}{c\alpha},\quad w_Y=\frac{\Delta t}{2\alpha^2}.
+\end{equation}
+The two characteristic equations are
+\begin{align}
+ K_YM_R'-L_YM_L'+B_Yp_R'
+ &=K_YM_L-L_YM_R+B_Yp_L-w_Y(S_L+S_R'),\label{eq:sm-yow-plus}\\
+ K_YM_L'-L_YM_R'-B_Yp_L'
+ &=K_YM_R-L_YM_L-B_Yp_R-w_Y(S_R+S_L').\label{eq:sm-yow-minus}
+\end{align}
+The source is $S=fc^2M|M|/(2DAp)$, evaluated with the indicated old or new pressure and flow. The compensation terms and the $\alpha^{-2}$ source factor are retained. The same junction pressure, signed mass-flow and compressor constraints close the system. All 107 pressure/flow unknowns are solved by damped Newton with an analytical Jacobian and sparse LU, reusing symbolic analysis; PRC retains its 11-unknown condensed system. Both use the same $10^{-9}+10^{-10}M_*$~kg/s flow-residual scale and a normalized termination target of 0.05. Pressure constraints use a $10^{-5}$-Pa scale. The residual systems differ, so solve-tolerance sensitivity is checked separately.
+
+Subtracting Eqs.~\eqref{eq:sm-yow-plus}--\eqref{eq:sm-yow-minus} gives the reach inventory identity
+\begin{equation}
+ \begin{aligned}
+ \Delta m&=\frac{\Delta t}{2}\{(M_L'+M_L)-(M_R'+M_R)\}
+ -\frac{\Delta t^2}{4\alpha^2}\Delta(S_R-S_L),\\
+ m&=\frac{A\Delta x}{2c^2}(p_L+p_R).
+ \end{aligned}
+ \label{eq:sm-yow-inventory}
+\end{equation}
+Original PRC has the same identity with the final coefficient $\Delta t^2/4$. For Yow iMOC, $\Delta t^2/\alpha^2=\Delta x^2/c^2$ is independent of the time step on this fixed grid. Without sources, both schemes reduce to the same time-centred box equations, provided their junction and boundary equations agree. Their source-bearing updates are different.
+
+Verification covered characteristic residuals, analytical Jacobians, reversed flows, periodic propagation, the CFL-one limit and frictionless PRC equivalence. The largest PRC-equivalence discrepancies were $8.3\times10^{-8}$~Pa and $1.9\times10^{-11}$~kg/s. Independent physical-unit assembly and finite-difference Jacobian checks, including a self-loop, gave scaled discrepancies below $9.3\times10^{-14}$ and $8.2\times10^{-10}$. Over the selected 24-h Yow runs, the cumulative source-corrected pipe identity had maximum residuals $1.1\times10^{-7}$~kg for NG and $4.5\times10^{-8}$~kg for hydrogen. These algebraic checks are distinct from accuracy against the reference solution.
+
+\subsection{Yow comparison under the common acceptance criteria}
+\label{sm:yow-results}
+The same public network, 5-km grid, 24-h histories, nodes 2--5, 60-s output times and sensitivity-checked pressure criteria were retained. Composition, wave speed and Darcy factor are fixed; the pressure/flow-dependent source remains nonlinear. Thus this comparison assesses original PRC, not PC-PRC property updating. Both methods began with identical search brackets: [20,80]~s for NG and [4,32]~s for hydrogen. Each bracket could be expanded by at most six halvings or doublings, followed by at most 14 arithmetic bisections to a relative width of 1\%. The largest passing step was selected before timing. All eight searches resolved their brackets, with no solver failure or sampled pass/fail reversal among 59 configurations.
+
+The six distinct selections were timed in 20 randomized complete blocks after one full-run warm-up each. Both methods used the same executable, compiler settings and single thread. Integration includes assembly, factorization, nonlinear solution, residual checks, the common pipewise inventory observer and native pressure sampling; parsing, initialization, output alignment and file writing are excluded. Every timed node-pressure history and pipe diagnostic matched its screening output exactly. Tightening both methods' absolute and relative flow tolerances by a factor of 100 changed the sampled pressures by at most $2.95\times10^{-4}$~Pa without changing acceptance.
+
+\setcounter{table}{25}
+\begin{table}[htbp]\centering\small
+\caption{Yow iMOC versus original PRC after equal-resolution time-step searches. Panel (a) gives integration medians and medians [IQR] of within-block Yow/PRC time ratios; ratios below one favor Yow. Panel (b) reports pressure and common inventory--flux diagnostics in percent, with each pair ordered PRC/Yow. Pressure values include the retained sensitivity indicators. Steps are rounded for display; exact values are retained in the reproduction records.}
+\label{tab:sm-yow-selected}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{llrrrrl}\toprule
+\multicolumn{7}{l}{(a) Selected steps and computational cost}\\
+Fluid&Criterion&PRC step (s)&Yow step (s)&PRC time (s)&Yow time (s)&Yow/PRC [IQR]\\\midrule
+NG&PM$_G$&31.0&154.5&0.108&0.0537&0.500 [0.487, 0.506]\\
+NG&PM$_P$&18.2&154.5&0.182&0.0537&0.296 [0.293, 0.301]\\
+H$_2$&PM$_G$&9.74&192.0&0.330&0.0415&0.126 [0.124, 0.127]\\
+H$_2$&PM$_P$&5.97&192.0&0.522&0.0415&0.0799 [0.0779, 0.0808]\\
+\bottomrule\end{tabular}
+\par\medskip
+\begin{tabular}{llrrrr}\toprule
+\multicolumn{6}{l}{(b) Attained pressure errors and inventory--flux diagnostics (PRC/Yow)}\\
+Fluid&Criterion&Pressure RMS&Pressure maximum&$\epsilon_G$&$\epsilon_P$\\\midrule
+NG&PM$_G$&0.287/0.253&1.190/1.901&0.0996/0.0187&0.2852/0.0538\\
+NG&PM$_P$&0.239/0.253&0.804/1.901&0.0343/0.0187&0.0988/0.0538\\
+H$_2$&PM$_G$&0.306/0.311&1.336/1.943&0.0992/0.0219&0.2619/0.0579\\
+H$_2$&PM$_P$&0.287/0.311&1.204/1.943&0.0372/0.0219&0.0983/0.0579\\
+\bottomrule\end{tabular}\end{table}
+
+Yow iMOC is faster in all four conditions in Table~\ref{tab:sm-yow-selected}. PRC costs less per step (approximately 37--39 versus 92--96~$\mu$s), but its next tested steps fail the applicable inventory criterion, whereas Yow's fail the pressure criterion. The different source corrections in Eq.~\eqref{eq:sm-yow-inventory} explain why the larger PRC steps are restrictive under this diagnostic. For each fluid, the same Yow selection passes both global and pipewise criteria. The attained errors differ despite the common acceptance limits, and the trapezoidal inventory--flux diagnostic is not an independent inventory solution error. This comparison does not measure all-grid mass-flow accuracy.
+
+The Yow and Implicit FDM comparisons were timed in separate paired campaigns, with independently selected PRC steps. Their ratios should not be combined into a direct paired Yow/FDM speedup. The measured costs describe the stated implementations and finite searches, rather than optimal algorithms or unrestricted grid/time-step choices. The present slow, fixed-property network results also differ in physical conditions and solver treatment from the fast real-gas single-pipe comparison in Koo~\cite{koo2022}; that earlier ranking is not transferred to these networks.
+
+}
+
+\FloatBarrier
+\change{
+\section{Composition diffusion and hydraulic response}
+\label{sm:composition-diffusion}
+
+The diagnostic network contains six nodes and six pipes, with a split at A and a merge at D: S--A--(B or C)--D--T. It is a controlled example rather than a measured-gas benchmark. All pipes are horizontal, with diameter $0.5$~m and Darcy factor $0.01$. The temperature is $283.15$~K, the supply pressure is $6$~MPa, and the terminal withdrawal is $20$~kg/s. Other withdrawals are zero. The ideal binary EOS uses $W_b=0.017376$ and $W_h=0.00201588$~kg/mol, $R=8.314462618$~J/(mol K), and initial mole fraction $y_{h,0}=0.05$.
+
+\setcounter{figure}{3}
+\begin{figure}[htbp]\revisioncolor\centering
+\includegraphics[width=145mm]{r1-composition-loop-topology.pdf}
+\caption{Diagnostic split--merge network. One supply-pressure boundary and one terminal mass withdrawal drive a mixture through unequal parallel paths; pipe inputs are listed below.}
+\label{sm:fig-composition-network}\end{figure}
+
+\setcounter{table}{26}
+\begin{table}[htbp]\revisioncolor
+\centering\small
+\caption{Diagnostic network inputs. Here $q_s=20\sqrt{1.5}/(1+\sqrt{1.5})$ and $q_l=20/(1+\sqrt{1.5})$ in kg/s.}
+\label{tab:r1-composition-input}
+\begin{tabular}{llllr}\toprule
+Pipe & Start & End & Length (m) & Initial flow (kg/s)\\\midrule
+P1&S&A&100&20\\
+P2&A&B&100&$q_s$\\
+P3&A&C&150&$q_l$\\
+P4&B&D&100&$q_s$\\
+P5&C&D&150&$q_l$\\
+P6&D&T&100&20\\\bottomrule
+\end{tabular}
+\end{table}
+
+Initial pressures follow $p(x)^2=p_s^2-fRTM^2x/(DA^2\overline W)$, with $\overline W=(1-y_{h,0})W_b+y_{h,0}W_h$. Here $p_s$ is the local upstream pressure, propagated from the 6-MPa supply and shared at junctions. A constant-composition hold test at $\Delta x=6.25$~m and $\Delta t=0.25$~s gives maximum pressure and flow drifts of $1.40\times10^{-7}$~Pa and $9.76\times10^{-11}$~kg/s over 320~s. Reversing alternating pipe orientations changes the corresponding results by at most $8.20\times10^{-7}$~Pa and $4.01\times10^{-10}$~kg/s.
+
+The smooth supply ramp is
+\begin{equation}
+ y_{h,\rm in}(t)=\begin{cases}
+ 0.05,&t\leq10~\mathrm{s},\\
+ 0.05+0.1[1-\cos(\pi(t-10)/60)],&10<t<70~\mathrm{s},\\
+ 0.25,&t\geq70~\mathrm{s}.
+ \end{cases}
+\end{equation}
+It is tabulated every $0.125$~s and piecewise-linearly interpolated, using the same table for every numerical resolution. A separate rapid event increases $y_{h,\rm in}$ linearly from 0.05 at 20~s to 0.25 at 22~s. An ideal-step stress test retains a $10^{-8}$-s transition starting at 20~s. All cases end at 320~s. Smooth and ideal-step cases use $\Delta x=25/2^\ell$~m and $\Delta t=1/2^\ell$~s, $\ell=0,\ldots,5$, for all transport modes; original upwind and MUSCL also use $\ell=6$. The rapid-ramp study uses $\ell=2,4,5,6$ for all modes. Acoustic CFL reaches 16.7, whereas the maximum advective CFL is 0.183.
+
+\subsection{Controlled transport comparison}
+
+The original PRC characteristic equations, pressure condensation, flow reconstruction, friction and EOS are identical in every calculation. The original donor transport is retained. Two diagnostic alternatives use SSPRK2~\cite{shu1988} with either donor spatial fluxes or minmod limited-linear MUSCL reconstruction, bounded by a conservative flux correction~\cite{zalesak1979}. The following equations specify the diagnostic implementation. Their hydraulic mass fluxes and external total-mass supply remain frozen over the hydraulic step, while junction composition mixing and imposed supply composition are reevaluated at both RK stages. The pair therefore isolates the spatial-flux change and its coupled feedback. Comparing original upwind directly with MUSCL additionally changes temporal treatment and does not isolate numerical diffusion.
+
+Let $m_j$ and $q_j=m_jw_{h,j}$ denote total and hydrogen mass on nodal control volumes, with half volumes at pipe ends. For each Euler stage,
+\begin{align}
+ m_j^+&=m_j-h(M_{j+1/2}-M_{j-1/2}),\\
+ q_j^+&=q_j-h(F_{j+1/2}-F_{j-1/2}).
+\end{align}
+Internal face flow $M_{j+1/2}$ is the arithmetic mean of adjacent old nodal flows; pipe ends use the corresponding endpoint flow. The donor flux is $F=Mw_{h,\rm up}$. The MUSCL flux uses the reconstructed fraction $w_{h,\rm up}\pm\tfrac12\operatorname{minmod}(w_{h,j}-w_{h,j-1},w_{h,j+1}-w_{h,j})$; endpoint slopes are zero. Its antidiffusive difference from the donor flux is limited conservatively using the available capacities $q_j\geq0$ and $q_j\leq m_j$. The same limited internal flux is applied with opposite signs to the adjacent intervals. No mass or fraction is clipped.
+
+The RK2 substep satisfies $h\leq0.45\min_j(m_j/\dot m_{{\rm out},j})$. The first stage retains at least $0.55m_j$, so the second stage has donor outflow fraction at most $0.45/0.55<1$; the final SSPRK2 average uses extensive masses. The observed maximum outflow CFL is 0.366, so neither this cap nor the original 0.9 cap subdivides a hydraulic step in the reported runs. Pure-species fronts, depletion rejection, EOS-range failure and rollback are separately checked. This bounded conservative control does not establish second-order accuracy of the coupled scheme: flux freezing, sequential hydraulic coupling, limiting and endpoint treatment remain.
+
+\subsection{Coupling mechanism and assessment}
+
+The ideal binary relations give
+\begin{align}
+ \rho&=\frac{p\overline W(y_h)}{RT},&
+ c^2&=\frac{RT}{\overline W(y_h)},&
+ \rho w_h&=\frac{py_hW_h}{RT},\\
+ \frac{\delta\rho}{\rho}&\simeq\frac{\delta p}{p}+\frac{W_h-W_b}{\overline W}\delta y_h,&
+ \frac{\delta(\rho w_h)}{\rho w_h}&\simeq\frac{\delta p}{p}+\frac{\delta y_h}{y_h}.
+\end{align}
+Diffusion changes density, acoustic response and friction, and the retained characteristics include the composition-induced density increment. The hydraulic response therefore depends on front shape and timing, not only on a concentration-error norm. Inventory additionally depends on spatial integration and front exit time. Conservative numerical diffusion redistributes hydrogen; it does not necessarily remove hydrogen from the transport balance.
+
+Field comparisons use identical physical samples every 25~m in each pipe and at $t=0,1,\ldots,320$~s, without alignment interpolation. For $z=p,M,y_h$, the RMS norm is
+\begin{equation}
+ E_z=\left[\frac{\sum_{n,e,j}V^*_{ej}(z_{ej}^n-z_{ej,\rm ref}^n)^2}
+ {321\sum_{e,j}V^*_{ej}}\right]^{1/2},\qquad
+ V^*_{ej}=A_e(25~\mathrm{m})\begin{cases}1/2,&\text{pipe endpoints},\\1,&\text{otherwise}.\end{cases}
+\end{equation}
+For same-grid paired comparisons, $z_{\rm ref}$ is the MUSCL--RK2 solution at that same resolution. Hydrogen inventory $\mathcal I_h=\sum_{e,j}m_{ej}w_{h,ej}$ has RMS difference $[321^{-1}\sum_n(\mathcal I_h^n-\mathcal I_{h,\rm ref}^n)^2]^{1/2}$. Reported field maxima are maxima on this common sampling set, not native-step or continuous peaks. Hydrogen inventory is integrated using every native spatial point and then compared at the same 1-s times. The refined comparator is MUSCL--RK2 at $\Delta x=0.390625$~m and $\Delta t=0.015625$~s. It is an internal numerical reference, not an independent physical validation or an exact solution. Both last-level refinement and finest-grid transport-treatment sensitivity are retained in the tables.
+
+For the smooth ramp at 6.25~m and 0.25~s, changing donor to MUSCL fluxes reduces the RMS differences from the refined comparator: pressure from 10.5 to 6.30~Pa, flow from 0.152 to 0.0518~kg/s, mole fraction from 0.0113 to 0.00284, and inventory from 0.610 to 0.112~kg. The last two MUSCL levels differ by 0.608~Pa, 0.00300~kg/s, 0.000115 and 0.00318~kg, respectively. The pressure comparison is not uniformly improved: at 25~m, MUSCL has a 42.0-Pa RMS difference compared with 19.6~Pa for donor--RK2.
+
+The rapid-ramp and ideal-step MUSCL pressure references differ by 38.3 and 54.0~Pa between the last two levels. Thus their dimensional paired sensitivities are reported without claiming resolved absolute pressure accuracy or a universal ranking. For the ideal step at 6.25~m, the original--RK2 temporal-treatment pressure difference is 589~Pa, while the same-RK2 spatial-flux difference is 32.4~Pa. The former cannot be attributed to spatial diffusion. In particular, rapid-ramp MUSCL pressure self-differences give an apparent rate of $-0.75$ on the three finest levels; this is not an asymptotic range. Full self-difference rates are provided in the numerical evidence, and no common coupled convergence order is inferred from decreasing differences against the finest member.
+
+At $\Delta x=6.25$ m and $\Delta t=0.25$ s, the paired upwind--SSPRK2 minus MUSCL--SSPRK2 RMS differences for the 60-s/2-s supply ramps are 8.33/12.0 Pa, 0.120/0.143 kg/s and 0.505/0.499 kg of hydrogen inventory. To interpret their magnitudes, define $D_p$ as the volume-weighted space--time RMS of $p_{\rm ref}(t,x)-p_{\rm ref}(0,x)$ and $D_h=\max_t|\mathcal I_{h,\rm ref}(t)-\mathcal I_{h,\rm ref}(0)|$. Both use the finest retained MUSCL--SSPRK2 control (level 6) at 1-s outputs over 0--320 s. Pressure uses the common 25-m locations; hydrogen inventory is integrated over every native spatial point. Mass-flow differences are normalized by the prescribed 20-kg/s withdrawal.
+
+\setcounter{table}{27}
+\begin{table}[htbp]\centering\small
+\caption{Normalized paired transport-treatment sensitivities at $\Delta x=6.25$ m and $\Delta t=0.25$ s. These are differences between transport discretizations, not exact-solution errors. $E_p$, $E_M$ and $E_h$ denote the paired RMS differences.}
+\label{tab:sm-composition-normalized}
+\begin{tabular}{lrrrrr}\toprule
+Supply ramp & $D_p$ (Pa) & $100E_p/D_p$ & $100E_M/20$ & $D_h$ (kg) & $100E_h/D_h$\\\midrule
+60 s & 48.9 & 17.0 & 0.599 & 124.1 & 0.406\\
+2 s & 80.9 & 14.8 & 0.714 & 128.7 & 0.388\\\bottomrule
+\end{tabular}\end{table}
+
+The hydrogen scale covers the complete 0--320-s response, not only the imposed supply-ramp interval. Using level 5 instead of level 6 changes the smooth-ramp pressure percentage from 17.0\% to 17.0\% at the reported precision, but changes the rapid-ramp value from 14.8\% to 19.3\% ($D_p=62.0$ Pa at level 5). The latter sensitivity is consistent with the insufficiently converged rapid-ramp pressure reference; normalization does not resolve that limitation. The flow and hydrogen-inventory percentages provide separate scales and do not establish an overall accuracy tolerance for the coupled solution.
+
+\subsection{Species balance versus inventory accuracy}
+
+Let $\Phi_T$ denote net external hydrogen inflow integrated over the transport step, $\Phi_{\rm trap}$ the corresponding trapezoidal integral from accepted hydraulic states, $m_T$ the transported mass, and $m_{\rm EOS}$ the mass obtained from the accepted pressure and composition. The decomposition is
+\begin{equation}
+ \mathcal I_{h,\rm EOS}^{n+1}-\mathcal I_{h,\rm EOS}^{n}-\Phi_{\rm trap}
+ =R_{\rm FV}+R_{\rm junction}+(\Phi_T-\Phi_{\rm trap})
+ +\sum_{e,j}w_{h,ej}^{n+1}(m_{{\rm EOS},ej}-m_{T,ej}).
+\end{equation}
+Across all 59 runs, the finite-volume hydrogen residual remains below $1.24\times10^{-12}$~kg per step, the decomposition residual below $1.28\times10^{-12}$~kg, and the minimum transported mass is 1.23~kg. The maximum absolute cumulative physical hydrogen-balance discrepancy at 320 s is 0.228~kg; its maximum over the 1-s output times is 0.373~kg. The largest single-step discrepancy is 0.312~kg in the ideal-step stress test. These nonzero post-coupling terms are retained separately from the conservative transport balance. Small conservation residuals do not establish accurate local composition, pressure, mass flow or stored inventory.
+
+
+\FloatBarrier
+\setcounter{figure}{4}
+\begin{figure}[htbp]\revisioncolor\centering
+\includegraphics[width=155mm]{r1-composition-profiles.pdf}
+\caption{Hydrogen mole fraction and mass flow along B--D at 160 s. Original transport and the two SSPRK2 controls share the same hydraulic discretization. The fine MUSCL solution is a numerical comparator, not an exact reference.}
+\label{sm:fig-composition-profiles}\end{figure}
+\setcounter{figure}{5}
+\begin{figure}[htbp]\revisioncolor\centering
+\includegraphics[width=155mm]{r1-composition-refinement.pdf}
+\caption{Joint-refinement differences from the finest MUSCL--RK2 calculation for 60-s and 2-s ramps. Pressure-reference sensitivities are 0.608 and 38.3 Pa RMS, respectively; decreasing differences from the selected finest solution do not establish asymptotic convergence.}
+\label{sm:fig-composition-refinement}\end{figure}
+\FloatBarrier
+\setcounter{table}{28}
+\begin{table}[htbp]\revisioncolor
+\centering\small
+\caption{RMS differences between transport treatments on the identical hydraulic grid ($\Delta x=6.25$ m, $\Delta t=0.25$ s). Spatial: upwind--RK2 versus MUSCL--RK2; temporal: original upwind versus upwind--RK2. These are sensitivities, not exact-solution errors.}\label{tab:r1-mixture-paired}
+\begin{tabular}{llrrrr}
+\toprule
+Forcing & Comparison & $p$ (Pa) & $M$ (kg s$^{-1}$) & $y_h$ & $\mathcal I_h$ (kg)\\
+\midrule
+60-s ramp & Spatial & 8.33 & 0.12 & 0.00898 & 0.505\\
+60-s ramp & Temporal & 0.364 & 0.00605 & 0.000422 & 0.0463\\
+ideal step & Spatial & 32.4 & 0.144 & 0.0106 & 0.499\\
+ideal step & Temporal & 589 & 0.325 & 0.000593 & 0.053\\
+2-s ramp & Spatial & 12 & 0.143 & 0.0106 & 0.499\\
+2-s ramp & Temporal & 16.1 & 0.012 & 0.000587 & 0.0479\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+
+\begingroup\footnotesize\setlength{\tabcolsep}{3pt}
+\setcounter{table}{29}
+\begin{longtable}{llrrrrrr}
+\caption{Coupled refinement: RMS differences from the refined MUSCL--RK2 comparator. $\Delta t=\Delta x/25$ in SI units. These sampled differences do not establish a common asymptotic order.}\label{tab:r1-mixture-refinement}\\
+\toprule
+Forcing & Transport & $\Delta x$ (m) & $p$ (Pa) & $M$ (kg s$^{-1}$) & $y_h$ & $\mathcal I_h$ (kg) & $E_{I,\infty}$ (kg)\\
+\midrule\endfirsthead
+\toprule
+Forcing & Transport & $\Delta x$ (m) & $p$ (Pa) & $M$ (kg s$^{-1}$) & $y_h$ & $\mathcal I_h$ (kg) & $E_{I,\infty}$ (kg)\\
+\midrule\endhead
+60-s ramp & Original & 25 & 20.2 & 0.266 & 0.0211 & 1.85 & 4.33\\
+60-s ramp & Original & 12.5 & 14.3 & 0.203 & 0.0157 & 1.06 & 2.76\\
+60-s ramp & Original & 6.25 & 10.3 & 0.147 & 0.011 & 0.598 & 1.72\\
+60-s ramp & Original & 3.12 & 7.18 & 0.097 & 0.00717 & 0.33 & 1.02\\
+60-s ramp & Original & 1.56 & 4.67 & 0.0592 & 0.00436 & 0.177 & 0.573\\
+60-s ramp & Original & 0.781 & 2.86 & 0.0338 & 0.00249 & 0.0924 & 0.307\\
+60-s ramp & Upwind--RK2 & 25 & 19.6 & 0.273 & 0.0216 & 1.86 & 4.39\\
+60-s ramp & Upwind--RK2 & 12.5 & 14.3 & 0.209 & 0.0161 & 1.08 & 2.81\\
+60-s ramp & Upwind--RK2 & 6.25 & 10.5 & 0.152 & 0.0113 & 0.61 & 1.76\\
+60-s ramp & Upwind--RK2 & 3.12 & 7.4 & 0.101 & 0.00744 & 0.339 & 1.05\\
+60-s ramp & Upwind--RK2 & 1.56 & 4.87 & 0.062 & 0.00455 & 0.183 & 0.595\\
+60-s ramp & Upwind--RK2 & 0.781 & 3 & 0.0356 & 0.00261 & 0.0959 & 0.321\\
+60-s ramp & MUSCL--RK2 & 25 & 42 & 0.205 & 0.0134 & 0.841 & 2.23\\
+60-s ramp & MUSCL--RK2 & 12.5 & 12 & 0.113 & 0.00691 & 0.331 & 0.961\\
+60-s ramp & MUSCL--RK2 & 6.25 & 6.3 & 0.0518 & 0.00284 & 0.112 & 0.343\\
+60-s ramp & MUSCL--RK2 & 3.12 & 3.35 & 0.0232 & 0.00112 & 0.0341 & 0.116\\
+60-s ramp & MUSCL--RK2 & 1.56 & 1.5 & 0.0094 & 0.000404 & 0.011 & 0.038\\
+60-s ramp & MUSCL--RK2 & 0.781 & 0.608 & 0.003 & 0.000115 & 0.00318 & 0.0103\\
+ideal step & Original & 25 & $5.53\times10^3$ & 2.64 & 0.0304 & 2.14 & 5.58\\
+ideal step & Original & 12.5 & 727 & 0.481 & 0.0254 & 1.21 & 3.7\\
+ideal step & Original & 6.25 & 529 & 0.378 & 0.0209 & 0.693 & 2.55\\
+ideal step & Original & 3.12 & 427 & 0.318 & 0.0169 & 0.403 & 1.74\\
+ideal step & Original & 1.56 & 361 & 0.262 & 0.0133 & 0.236 & 1.18\\
+ideal step & Original & 0.781 & 330 & 0.218 & 0.0102 & 0.137 & 0.777\\
+ideal step & Upwind--RK2 & 25 & $4.16\times10^3$ & 2 & 0.0308 & 2.14 & 5.63\\
+ideal step & Upwind--RK2 & 12.5 & 334 & 0.38 & 0.0258 & 1.22 & 3.74\\
+ideal step & Upwind--RK2 & 6.25 & 149 & 0.298 & 0.0213 & 0.701 & 2.6\\
+ideal step & Upwind--RK2 & 3.12 & 117 & 0.24 & 0.0172 & 0.411 & 1.78\\
+ideal step & Upwind--RK2 & 1.56 & 98 & 0.19 & 0.0136 & 0.241 & 1.21\\
+ideal step & Upwind--RK2 & 0.781 & 90.2 & 0.148 & 0.0104 & 0.141 & 0.802\\
+ideal step & MUSCL--RK2 & 25 & $3.97\times10^3$ & 1.9 & 0.0238 & 1.07 & 3.5\\
+ideal step & MUSCL--RK2 & 12.5 & 287 & 0.285 & 0.0178 & 0.479 & 1.88\\
+ideal step & MUSCL--RK2 & 6.25 & 139 & 0.191 & 0.0128 & 0.218 & 1.06\\
+ideal step & MUSCL--RK2 & 3.12 & 103 & 0.13 & 0.00873 & 0.098 & 0.573\\
+ideal step & MUSCL--RK2 & 1.56 & 77.6 & 0.081 & 0.0053 & 0.0412 & 0.282\\
+ideal step & MUSCL--RK2 & 0.781 & 54 & 0.042 & 0.00241 & 0.0137 & 0.106\\
+2-s ramp & Original & 6.25 & 108 & 0.282 & 0.0208 & 0.666 & 2.5\\
+2-s ramp & Original & 1.56 & 65 & 0.181 & 0.0133 & 0.229 & 1.16\\
+2-s ramp & Original & 0.781 & 60.6 & 0.14 & 0.0101 & 0.134 & 0.77\\
+2-s ramp & Upwind--RK2 & 6.25 & 101 & 0.287 & 0.0212 & 0.68 & 2.55\\
+2-s ramp & Upwind--RK2 & 1.56 & 64.7 & 0.186 & 0.0135 & 0.238 & 1.2\\
+2-s ramp & Upwind--RK2 & 0.781 & 60.7 & 0.144 & 0.0104 & 0.139 & 0.797\\
+2-s ramp & MUSCL--RK2 & 6.25 & 100 & 0.18 & 0.0128 & 0.205 & 1.02\\
+2-s ramp & MUSCL--RK2 & 1.56 & 57.4 & 0.0756 & 0.00525 & 0.0415 & 0.271\\
+2-s ramp & MUSCL--RK2 & 0.781 & 38.3 & 0.0366 & 0.00237 & 0.0146 & 0.101\\
+\bottomrule
+\end{longtable}
+\endgroup
+
+\setcounter{table}{30}
+\begin{table}[htbp]\revisioncolor
+\centering\small
+\caption{RMS sensitivity of the refined comparator. Joint refinement compares MUSCL--RK2 at $(0.78125\,\mathrm{m},0.03125\,\mathrm{s})$ and $(0.390625\,\mathrm{m},0.015625\,\mathrm{s})$. Treatment comparison uses the latter grid for both methods. Sharp-front pressure differences remain reference-sensitive.}\label{tab:r1-mixture-reference}
+\begin{tabular}{llrrrr}
+\toprule
+Forcing & Comparison & $p$ (Pa) & $M$ (kg s$^{-1}$) & $y_h$ & $\mathcal I_h$ (kg)\\
+\midrule
+60-s ramp & MUSCL refinement & 0.608 & 0.003 & 0.000115 & 0.00318\\
+60-s ramp & Original / MUSCL & 1.71 & 0.0184 & 0.00135 & 0.0474\\
+ideal step & MUSCL refinement & 54 & 0.042 & 0.00241 & 0.0137\\
+ideal step & Original / MUSCL & 296 & 0.187 & 0.00739 & 0.0796\\
+2-s ramp & MUSCL refinement & 38.3 & 0.0366 & 0.00237 & 0.0146\\
+2-s ramp & Original / MUSCL & 58.5 & 0.104 & 0.00737 & 0.0776\\
+2-s ramp & Upwind-RK2 / MUSCL & 58.6 & 0.107 & 0.0076 & 0.0808\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+}
+
+\FloatBarrier
+\clearpage
+\change{
+\section{Supporting geometries, parameter tables and regime analyses}
+\label{sm:extra:section}
+This section collects the geometries, full inputs, auxiliary refinements and regime analyses supporting the main article. It retains the additional evidence behind the selected comparisons, including conditions without a demonstrated accuracy or cost advantage. Sections S1--S9 contain the proof assumptions, detailed mass balances, numerical references and uncertainty analyses.
+
+\FloatBarrier
+\subsection{Analytical-junction geometry and public-gas refinement}
+The heterogeneous ideal-junction verification uses the geometry in Fig.~\ref{sm:extra:fig:extra-star-geometry}. Its exact wave field and nodal-error results are given in the main article; the complete proof assumptions remain in Section~\ref{sup:sec-ideal-proof}.
+\setcounter{figure}{6}
+\begin{figure}[htbp]\revisioncolor\centering
+\includegraphics[width=137mm]{network-heterogeneous-star-detail.pdf}
+\caption{Heterogeneous three-pipe verification geometry; arrows indicate flow directed outward from the common junction.}
+\label{sm:extra:fig:extra-star-geometry}\end{figure}
+
+The \href{https://github.com/kaarthiksundar/GasTranSim.jl/tree/24101886a208932ec22a0630b64684e4a2aa51a9/examples/data/8-node}{eight-node GasTranSim benchmark}~\cite{gyrya2019} provides geometry, initial conditions and boundaries (Table~\ref{sm:extra:tab:public-pipes}). Elevations are zero; prescribed-ratio compressors have zero storage and no fuel/performance maps. Node~1 pressure is 3.447378645 MPa. Node~3/5 withdrawals and compressor ratios are linearly interpolated over 24 h (the boundary histories shown in the main article).
+
+\setcounter{table}{31}
+\begin{table}[htbp]\revisioncolor\centering\small
+\caption{Public-network inputs: initial NG flows $M_0$; hydrogen uses $\change{\sigma_H}M_0$, with $\change{\sigma_H}$ defined below. Compressor connections C1: $1\to6$, C2: $2\to7$, C3: $4\to8$ have initial pressure ratios 1.529, 1.112 and 1.220.}
+\label{sm:extra:tab:public-pipes}
+\begin{tabular}{llrrrr}\toprule
+Pipe&Nodes&$L$ (km)&$D$ (m)&$f_D$&$M_0$ (kg/s)\\\midrule
+P1&$6\to2$&20&0.9144&0.010&300\\
+P2&$7\to3$&70&0.9144&0.010&233.761562\\
+P3&$3\to4$&10&0.9144&0.010&83.761562\\
+P4&$2\to4$&60&0.6350&0.015&66.238438\\
+P5&$8\to5$&80&0.9144&0.010&150\\\bottomrule
+\end{tabular}
+\end{table}
+
+\change{The ideal-isothermal EOS uses $T=288.706$ K, $R=8.314$ J mol$^{-1}$ K$^{-1}$, fixed Darcy factors and NG/H$_2$ molar masses 0.017376/0.00201588 kg mol$^{-1}$, giving wave speeds approximately 372/1090 m/s. Both solvers share continuous steady-state $p^2(x)$ initial profiles. Hydrogen flows and withdrawals scale by $\sigma_H=\sqrt{0.00201588/0.017376}$ to preserve initial pressure and Mach number, retaining boundary-history timing but not matching energy delivery.}
+
+Separate temporal and spatial refinements support second-order PRC convergence for both fluids (Fig.~\ref{sm:extra:fig:core-convergence}). Full sequences are specified in Section S6.1.
+
+\setcounter{figure}{7}
+\begin{figure}[htbp]\revisioncolor\centering
+\includegraphics[width=150mm]{network-convergence-combined.pdf}
+\caption{Temporal/spatial PRC refinement: successive-solution RMS differences at identical node--time samples, plotted against the finer step/spacing. Dotted lines indicate second order.}
+\label{sm:extra:fig:core-convergence}\end{figure}
+
+The independently refined staggered-grid reference has observed order one and estimated RMS errors of 103/211 Pa for NG/H$_2$. Finest PRC discrepancies, 105/220 Pa, approach that resolution; PRC self-orders are 2.00 in time and space (Section S6.1).
+
+\FloatBarrier
+\subsection{Water-network and valve geometry}
+TNET3 geometry and operation follow the \href{https://github.com/gandresr/ptsnet/blob/0b5c562518372f45aa3248c58544da0cd23d3368/publication/networks/TNET3.inp}{published PTSNet benchmark}~\cite{ptsnet2022} (Fig.~\ref{sm:extra:fig:water-topology}). The 20-s event retains inherited wave speeds, three fixed heads, $g=9.807$ m/s$^2$, fixed Darcy factors and $d_v(H)=d_v^0\sqrt{\max(H-z_v,0)/(H_v^0-z_v)}$. Constant-speed quadratic pump curves and valve resistances match EPANET; controls and tank-level evolution are inactive.
+
+\setcounter{figure}{8}
+\begin{figure}[htbp]\revisioncolor\centering
+\includegraphics[width=137mm]{network-tnet3-detail.pdf}\par\medskip
+\includegraphics[width=137mm]{network-tnet3-valve-detail.pdf}
+\caption{TNET3/V179: three fixed heads, five evaluation locations. V179 separates 416-A/B pressures. Coincident device nodes are separated visually; unmarked crossings are not junctions.}
+\label{sm:extra:fig:water-topology}\end{figure}
+
+Initial momentum/nodal residuals are $6.24\times10^{-12}$ m/$6.44\times10^{-8}$ m$^3$/s. Across 25 unforced 20-s checks, maximum all-grid-point head drift is 0.479 mm. Only V179 changes through normalized conductance $c_v$: $c_v=1-0.5(10s^3-15s^4+6s^5)$, $s=(t-1)/t_c\in[0,1]$, with $t_c=5$ or 0.5 s and endpoint values held outside the ramp.
+
+At J30/J16/J20/J45/J90, RMS and both head extrema must satisfy $\max\{0.01\;\mathrm m,r\max_t|H_{\rm ref}(t)-H_{\rm ref}(0)|\}$, with $r=0.02/0.05$ for slow/fast events. Raw heads are used without unforced-trajectory subtraction; sampling and reference checks follow the common-error computational-cost comparison in the main article.
+
+\FloatBarrier
+\subsection{Field-network pipe inputs (external records)}
+The field geometry is not distributed in this archive. Its omission does not affect the public and synthetic network definitions.
+
+\subsection{Real-gas network geometry and fixed-grid cost}
+The star/loop tests use smooth 1-MPa pressure pulses from stationary 5-MPa rest states for NG and H$_2$, with $f=0$ or $0.01$, zero gravity, unit efficiency and unchanged crossed Darcy quadrature. Geometry and full inputs are in Fig.~\ref{sm:extra:fig:pc-network-topologies} and Sections S3 and S6.2.
+
+\setcounter{figure}{9}
+\begin{figure}[htbp]\revisioncolor\centering
+\includegraphics[width=150mm]{pc-network-topologies.pdf}
+\caption{Schematic real-gas networks, Darcy $f=0/0.01$. Squares: prescribed pressure; circles: ideal junctions; arrows: positive flow.}
+\label{sm:extra:fig:pc-network-topologies}
+\end{figure}
+
+\change{The nonlinear junction residual is denoted by $\mathcal N$. Gas Newton residuals satisfy $\|\mathcal N\|_\infty/(\epsilon_a+\epsilon_r M_*)<0.05$, with $M_*$ the maximum of 1 kg/s, old pipe/compressor flow magnitudes and new prescribed withdrawals. Public-gas, cost and field runs use $(\epsilon_a,\epsilon_r)=(10^{-9}\,\mathrm{kg/s},10^{-10})$; strict cross-code runs use $(10^{-10}\,\mathrm{kg/s},10^{-12})$. Line search allows 40 backtracks, rejecting pressures outside the positive-pressure/EOS domain.}
+
+The separate fixed-grid nonlinear-wave comparison uses 512 reaches and identical physical inputs. Increasing nominal CFL from 1 to 8 reduces original-PRC/PC-PRC integration cost by factors of 7.45/7.55, with the pressure and inventory errors in Table~\ref{sm:extra:tab:fixed-grid-cfl}. The property correction leaves constant-property dispersion unchanged.
+
+\setcounter{table}{33}
+\begin{table}[htbp]\revisioncolor\centering\small
+\caption{Fixed-grid nonlinear real-gas wave (512 reaches): nominal CFL, common-time pressure errors, physical inventory defect and seven-block median integration time. All entries meet 1000/5000-Pa RMS/maximum and 0.1\% inventory limits. Actual maximum CFL: approximately 1.03/8.22.}
+\label{sm:extra:tab:fixed-grid-cfl}
+\setlength{\tabcolsep}{7pt}
+\begin{tabular}{llrrrr}\toprule
+Method&CFL&RMS (Pa)&Max (Pa)&Mass (\%)&Time (ms)\\\midrule
+Original PRC&1&53.6&127&0.00284&78.8\\
+Original PRC&8&658&2800&0.0227&10.6\\
+PC-PRC&1&6.89&17.9&$1.12\times10^{-5}$&153\\
+PC-PRC&8&489&1300&$1.57\times10^{-5}$&20.3\\\bottomrule
+\end{tabular}\end{table}
+
+\FloatBarrier
+\subsection{Hydropower boundary conditions and time-step refinement}
+Three shutdown tests at \c{C}atalan unit 3 begin at 52.8 MW~\cite{selek2004catalan}. The 520-m penstock is shown in Fig.~(see the companion article) and Table~\ref{sm:extra:tab:catalan-inputs}. Digitized gate-opening and electrical-frequency histories prescribe runner-map operation; the inlet-pressure curve is the comparison observable. This reproduces the hydraulic response under prescribed machine motion, without validating coupled rotor--governor dynamics.
+
+
+
+\setcounter{table}{34}
+\begin{table}[htbp]\revisioncolor
+\centering
+\caption{Reported penstock inputs~\cite{selek2004catalan}: Darcy $f=0.025$, entrance loss $K=0.05$, reservoir/tailwater heads $H_r/H_t=119.0/64.1$ m, runner diameter $D_r=3.87$ m, inlet elevation $z_u=61.0$ m, and $g=9.81$ m/s$^2$.}
+\label{sm:extra:tab:catalan-inputs}
+\begin{tabular}{lrrrrrrr}
+\toprule
+Section & 1 & 2 & 3 & 4 & 5 & 6 & 7\\
+\midrule
+$L$ (m) & 10 & 10 & 10 & 240 & 220 & 10 & 20\\
+$D$ (m) & 5.5 & 5.5 & 5.5 & 5.5 & 5.5 & 5.5 & 4.5\\
+$c$ (m/s) & 823 & 800 & 864 & 800 & 823 & 823 & 921\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The original PRC equations with exact condensation are coupled to the published boundary laws:
+\begin{equation}
+\begin{aligned}
+ H_{\rm in}&=H_r-\frac{(1+K)Q_{\rm in}^{2}}{2gA_{\rm in}^{2}},\\
+ H_n&=H_u+\frac{Q^2}{2gA_7^2}-H_t,\\
+ Q&=D_r^2\sqrt{H_n}\,Q_{11}(n_{11},\phi),\\
+ n_{11}&=\frac{nD_r}{\sqrt{H_n}}.
+\end{aligned}
+\label{sm:extra:eq:catalan-boundaries}
+\end{equation}
+\change{Here $n$ is runner speed (rpm), $\phi$ is gate angle (degrees), $H_n$ is net head (m), $Q_{11}$ has units m$^{1/2}$/s and $n_{11}$ has units m$^{1/2}$/min. Reported pressure head is $H_u-z_u$.} Successive sections share piezometric head, following the source study. Runner-map interpolation and prescribed-history processing are specified in Section S7.2; pipe characteristics remain interpolation-free.
+
+The sweep fixes physical inputs and the 5-m mesh (104 reaches), targeting maximum CFL 2, 5, 10 and 20 with slight step adjustment to preserve event end times. Halving $\Delta t$ at 10 m changes head by 0.050--0.052 m RMS; coupled-refinement differences remain below the measurement-comparison errors. The source-data reading and unquantified instrument/boundary uncertainties are treated in Section S7.2.
+
+
+
+At maximum CFL approximately 20, step counts fall 21.6--21.7-fold, with maximum-head changes $\le0.132$ m and RMSE increases $\le0.029$ m. Computational-step minimum heads rise by 0.61/1.36/0.74 m for load rejection/emergency shutdown/quick stop. Baseline-relative RMS and maximum differences reach 0.395/1.83 m, mainly after the rapid decline. Characteristic and turbine residuals remain below $2.9\times10^{-13}$ and $2.0\times10^{-9}$ m$^3$/s, respectively.
+
+\FloatBarrier
+\setcounter{table}{35}
+\begin{table}[htbp]\revisioncolor\centering\small
+\caption{\c{C}atalan fixed-mesh time-step sweep (heads in metres). RMSE uses uniform 0.01-s digitized-data samples; $\delta H_{\rm rms}$ uses the 5-m/0.005-s PRC baseline.}
+\label{sm:extra:tab:catalan-cfl}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}\toprule
+\multicolumn{7}{@{}l}{\textit{Larger steps on the same 104-reach mesh}}\\
+Test & $\alpha_{\max}$ & $\Delta t$ (s) & Steps & $H_{\max}$ & RMSE & $\delta H_{\rm rms}$\\\midrule
+Load rejection & 9.99 & 0.0542 & 461 & 87.4 & 2.37 & 0.146\\
+ & 19.9 & 0.108 & 231 & 87.4 & 2.40 & 0.238\\
+Emergency shutdown & 10.0 & 0.0543 & 402 & 95.3 & 3.08 & 0.173\\
+ & 20.0 & 0.109 & 201 & 95.2 & 3.09 & 0.395\\
+Quick stop & 9.98 & 0.0542 & 406 & 96.7 & 1.83 & 0.211\\
+ & 20.0 & 0.108 & 203 & 96.6 & 1.84 & 0.360\\\bottomrule
+\end{tabular*}\par\smallskip
+\begin{minipage}{\linewidth}\footnotesize
+$t_c$: nominal closure time. Baseline step counts are 5000/4364/4400. Refinement compares PRC $(10\,\mathrm m,0.01\,\mathrm s)$ and $(5\,\mathrm m,0.005\,\mathrm s)$. Measured peaks use complete digitized curves; computed maxima use the original time steps.
+\end{minipage}
+\end{table}
+
+\subsection{Synthetic turbine and rotor coupling}
+\label{sm:extra:sec:synthetic-turbine}
+Coupled verification uses distinct turbine-side pressures, four nodes and two pipes (Fig.~\ref{sm:extra:fig:network-hydro-synthetic}): reservoir heads 400/300 m, lengths 1000/200 m, diameter 1 m, wave speed 1000 m/s and 20/7 reaches. EPANET 2.2 initializes $Q=0.81671393$ m$^3$/s and fixed $f=0.01348183$; $\rho=998.2$ kg/m$^3$, $g=9.81$ m/s$^2$. Replacing the equivalent EPANET loss link with the turbine boundary preserves physical-pipe initial heads/flows.
+
+\setcounter{figure}{11}
+\begin{figure}[htbp]\revisioncolor
+\centering
+\includegraphics[width=137.00mm]{network-synthetic-turbine-detail.pdf}
+\caption{Synthetic turbine circuit: two physical pipes connect reservoirs to distinct turbine-side nodes. Turbine/rotor equations replace the EPANET equivalent loss link before integration; the link contributes no pipe volume.}
+\label{sm:extra:fig:network-hydro-synthetic}
+\end{figure}
+
+\begin{samepage}
+Define $n_{11}=nD_r/\sqrt{H_T}$, $Q_{11}=Q/(D_r^2\sqrt{H_T})$, $T_{11}=T_h/(\rho D_r^3H_T)$ and $n=60\omega/(2\pi)$ rpm, with total-head difference $H_T$. The synthetic map is
+\begin{equation}
+ Q_{11}=yq_0,\qquad
+ T_{11}=yt_0(2-x),\qquad x=n_{11}/n_0,
+ \label{sm:extra:eq:synthetic-map}
+\end{equation}
+\end{samepage}
+Load torque vanishes over 0.20--0.22 s, followed by linear gate closure over 0.30--3.00 s. Closed-gate flow and torque vanish; governor and shaft drag are absent. Map constants, initial efficiency, inertia and interpolation range are in Section S6.6.
+
+\setcounter{figure}{12}
+\begin{figure}[htbp]\revisioncolor
+\centering
+\includegraphics[width=150mm]{synthetic-turbine-response.pdf}
+\caption{Synthetic turbine: inlet piezometric head (a), rotor speed (b), with 27 reaches, the same map and all output samples. The marker indicates gate closure following load rejection.}
+\label{sm:extra:fig:synthetic-turbine-response}
+\end{figure}
+
+The rotor speed reaches 11.3 rad/s and the inlet head reaches 472.7 m. After gate closure, pressure waves persist while the rotor speed remains constant (Fig.~\ref{sm:extra:fig:synthetic-turbine-response}). For $\Delta t=0.02,0.01,0.005$ s, the head RMS errors are 0.347/0.214/0.141 m and the speed RMS errors are $2.52\times10^{-5}/6.60\times10^{-6}/1.38\times10^{-6}$ rad/s, evaluated against the 0.0025-s history at shared times over 0--6 s. Pressure refinement does not exhibit a consistent second-order range. The gate-slope changes at 0.30 and 3.00 s violate the smoothness assumptions of the ideal-network result (Section~\ref{sup:sec-ideal-proof}), and the largest differences occur during subsequent reflections. Because the discharge map is independent of speed, rotor motion does not feed back into the flow. The head drift during a 6-s unforced hold is $5.97\times10^{-12}$ m.
+
+
+\begin{samepage}
+\change{In the synthetic maps, $y$ is normalized gate opening, $x$ is normalized runner speed, $Q_{11}$ has units m$^{1/2}$/s, $n_{11}$ has units m$^{1/2}$/min, and $T_{11}=T_h/(\rho D_r^3H_T)$ has units m/s$^2$. A separate constant-map rotor test} recovers orders 2.00/2.00 against the piecewise-exponential torque-balance solution. Inputs, time steps and errors are provided in Section S6.6.\par\end{samepage}
+
+Multiplying the trapezoidal torque balance by mean speed gives
+\begin{equation}
+ \tfrac12 I[(\omega^{n+1})^2-(\omega^n)^2]
+ =\Delta t\,\bar\omega(\bar T_h-\bar T_e-c_\omega\bar\omega).
+ \label{sm:extra:eq:rotor-discrete-work}
+\end{equation}
+Bars denote arithmetic step means; maximum coupled work residual is $6.57\times10^{-7}$ J. This identity differs from trapezoidal endpoint-power quadrature.
+
+\FloatBarrier
+\subsection{Composition-transport implementation tests}
+Seven tests on the five topologies in Fig.~\ref{sm:extra:fig:mixture-networks} verify implementation consistency, with maximum pressure disagreement $1.03\times10^{-6}$ Pa. Section S6.3 gives inputs, tolerances and species-balance checks.
+
+\setcounter{figure}{13}
+\begin{figure}[htbp]\revisioncolor
+\centering
+\includegraphics[width=137mm]{network-mixture-family-detail.pdf}
+\caption{Mixture tests: (a) forward flow, three conditions; (b) reversed stored orientation; (c) compression; (d) merging; (e) antiparallel loop. Arrows indicate stored positive flow; inputs are in Section S6.3.}
+\label{sm:extra:fig:mixture-networks}
+\end{figure}
+
+Exact-advection and coupled single-pipe tests confirm the transport scheme's first-order behaviour; a sharp front converges more slowly. Complete norms and physical species-inventory defects are retained in Section S6.3.
+
+The physical species residual separates transport and EOS updates:
+\begin{equation}
+ R_h=\sum_i w_{h,i}^*(m_i'-m_i^{\rm FV})
+ +(I_h^{\rm FV}-I_h^{\rm trap})+R_h^{\rm junction}+R_h^{\rm FV}.
+ \label{sm:extra:eq:species-split-audit}
+\end{equation}
+Here $m_i'$ and $m_i^{\rm FV}$ are accepted EOS and transported masses, respectively; $I_h$ is net external H$_2$ input with the indicated quadrature. The last terms are junction and transport closure residuals. This diagnostic leaves trajectories unchanged; first-order transport accuracy is assessed separately from fixed-composition hydraulics.
+
+\FloatBarrier
+\subsection{Candidate scans and external implicit comparison}
+Figure~\ref{sm:extra:fig:cost-summary} preserves the original candidate scans. Water panels use the worst error-to-tolerance ratio; gas panels use pressure RMS divided by the reference RMS pressure change $D_p$. The gas open symbols fail the 0.1\% whole-network inventory criterion. The later randomized timing and additional pipewise screening, rather than these historical gas timings, determine the selected performance results in the main article. Complete candidate and timing records are in Sections S5--S6.
+
+\setcounter{figure}{14}
+\begin{figure}[htbp]\revisioncolor\centering
+\includegraphics[width=150mm]{imoc-matched-error-cost.pdf}
+\caption{Original candidate scans: water shows worst error/tolerance; gas shows pressure RMS/$D_p$. Open gas symbols fail the 0.1\% global inventory criterion. Markers/ranges show medians/observed extrema, not confidence intervals. Panels (a--d) contain 3, 3, 15 and 18 configurations; hydrogen uses the extended 5-km scan, others their stated candidate sets.}
+\label{sm:extra:fig:cost-summary}\end{figure}
+
+Figure~\ref{sm:extra:fig:implicit-box-cost} displays the external implicit comparison whose equations, candidate sets, error criteria and randomized timing tables are specified in Section S8. It distinguishes the original and refined time-step selections, both retimed in the same 20 blocks. Under the refined search, PRC is faster for the NG pipewise criterion; Implicit FDM is faster in the other three conditions.
+
+\setcounter{figure}{15}
+\begin{figure}[t]\revisioncolor
+\centering
+\includegraphics[width=150mm]{r1-implicit-comparison-cost.pdf}
+\caption{Paired Implicit FDM/PRC integration-time ratios for original and refined time-step selections, retimed in the same 20 randomized blocks. Markers show medians and bars interquartile ranges. Ratios above one favour PRC. Section S8 gives criteria, selected steps and terminal-inventory checks.}
+\label{sm:extra:fig:implicit-box-cost}
+\end{figure}
+
+\FloatBarrier
+\subsection{Event resolution, propagation and reflection}
+The constant-property dispersion relation in the main article relates CFL, event duration $t_c$, front resolution $N_f=ct_c/\Delta x$ and traversed cells $n_x$:
+\begin{equation}
+\xi=\frac{(\alpha^2-1)n_x}{N_f^3},\qquad
+\frac{N_f}{\alpha}=\frac{t_c}{\Delta t}
+\label{sm:extra:eq:regime-xi}
+\end{equation}
+Fourier synthesis propagates a unit front over 50 cells. Thirteen direct PRC checks agree within $1.5\times10^{-11}$ of imposed amplitude; sweep and error sampling are specified in Section S6.7. For $N_f/\alpha\ge4$ and $10^{-7}\le|\xi|\le10^{-2}$,
+\begin{equation}
+ \varepsilon_1\simeq
+ \begin{cases}
+ 0.16|\xi|^{1/3},&\text{linear ramp},\\
+ 0.44|\xi|^{2/3},&\text{half-cosine ramp}.
+ \end{cases}
+ \label{sm:extra:eq:regime-fits}
+\end{equation}
+Smoother fronts permit larger time steps (Fig.~\ref{sm:extra:fig:regime-map}). The fits describe a single traverse. Network-error bounds and spatial convergence orders require separate analysis because refinement changes both $n_x$ and $N_f$.
+
+\setcounter{figure}{16}
+\begin{figure}[htbp]\revisioncolor\centering
+\includegraphics[width=150.00mm]{imoc-regime-map.pdf}
+\caption{Single-traverse dispersion over 50 cells: (a) linear-ramp maximum error, 2/5/10\% contours; open circles: direct checks; gold dashes: four front samples; vertical dots: CFL one. (b) Front-shape dependence and small-error fits.}
+\label{sm:extra:fig:regime-map}\end{figure}
+
+A running-maximum error envelope is constructed from 300 logarithmically spaced CFL values between 1 and 60 and evaluated only at those values. At $N_f=200$, the 2\% error limit gives a maximum CFL of 13.67, compared with 17.71 from the fit. Inverting the fit at 5\% and 10\% would exceed its fitted range.
+
+For the 2507-reach water network, $N_f$ ranges from 327 to 436 for the slow event and from 32.7 to 43.6 for the fast event. The accepted time steps resolve these events with 27.3 and 21.8 time intervals, respectively. The local 2\% and 5\% error contours give CFL limits of 31--43 and 3.9--5.8, corresponding to maximum network CFL estimates of 40.8 and 5.2. The map therefore admits CFL 32 and 4, whereas the network RMS and extrema criteria admit 16 and 2 and exclude 32 and 4. These differences require direct evaluation of the network response to its quintic valve-conductance history and repeated reflections.
+
+\FloatBarrier
+A reservoir--pipe--withdrawal test closes flow instantaneously or linearly: 20 cells, $L=1000$ m, $D=0.5$ m, $c=1000$ m/s, $Q_0=0.5$ m$^3$/s, $f=0.02$, $\Gamma=fLu_0/(2Dc)=0.0509$, $u_0=Q_0/A$. The same-mesh $\alpha=1$ reference is interpolated to tested times over $0\le t\le t_c+8L/c$ (closure and two periods).
+
+At $\alpha=2,5,10$, step-input RMSE is 33.2--45.0\% of $\Delta H_J=cQ_0/(gA)$, versus 0.23--1.76\% for $N_f=400$ (Fig.~\ref{sm:extra:fig:regimeclos}a). A 400-cell linear orifice-valve opening stroke gives 0.13, 0.37 and 0.73\%; opening and flow-front resolutions differ. Increasing length, hence $\Gamma$, at fixed diameter, initial velocity, friction and cell count reduces accumulated error (Fig.~\ref{sm:extra:fig:regimeclos}b).
+
+\setcounter{figure}{17}
+\begin{figure}[htbp]\revisioncolor
+\centering
+\includegraphics[width=150.00mm]{imoc-regime-closure.pdf}
+\caption{Reflecting pipe; head RMSE/$\Delta H_J$: (a) prescribed-withdrawal (solid) and orifice-valve (dashed) strokes; (b) friction sweep for step/20-cell ramp. Reference: CFL one, same mesh. Lines join computed cases.}
+\label{sm:extra:fig:regimeclos}
+\end{figure}
+
+Friction shortens wave persistence without correcting dispersion. Front resolution explains the slower water event's greater speedup and also constrains rapid hydrogen disturbances; mixtures additionally require advective resolution.
+
+\FloatBarrier
+
+\FloatBarrier
+\subsection{Acoustic response and storage at matched wave speed}
+\label{sm:extra:sec:matched-a}
+Water and ideal-isothermal hydrogen are compared in a periodic 1000-m pipe: $D=0.5$ m, 64 reaches, $p_0=5$ MPa and $c=1091.191$ m/s. At 288.706 K, hydrogen has $\rho_h=4.19922$ kg/m$^3$; water has $\rho_w=1001.287$ kg/m$^3$ and wall-coupled speed $c$. Both have finite effective compliance. Linearized $u=M/(A\rho_0)$ (water: $Q/A$) and $\delta p$ satisfy
+\begin{equation}
+\delta p_t+\rho_0c^2u_x=0,\qquad
+u_t+\rho_0^{-1}\delta p_x=0.
+\label{sm:extra:eq:matched-acoustics}
+\end{equation}
+Scaling pressure by $\rho_0c\widehat u$ removes density from the equations and PRC discretization. From $\delta p=\widehat p\cos(2\pi x/L)$ and zero flow, CFL 1, 2, 4 and 8 are tested over 5.25 transits (approximately 4.81 s), matching $\widehat u=0.1$ m/s or $\widehat p=10$ kPa. Normalized histories agree within $7.57\times10^{-11}$ in both sets. Over all 64 nodes and computational times, RMS $(p-p_{\rm exact})/\widehat p$ for water is below $3.3\times10^{-12}$ at CFL one and 0.0229, 0.112 and 0.412 at CFL 2, 4 and 8 (Fig.~\ref{sm:extra:fig:matched-a}).
+
+\setcounter{figure}{18}
+\begin{figure}[htbp]\revisioncolor\centering
+\includegraphics[width=137mm]{network-acoustic-ring-detail.pdf}\\[3mm]
+\includegraphics[width=150.00mm]{matched-a-comparison.pdf}
+\caption{Periodic same-speed comparison: (a) pressure at $x=0$ versus common dimensional time; water lines and hydrogen symbols coincide after impedance normalization. (b) Space--time RMS error against the exact standing wave, independent of imposed amplitude basis.}
+\label{sm:extra:fig:matched-a}\end{figure}
+
+Dimensional response nevertheless differs:
+\begin{equation}
+\widehat p=\rho_0c\widehat u=\frac{c\widehat M}{A},\qquad
+\frac{\Delta m}{V}=\frac{\Delta p}{c^2},\qquad
+\frac{\Delta m}{m_0}=\frac{\Delta p}{\rho_0c^2}.
+\label{sm:extra:eq:matched-storage}
+\end{equation}
+Here $V,m_0$ denote reference volume and mass; liquid storage includes wall compliance. Water's effective modulus is 238 times that of hydrogen (Table~\ref{sm:extra:tab:matched-a}). At the same wave speed, equal velocity amplitudes therefore produce different pressure amplitudes, whereas equal mass-flow amplitudes produce the same pressure amplitude. A given pressure increment produces the same mass increment per unit volume in both fluids, but a larger relative inventory change in hydrogen because its initial inventory is smaller.
+
+\setcounter{table}{36}
+\begin{table}[htbp]\revisioncolor\centering\small
+\caption{Same-wave-speed response from Eq.~\eqref{sm:extra:eq:matched-storage}. Inventory applies a uniform 10-kPa pressure increment to reference states: local constitutive storage including water-wall compliance, not net standing-wave mass changes.}
+\label{sm:extra:tab:matched-a}
+\begin{tabular}{lrr}\toprule
+Quantity&Water&Hydrogen\\\midrule
+Density (kg/m$^3$)&$1.00\times10^3$&4.20\\
+Effective modulus $\rho_0c^2$ (MPa)&1190&5.00\\
+Pressure amplitude for $\widehat u=0.1$ m/s (kPa)&109&0.458\\
+Inventory increment for 10 kPa (kg/m$^3$)&0.00840&0.00840\\
+Relative inventory increment (\%)&0.000839&0.200\\\bottomrule
+\end{tabular}\end{table}
+
+HEOS hydrogen has isothermal/isentropic speeds near 1120/1340 m/s at this state~\cite{leachman2009,bell2014}. The ideal-isothermal comparison shows that the normalized acoustic discretization is common to both fluids; nonlinear and thermal responses are outside this comparison.
+
+In the public NG/H$_2$ comparison at 20 s, hydrogen's relative physical-mass defect is 10.1 times NG's, versus 1.17 dimensionally. The initial-inventory ratio $m_{0,h}/m_{0,\rm NG}=0.116$ largely explains this amplification and the smaller accepted hydrogen step (the physical-storage identity and common-error cost comparison in the main article). Even with identical boundary timing, the fluids can have different friction-source histories. Relative inventory accuracy can therefore determine the time step when the dimensional defects are comparable.
+
+}
+
+
+\clearpage
+\begingroup\revisioncolor
+\section{Applicability of the physical models}
+\label{sm:applicability}
+The diagnostics below describe the regimes represented by the retained calculations. They distinguish operational pressure comparisons from numerical tests of specified equations. They do not change the PRC spatial relations, source quadrature, property tables or simulated trajectories.
+
+\subsection{Velocity and forcing scales}
+For gas, $u=M/(\rho A)$ and $\mathrm{Ma}_T=|u|/c_T$, where $c_T^2=(\partial p/\partial\rho)_{T,\boldsymbol{x}}$ is the isothermal derivative at fixed composition. For water, $u=Q/A$ and the effective wave speed is $a_w$. The one-way acoustic time of a pipe is $L/c_T$ or $L/a_w$. A range over individual pipes in a looped network is not a network-path travel time.
+
+\setcounter{table}{37}
+\begin{table}[htbp]\centering\revisioncolor\small
+\setlength{\tabcolsep}{4pt}
+\caption{Gas velocity and acoustic scales. Operating-network and refinement maxima include the initial state and all accepted steps at every grid point. PC-PRC entries are maxima over each refinement family. Times for variable-property convergence controls use the reference-state derivative.}
+\label{sm:tab-gas-applicability}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{40mm}>{\raggedright\arraybackslash}p{27mm}>{\raggedright\arraybackslash}p{31mm}>{\raggedright\arraybackslash}p{47mm}@{}}\toprule
+Case & Maximum $\mathrm{Ma}_T$ & Pipe acoustic time (s) & Forcing and purpose\\\midrule
+Public NG & 0.0576 & 26.9--215 & 3600-s finite ramps; numerical benchmark\\
+Public H$_2$ & 0.0614 & 9.16--73.3 & Same ramps; numerical benchmark\\
+Source-free PC-PRC NG, star / loop & 0.301 / 0.288 & 2.48--3.72 / 1.86--4.34 & 6.21-s pulse support; numerical convergence\\
+Source-free PC-PRC H$_2$, star / loop & 0.251 / 0.241 & 0.718--1.08 / 0.539--1.26 & 1.80-s pulse support; numerical convergence\\
+Darcy PC-PRC NG / H$_2$ & 0.163 / 0.139 & Same respective geometries & Same pulses; $f=0.01$ numerical convergence\\
+Travelling-wave friction control & 0.295 & 3.10 & Periodic initial wave; source diagnostic\\
+Mean-flow friction control & 0.484 & 3.10 & $M_0=1000$ kg/s; source diagnostic\\\bottomrule
+\end{tabular}\end{table}
+
+The public NG/H$_2$ speeds are 371.7/1091.2 m/s. Their shortest finite ramps last 16.7/49.1 times the longest individual-pipe acoustic time. The composition controls in Section S9 have a sampled maximum $\mathrm{Ma}_T=0.00676$; their output is coarser than the computational grid and time step, so that value is not an all-step maximum.
+
+The finite-amplitude source-free tests and high-flow friction controls in Table~\ref{sm:tab-gas-applicability} are deliberately separated from the operating cases. They assess consistency, propagation and source treatment within the reduced equations. Their convergence rates do not validate low-Mach or isothermal modelling for physical transients at those amplitudes.
+
+\setcounter{table}{38}
+\begin{table}[htbp]\centering\revisioncolor\small
+\setlength{\tabcolsep}{4pt}
+\caption{Water-model scales and the coverage of retained diagnostics. Gauge pressure head is $H-z$. A bound or an initial value is distinguished from a transient maximum.}
+\label{sm:tab-water-applicability}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{31mm}>{\raggedright\arraybackslash}p{36mm}>{\raggedright\arraybackslash}p{39mm}>{\raggedright\arraybackslash}p{39mm}@{}}\toprule
+Case & Velocity-to-wave-speed ratio & Acoustic and forcing times & Minimum gauge head (m)\\\midrule
+TNET3, slow / fast & Initial maximum 0.00472 & Individual pipes 0.0153--3.13 s; ramps 5 / 0.5 s & 3.924 / 3.750; all grid points and steps\\
+\c{C}atalan, three tests & Initial maximum 0.00714; transient upper bound 0.0144 & Series path 0.637 s; closures 19 / 15.5 / 14.5 s & 52.00 / 52.53 / 51.44; turbine inlet only\\
+Synthetic turbine & Transient maximum 0.00105 & Series path 1.20 s; load removal 0.02 s, gate closure 2.7 s & 289.09; all grid points and steps\\\bottomrule
+\end{tabular}\end{table}
+
+\FloatBarrier
+TNET3's prescribed speeds range from 864 to 1197 m/s. Its complete transient flow field was not retained, so the table reports only the initial velocity ratio; pressure minima were accumulated over all grid points and steps. The corresponding fine-MOC minima are 3.924/3.745 m. In \c{C}atalan, the seven-segment, 520-m penstock has $\sum_e L_e/a_{w,e}=0.637$ s. Published closure durations are 22.7--29.8 one-way trips; this does not exclude reflected components on shorter time scales. Within each test, the discharge $Q_0$ is initially common to all seven segments. Together with the all-step maximum flow departure, it gives the conservative bound
+\begin{equation}
+\max_{e,i,n}\frac{|Q_{e,i}^n|}{A_ea_{w,e}}
+\leq\frac{|Q_0|+\max_{e,i,n}|Q_{e,i}^n-Q_0|}{\min_e(A_ea_{w,e})}.
+\label{sm:eq-water-velocity-bound}
+\end{equation}
+This is an upper bound, not an observed velocity maximum. The synthetic-turbine quantities cover every stored grid point at every step of the reference run in Section~\ref{sm:extra:sec:synthetic-turbine}.
+
+\FloatBarrier
+\subsection{Convective momentum and the gas thermal closure}
+The reduced gas-network equations belong to a hierarchy of physical models~\cite{gyrya2019,domschke2022box}. To separate convective flux scaling from propagation error, consider a uniform-area pipe at fixed temperature and composition. With mass flux per area $\phi=\rho u$, the homogeneous full isothermal equations are
+\begin{equation}
+\partial_t\begin{pmatrix}\rho\\\phi\end{pmatrix}
++\partial_x\begin{pmatrix}\phi\\\phi^2/\rho+p(\rho)\end{pmatrix}=0,
+\qquad
+J=\begin{pmatrix}0&1\\c_T^2-u^2&2u\end{pmatrix}.
+\label{sm:eq-full-gas-jacobian}
+\end{equation}
+Here $J$ is the flux Jacobian; its eigenvalues are $u\pm c_T$. Omitting the convective momentum flux gives $\pm c_T$. About a uniform subcritical state, the downstream/upstream travel times are $L/(c_T+u)$ and $L/(c_T-u)$, compared with $L/c_T$ in the reduced model. The leading relative correction is therefore first order in $\mathrm{Ma}_T$.
+
+The convective-to-pressure flux ratio is instead
+\begin{equation}
+\frac{\rho u^2}{p}=\mathrm{Ma}_T^2\frac{\rho c_T^2}{p}.
+\label{sm:eq-convective-flux-scale}
+\end{equation}
+The final factor is one for an ideal isothermal gas, but need not be one for a real gas. This scale is not a bound on the ratio of spatial derivatives or on pressure-perturbation and arrival-time errors. The small operating-case ratios thus characterize the regime without establishing that omitted convection is below the numerical pressure tolerances used for accuracy--cost comparisons. No full-versus-reduced momentum comparison is inferred from these diagnostics.
+
+The thermal closure is a separate issue. For fixed composition, define
+\begin{equation}
+c_T^2=\left(\frac{\partial p}{\partial\rho}\right)_{T,\boldsymbol{x}},
+\qquad
+c_s^2=\left(\frac{\partial p}{\partial\rho}\right)_{s,\boldsymbol{x}},
+\label{sm:eq-thermal-speeds}
+\end{equation}
+where $s$ is specific entropy. An EOS supplies thermodynamic properties~\cite{leachman2009,bell2014}, but the physical process determines which derivative is appropriate. In particular, $c_T$ and $c_s$ can differ at zero mean velocity. Rapid compression/expansion, gas heating and gas--wall--environment heat exchange can alter pressure, temperature and inventory; a coupled thermal pipeline model treats these effects explicitly~\cite{uilhoorn2009}.
+
+The supplied cases do not specify sufficient gas--wall heat-transfer coefficients, wall and environmental thermal properties, or thermal boundary histories to calculate a defensible relaxation time. Neither a small $\mathrm{Ma}_T$ nor forcing slower than an acoustic transit establishes constant temperature. PC-PRC improves sampling of the isothermal density derivative, while retaining that physical closure. The rapid H$_2$ convergence and matched-wave-speed studies must consequently be read as numerical comparisons for the specified models.
+
+\subsection{Water compliance, friction and single-phase scope}
+Water's effective wave speed represents liquid compressibility and elastic pipe-wall compliance. No separate wall-motion or viscoelastic state is solved. In both the gas and water equations, quasi-steady Darcy friction uses the instantaneous bulk flow without wall-shear memory; its physical error is not measured by the velocity-to-wave-speed ratio. Unsteady friction, wall dynamics and cavitation can change attenuation, waveform shape and timing~\cite{bergant2008}. A closure lasting many acoustic transits can still generate shorter reflected components; the time ratios in Table~\ref{sm:tab-water-applicability} do not eliminate those mechanisms.
+
+The absolute-pressure margin to vapour pressure is
+\begin{equation}
+p_{\rm abs}-p_v(T)=p_{\rm atm}+\rho_w g(H-z)-p_v(T).
+\label{sm:eq-vapour-margin}
+\end{equation}
+Here $p_v(T)$ is the temperature-dependent vapour pressure. Positive computed gauge heads in the retained TNET3 and synthetic-turbine runs are consistent with a single-phase nonboiling liquid under their atmospheric-pressure convention. A numerical vapour margin is not assigned without the liquid temperature and atmospheric pressure. These results neither cover other operating events nor validate cavity dynamics. The \c{C}atalan output establishes a positive inlet pressure but not the minimum throughout the penstock. As described in the main article, prescribed gate and speed histories make that comparison a hydraulic-response reproduction, not a validation of coupled governor and rotor prediction.
+
+Finally, the frictional order study isolates discretization effects under the chosen quasi-steady source. Its reduced rates cannot be attributed to omitted unsteady friction, since both the tested method and its reference use the same closure. Similarly, observed waveform disagreement cannot be uniquely assigned to a friction model when reconstructed boundaries and turbine characteristics also contribute. The accuracy--cost comparisons hold these physical choices fixed and measure the numerical error within that scope.
+\endgroup
+
+\begin{thebibliography}{99}
+
+\bibitem{koo2022} \change{B. Koo, A novel implicit method of characteristics using pressure-referenced correction for transient flow in natural gas pipelines, J. Nat. Gas Sci. Eng. 104 (2022) 104665. \url{https://doi.org/10.1016/j.jngse.2022.104665}.}
+
+\bibitem{strand1994} \change{B. Strand, Summation by parts for finite difference approximations for $d/dx$,
+J. Comput. Phys. 110 (1994) 47--67.
+\href{https://doi.org/10.1006/jcph.1994.1005}{doi:10.1006/jcph.1994.1005}.}
+
+\bibitem{carpenter1994} \change{M.H. Carpenter, D. Gottlieb, S. Abarbanel, Time-stable boundary conditions for finite-difference schemes solving hyperbolic systems: Methodology and application to high-order compact schemes,
+J. Comput. Phys. 111 (1994) 220--236.
+\href{https://doi.org/10.1006/jcph.1994.1057}{doi:10.1006/jcph.1994.1057}.}
+
+\bibitem{koo2023blend} \change{B. Koo, Y. Ha, H. Kwon, Preliminary evaluation of hydrogen blending into high-pressure natural gas pipelines through hydraulic analysis, Energy 268 (2023) 126639. \url{https://doi.org/10.1016/j.energy.2023.126639}.}
+
+\bibitem{selek2004catalan} \change{B. Selek, M.S. Kirkg{\"o}z, Z. Selek, Comparison of computed water hammer pressures with test results for the \c{C}atalan power plant in Turkey, Can. J. Civ. Eng. 31(1) (2004) 78--85. \url{https://doi.org/10.1139/l03-071}.}
+
+\bibitem{domschke2022box} \change{P. Domschke, O. Kolb, J. Lang, Fast and reliable transient simulation and continuous optimization of large-scale gas networks, Math. Methods Oper. Res. 95 (2022) 475--501. \url{https://doi.org/10.1007/s00186-021-00765-7}.}
+
+\bibitem{shu1988} \change{C.-W. Shu, S. Osher, Efficient implementation of essentially non-oscillatory shock-capturing schemes, J. Comput. Phys. 77 (1988) 439--471. \url{https://doi.org/10.1016/0021-9991(88)90177-5}.}
+
+\bibitem{zalesak1979} \change{S.T. Zalesak, Fully multidimensional flux-corrected transport algorithms for fluids, J. Comput. Phys. 31 (1979) 335--362. \url{https://doi.org/10.1016/0021-9991(79)90051-2}.}
+
+\bibitem{gyrya2019} \change{V. Gyrya, A. Zlotnik, An explicit staggered-grid method for numerical simulation of large-scale natural gas pipeline networks, Appl. Math. Model. 65 (2019) 34--51. \url{https://doi.org/10.1016/j.apm.2018.07.051}.}
+
+\bibitem{ptsnet2022} \change{G. Ria\~no-Brice\~no, B.R. Hodges, L. Sela, PTSNet: A Parallel Transient Simulator for Water Transport Networks based on vectorization and distributed computing, Environ. Model. Softw. 158 (2022) 105554. \url{https://doi.org/10.1016/j.envsoft.2022.105554}.}
+
+\bibitem{leachman2009} \change{J.W. Leachman et al., Fundamental Equations of State for Parahydrogen, Normal Hydrogen, and Orthohydrogen, J. Phys. Chem. Ref. Data 38(3) (2009) 721--748. \url{https://doi.org/10.1063/1.3160306}.}
+
+\bibitem{bell2014} \change{I.H. Bell et al., Pure and Pseudo-pure Fluid Thermophysical Property Evaluation and the Open-Source Thermophysical Property Library CoolProp, Ind. Eng. Chem. Res. 53(6) (2014) 2498--2508. \url{https://doi.org/10.1021/ie4033999}.}
+
+\bibitem{uilhoorn2009} \change{F.E. Uilhoorn, Dynamic behaviour of non-isothermal compressible natural gases mixed with hydrogen in pipelines, Int. J. Hydrog. Energy 34(16) (2009) 6722--6729. \url{https://doi.org/10.1016/j.ijhydene.2009.06.062}.}
+
+\bibitem{bergant2008} \change{A. Bergant et al., Parameters affecting water-hammer wave attenuation, shape and timing---Part 2: Case studies, J. Hydraul. Res. 46(3) (2008) 382--391. \url{https://doi.org/10.3826/jhr.2008.2847}.}
+
+\end{thebibliography}
+
+\end{document}

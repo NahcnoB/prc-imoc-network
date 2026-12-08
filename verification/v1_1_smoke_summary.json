@@ -1,0 +1,966 @@
+{
+  "status": "passed",
+  "environment": {
+    "system": "Darwin",
+    "release": "25.6.0",
+    "machine": "arm64",
+    "python": "3.12.16"
+  },
+  "tests": [
+    {
+      "name": "compact_tests",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_including_output_s": 1.502628124988405,
+      "command": [
+        "./build/compact_tests"
+      ]
+    },
+    {
+      "name": "epanet_tests",
+      "status": "skipped external EPANET",
+      "returncode": 77,
+      "elapsed_including_output_s": 0.5876345419965219,
+      "command": [
+        "./build/epanet_tests"
+      ]
+    },
+    {
+      "name": "gas_composition_tests",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_including_output_s": 0.5873020830040332,
+      "command": [
+        "./build/gas_composition_tests"
+      ]
+    },
+    {
+      "name": "gas_gravity_tests",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_including_output_s": 0.7914745419984683,
+      "command": [
+        "./build/gas_gravity_tests"
+      ]
+    },
+    {
+      "name": "gas_initial_tests",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_including_output_s": 0.777096417004941,
+      "command": [
+        "./build/gas_initial_tests"
+      ]
+    },
+    {
+      "name": "gas_io_tests",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_including_output_s": 0.7765077920048498,
+      "command": [
+        "./build/gas_io_tests"
+      ]
+    },
+    {
+      "name": "gas_properties_tests",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_including_output_s": 0.6073629170132335,
+      "command": [
+        "./build/gas_properties_tests"
+      ]
+    },
+    {
+      "name": "gas_real_eos_tests",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_including_output_s": 0.6404613749764394,
+      "command": [
+        "./build/gas_real_eos_tests"
+      ]
+    },
+    {
+      "name": "gas_tests",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_including_output_s": 0.6103838749986608,
+      "command": [
+        "./build/gas_tests"
+      ]
+    },
+    {
+      "name": "gl2_tests",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_including_output_s": 0.6854065000079572,
+      "command": [
+        "./build/gl2_tests"
+      ]
+    },
+    {
+      "name": "hydro_tests",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_including_output_s": 0.599829208018491,
+      "command": [
+        "./build/hydro_tests"
+      ]
+    },
+    {
+      "name": "io_tests",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_including_output_s": 0.6180917909950949,
+      "command": [
+        "./build/io_tests"
+      ]
+    },
+    {
+      "name": "moc_network_tests",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_including_output_s": 0.6123721660114825,
+      "command": [
+        "./build/moc_network_tests"
+      ]
+    },
+    {
+      "name": "physics_tests",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_including_output_s": 1.4414745419926476,
+      "command": [
+        "./build/physics_tests"
+      ]
+    },
+    {
+      "name": "prc_network_devices_tests",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_including_output_s": 0.6311762499972247,
+      "command": [
+        "./build/prc_network_devices_tests"
+      ]
+    },
+    {
+      "name": "prc_tests",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_including_output_s": 0.6816127080237493,
+      "command": [
+        "./build/prc_tests"
+      ]
+    },
+    {
+      "name": "prc_turbine_tests",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_including_output_s": 0.7127932499861345,
+      "command": [
+        "./build/prc_turbine_tests"
+      ]
+    },
+    {
+      "name": "research_tests",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_including_output_s": 0.6071247499785386,
+      "command": [
+        "./build/research_tests"
+      ]
+    },
+    {
+      "name": "solver_tests",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_including_output_s": 0.6326105000043754,
+      "command": [
+        "./build/solver_tests"
+      ]
+    },
+    {
+      "name": "steady_tests",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_including_output_s": 0.6053158340218943,
+      "command": [
+        "./build/steady_tests"
+      ]
+    },
+    {
+      "name": "turbine_tests",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_including_output_s": 0.61362725001527,
+      "command": [
+        "./build/turbine_tests"
+      ]
+    },
+    {
+      "name": "composition_unit",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_including_output_s": 0.6013293330033775,
+      "command": [
+        "./experiments/composition_diffusion/build/composition_unit_tests"
+      ]
+    },
+    {
+      "name": "ng_star_prc_f0",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_including_output_s": 0.634890416986309,
+      "command": [
+        "./experiments/pc_network/harness/network_runner",
+        "--fluid",
+        "ng",
+        "--topology",
+        "star",
+        "--m",
+        "1",
+        "--cfl",
+        "1",
+        "--mode",
+        "prc",
+        "--friction",
+        "0",
+        "--end-tau",
+        "4",
+        "--output-tau",
+        "2,4",
+        "--out",
+        "./verification/smoke/ng_star_prc_f0"
+      ]
+    },
+    {
+      "name": "ng_star_pc_f0",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_including_output_s": 0.01638854100019671,
+      "command": [
+        "./experiments/pc_network/harness/network_runner",
+        "--fluid",
+        "ng",
+        "--topology",
+        "star",
+        "--m",
+        "1",
+        "--cfl",
+        "1",
+        "--mode",
+        "pc",
+        "--friction",
+        "0",
+        "--end-tau",
+        "4",
+        "--output-tau",
+        "2,4",
+        "--out",
+        "./verification/smoke/ng_star_pc_f0"
+      ]
+    },
+    {
+      "name": "ng_star_prc_f0.01",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_including_output_s": 0.013884165993658826,
+      "command": [
+        "./experiments/pc_network/harness/network_runner",
+        "--fluid",
+        "ng",
+        "--topology",
+        "star",
+        "--m",
+        "1",
+        "--cfl",
+        "1",
+        "--mode",
+        "prc",
+        "--friction",
+        "0.01",
+        "--end-tau",
+        "4",
+        "--output-tau",
+        "2,4",
+        "--out",
+        "./verification/smoke/ng_star_prc_f0.01"
+      ]
+    },
+    {
+      "name": "ng_star_pc_f0.01",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_including_output_s": 0.01533525000559166,
+      "command": [
+        "./experiments/pc_network/harness/network_runner",
+        "--fluid",
+        "ng",
+        "--topology",
+        "star",
+        "--m",
+        "1",
+        "--cfl",
+        "1",
+        "--mode",
+        "pc",
+        "--friction",
+        "0.01",
+        "--end-tau",
+        "4",
+        "--output-tau",
+        "2,4",
+        "--out",
+        "./verification/smoke/ng_star_pc_f0.01"
+      ]
+    },
+    {
+      "name": "ng_loop_prc_f0",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_including_output_s": 0.01465504101361148,
+      "command": [
+        "./experiments/pc_network/harness/network_runner",
+        "--fluid",
+        "ng",
+        "--topology",
+        "loop",
+        "--m",
+        "1",
+        "--cfl",
+        "1",
+        "--mode",
+        "prc",
+        "--friction",
+        "0",
+        "--end-tau",
+        "4",
+        "--output-tau",
+        "2,4",
+        "--out",
+        "./verification/smoke/ng_loop_prc_f0"
+      ]
+    },
+    {
+      "name": "ng_loop_pc_f0",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_including_output_s": 0.01746187498793006,
+      "command": [
+        "./experiments/pc_network/harness/network_runner",
+        "--fluid",
+        "ng",
+        "--topology",
+        "loop",
+        "--m",
+        "1",
+        "--cfl",
+        "1",
+        "--mode",
+        "pc",
+        "--friction",
+        "0",
+        "--end-tau",
+        "4",
+        "--output-tau",
+        "2,4",
+        "--out",
+        "./verification/smoke/ng_loop_pc_f0"
+      ]
+    },
+    {
+      "name": "ng_loop_prc_f0.01",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_including_output_s": 0.013093541987473145,
+      "command": [
+        "./experiments/pc_network/harness/network_runner",
+        "--fluid",
+        "ng",
+        "--topology",
+        "loop",
+        "--m",
+        "1",
+        "--cfl",
+        "1",
+        "--mode",
+        "prc",
+        "--friction",
+        "0.01",
+        "--end-tau",
+        "4",
+        "--output-tau",
+        "2,4",
+        "--out",
+        "./verification/smoke/ng_loop_prc_f0.01"
+      ]
+    },
+    {
+      "name": "ng_loop_pc_f0.01",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_including_output_s": 0.017491291975602508,
+      "command": [
+        "./experiments/pc_network/harness/network_runner",
+        "--fluid",
+        "ng",
+        "--topology",
+        "loop",
+        "--m",
+        "1",
+        "--cfl",
+        "1",
+        "--mode",
+        "pc",
+        "--friction",
+        "0.01",
+        "--end-tau",
+        "4",
+        "--output-tau",
+        "2,4",
+        "--out",
+        "./verification/smoke/ng_loop_pc_f0.01"
+      ]
+    },
+    {
+      "name": "public_ng_prc",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_including_output_s": 0.60784587499802,
+      "command": [
+        "./experiments/implicit_comparison/runner",
+        "--case",
+        "./experiments/public_gas_mass_audit/inputs/ng",
+        "--method",
+        "prc",
+        "--dt",
+        "1",
+        "--duration",
+        "120",
+        "--output",
+        "./verification/smoke/public_ng_prc"
+      ]
+    },
+    {
+      "name": "public_ng_moc",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_including_output_s": 0.01056020800024271,
+      "command": [
+        "./experiments/implicit_comparison/runner",
+        "--case",
+        "./experiments/public_gas_mass_audit/inputs/ng",
+        "--method",
+        "moc",
+        "--dt",
+        "1",
+        "--duration",
+        "120",
+        "--output",
+        "./verification/smoke/public_ng_moc"
+      ]
+    },
+    {
+      "name": "public_ng_box",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_including_output_s": 0.021546583011513576,
+      "command": [
+        "./experiments/implicit_comparison/runner",
+        "--case",
+        "./experiments/public_gas_mass_audit/inputs/ng",
+        "--method",
+        "box",
+        "--dt",
+        "1",
+        "--duration",
+        "120",
+        "--output",
+        "./verification/smoke/public_ng_box"
+      ]
+    },
+    {
+      "name": "mass_ng_prc",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_including_output_s": 0.6220262499991804,
+      "command": [
+        "./experiments/public_gas_mass_audit/runner_diagnostic",
+        "--case",
+        "./experiments/public_gas_mass_audit/inputs/ng",
+        "--method",
+        "prc",
+        "--dt",
+        "1",
+        "--duration",
+        "120",
+        "--output",
+        "./verification/smoke/mass_ng_prc",
+        "--audit"
+      ]
+    },
+    {
+      "name": "mass_ng_moc",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_including_output_s": 0.021920458995737135,
+      "command": [
+        "./experiments/public_gas_mass_audit/runner_diagnostic",
+        "--case",
+        "./experiments/public_gas_mass_audit/inputs/ng",
+        "--method",
+        "moc",
+        "--dt",
+        "1",
+        "--duration",
+        "120",
+        "--output",
+        "./verification/smoke/mass_ng_moc",
+        "--audit"
+      ]
+    },
+    {
+      "name": "h2_star_prc_f0",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_including_output_s": 0.013888124987715855,
+      "command": [
+        "./experiments/pc_network/harness/network_runner",
+        "--fluid",
+        "h2",
+        "--topology",
+        "star",
+        "--m",
+        "1",
+        "--cfl",
+        "1",
+        "--mode",
+        "prc",
+        "--friction",
+        "0",
+        "--end-tau",
+        "4",
+        "--output-tau",
+        "2,4",
+        "--out",
+        "./verification/smoke/h2_star_prc_f0"
+      ]
+    },
+    {
+      "name": "h2_star_pc_f0",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_including_output_s": 0.014171792019624263,
+      "command": [
+        "./experiments/pc_network/harness/network_runner",
+        "--fluid",
+        "h2",
+        "--topology",
+        "star",
+        "--m",
+        "1",
+        "--cfl",
+        "1",
+        "--mode",
+        "pc",
+        "--friction",
+        "0",
+        "--end-tau",
+        "4",
+        "--output-tau",
+        "2,4",
+        "--out",
+        "./verification/smoke/h2_star_pc_f0"
+      ]
+    },
+    {
+      "name": "h2_star_prc_f0.01",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_including_output_s": 0.012836500012781471,
+      "command": [
+        "./experiments/pc_network/harness/network_runner",
+        "--fluid",
+        "h2",
+        "--topology",
+        "star",
+        "--m",
+        "1",
+        "--cfl",
+        "1",
+        "--mode",
+        "prc",
+        "--friction",
+        "0.01",
+        "--end-tau",
+        "4",
+        "--output-tau",
+        "2,4",
+        "--out",
+        "./verification/smoke/h2_star_prc_f0.01"
+      ]
+    },
+    {
+      "name": "h2_star_pc_f0.01",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_including_output_s": 0.013336042000446469,
+      "command": [
+        "./experiments/pc_network/harness/network_runner",
+        "--fluid",
+        "h2",
+        "--topology",
+        "star",
+        "--m",
+        "1",
+        "--cfl",
+        "1",
+        "--mode",
+        "pc",
+        "--friction",
+        "0.01",
+        "--end-tau",
+        "4",
+        "--output-tau",
+        "2,4",
+        "--out",
+        "./verification/smoke/h2_star_pc_f0.01"
+      ]
+    },
+    {
+      "name": "h2_loop_prc_f0",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_including_output_s": 0.013847333990270272,
+      "command": [
+        "./experiments/pc_network/harness/network_runner",
+        "--fluid",
+        "h2",
+        "--topology",
+        "loop",
+        "--m",
+        "1",
+        "--cfl",
+        "1",
+        "--mode",
+        "prc",
+        "--friction",
+        "0",
+        "--end-tau",
+        "4",
+        "--output-tau",
+        "2,4",
+        "--out",
+        "./verification/smoke/h2_loop_prc_f0"
+      ]
+    },
+    {
+      "name": "h2_loop_pc_f0",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_including_output_s": 0.01721737498883158,
+      "command": [
+        "./experiments/pc_network/harness/network_runner",
+        "--fluid",
+        "h2",
+        "--topology",
+        "loop",
+        "--m",
+        "1",
+        "--cfl",
+        "1",
+        "--mode",
+        "pc",
+        "--friction",
+        "0",
+        "--end-tau",
+        "4",
+        "--output-tau",
+        "2,4",
+        "--out",
+        "./verification/smoke/h2_loop_pc_f0"
+      ]
+    },
+    {
+      "name": "h2_loop_prc_f0.01",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_including_output_s": 0.013898584002163261,
+      "command": [
+        "./experiments/pc_network/harness/network_runner",
+        "--fluid",
+        "h2",
+        "--topology",
+        "loop",
+        "--m",
+        "1",
+        "--cfl",
+        "1",
+        "--mode",
+        "prc",
+        "--friction",
+        "0.01",
+        "--end-tau",
+        "4",
+        "--output-tau",
+        "2,4",
+        "--out",
+        "./verification/smoke/h2_loop_prc_f0.01"
+      ]
+    },
+    {
+      "name": "h2_loop_pc_f0.01",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_including_output_s": 0.023049375013215467,
+      "command": [
+        "./experiments/pc_network/harness/network_runner",
+        "--fluid",
+        "h2",
+        "--topology",
+        "loop",
+        "--m",
+        "1",
+        "--cfl",
+        "1",
+        "--mode",
+        "pc",
+        "--friction",
+        "0.01",
+        "--end-tau",
+        "4",
+        "--output-tau",
+        "2,4",
+        "--out",
+        "./verification/smoke/h2_loop_pc_f0.01"
+      ]
+    },
+    {
+      "name": "public_h2_prc",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_including_output_s": 0.014107750001130626,
+      "command": [
+        "./experiments/implicit_comparison/runner",
+        "--case",
+        "./experiments/public_gas_mass_audit/inputs/h2",
+        "--method",
+        "prc",
+        "--dt",
+        "1",
+        "--duration",
+        "120",
+        "--output",
+        "./verification/smoke/public_h2_prc"
+      ]
+    },
+    {
+      "name": "public_h2_moc",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_including_output_s": 0.014372708013979718,
+      "command": [
+        "./experiments/implicit_comparison/runner",
+        "--case",
+        "./experiments/public_gas_mass_audit/inputs/h2",
+        "--method",
+        "moc",
+        "--dt",
+        "1",
+        "--duration",
+        "120",
+        "--output",
+        "./verification/smoke/public_h2_moc"
+      ]
+    },
+    {
+      "name": "public_h2_box",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_including_output_s": 0.018009999999776483,
+      "command": [
+        "./experiments/implicit_comparison/runner",
+        "--case",
+        "./experiments/public_gas_mass_audit/inputs/h2",
+        "--method",
+        "box",
+        "--dt",
+        "1",
+        "--duration",
+        "120",
+        "--output",
+        "./verification/smoke/public_h2_box"
+      ]
+    },
+    {
+      "name": "mass_h2_prc",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_including_output_s": 0.018345916992984712,
+      "command": [
+        "./experiments/public_gas_mass_audit/runner_diagnostic",
+        "--case",
+        "./experiments/public_gas_mass_audit/inputs/h2",
+        "--method",
+        "prc",
+        "--dt",
+        "1",
+        "--duration",
+        "120",
+        "--output",
+        "./verification/smoke/mass_h2_prc",
+        "--audit"
+      ]
+    },
+    {
+      "name": "mass_h2_moc",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_including_output_s": 0.018667791999178007,
+      "command": [
+        "./experiments/public_gas_mass_audit/runner_diagnostic",
+        "--case",
+        "./experiments/public_gas_mass_audit/inputs/h2",
+        "--method",
+        "moc",
+        "--dt",
+        "1",
+        "--duration",
+        "120",
+        "--output",
+        "./verification/smoke/mass_h2_moc",
+        "--audit"
+      ]
+    },
+    {
+      "name": "box_algebra",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_including_output_s": 0.053492709004785866,
+      "command": [
+        "./experiments/implicit_comparison/runner",
+        "--case",
+        "./experiments/public_gas_mass_audit/inputs/ng",
+        "--output",
+        "./verification/smoke/box_algebra",
+        "--verify"
+      ]
+    },
+    {
+      "name": "composition_legacy",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_including_output_s": 0.6837593750096858,
+      "command": [
+        "./experiments/composition_diffusion/build/composition_runner",
+        "rapid",
+        "0",
+        "./verification/smoke/composition_legacy",
+        "forward"
+      ]
+    },
+    {
+      "name": "composition_upwind_rk2",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_including_output_s": 0.06257466701208614,
+      "command": [
+        "./experiments/composition_diffusion/build/composition_runner",
+        "rapid",
+        "0",
+        "./verification/smoke/composition_upwind_rk2",
+        "forward"
+      ]
+    },
+    {
+      "name": "composition_muscl_rk2",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_including_output_s": 0.06719237501965836,
+      "command": [
+        "./experiments/composition_diffusion/build/composition_runner",
+        "rapid",
+        "0",
+        "./verification/smoke/composition_muscl_rk2",
+        "forward"
+      ]
+    },
+    {
+      "name": "periodic_FrozenFoot",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_including_output_s": 0.6744234579964541,
+      "command": [
+        "./experiments/periodic_wave_cost/wave_runner",
+        "./experiments/periodic_wave_cost/heos.csv",
+        "FrozenFoot",
+        "32",
+        "32",
+        "1",
+        "./verification/smoke/periodic_FrozenFoot",
+        "0.1"
+      ]
+    },
+    {
+      "name": "periodic_SharedCellMidpoint",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_including_output_s": 0.01373391700326465,
+      "command": [
+        "./experiments/periodic_wave_cost/wave_runner",
+        "./experiments/periodic_wave_cost/heos.csv",
+        "SharedCellMidpoint",
+        "32",
+        "32",
+        "1",
+        "./verification/smoke/periodic_SharedCellMidpoint",
+        "0.1"
+      ]
+    },
+    {
+      "name": "periodic_SharedCellPredictorCorrector",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_including_output_s": 0.012058500025887042,
+      "command": [
+        "./experiments/periodic_wave_cost/wave_runner",
+        "./experiments/periodic_wave_cost/heos.csv",
+        "SharedCellPredictorCorrector",
+        "32",
+        "32",
+        "1",
+        "./verification/smoke/periodic_SharedCellPredictorCorrector",
+        "0.1"
+      ]
+    },
+    {
+      "name": "periodic_MOC",
+      "status": "passed",
+      "returncode": 0,
+      "elapsed_including_output_s": 0.009300459001678973,
+      "command": [
+        "./experiments/periodic_wave_cost/wave_runner",
+        "./experiments/periodic_wave_cost/heos.csv",
+        "MOC",
+        "32",
+        "32",
+        "1",
+        "./verification/smoke/periodic_MOC",
+        "0.1"
+      ]
+    }
+  ],
+  "tolerances": {
+    "PC_boundary_pa": 1e-05,
+    "PC_junction_kg_s": 1e-07,
+    "PC_mass_crosscheck_kg": 1e-07,
+    "composition_species_residual_kg": 1e-08,
+    "composition_split_identity_kg": 1e-08
+  },
+  "scope": "full compiled unit suite and short multi-fluid, conservation, composition and comparator functional runs",
+  "not_claimed": [
+    "all paper trajectories regenerated",
+    "all convergence rates reverified",
+    "matching historical timing",
+    "Linux verified unless run on Linux"
+  ]
+}

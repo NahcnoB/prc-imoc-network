@@ -1,0 +1,1011 @@
+{
+  "scope": "Unpublished local Yow reproduction overlay for v1.0.0; no base hydraulic files changed",
+  "base_doi": "10.5281/zenodo.24941359",
+  "files": [
+    {
+      "path": "PORTABILITY_AUDIT.json",
+      "bytes": 2055,
+      "sha256": "d15a4aa633468bacb212d59d5b947ffc19efb44277334de12febb709ad4c3554"
+    },
+    {
+      "path": "README-yow-delta.md",
+      "bytes": 3840,
+      "sha256": "9fd54e0b96d90923f68dec7e2d6d66a44488699f044a5ba5fc074cc2980f9086"
+    },
+    {
+      "path": "SOURCE_TRANSFORMATIONS.json",
+      "bytes": 55452,
+      "sha256": "ff2e4e7995ebcf0f0ead660c655266532d8e662c6d05dd68e04da2236a386aa1"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/plan.json",
+      "bytes": 9721,
+      "sha256": "672236f919c5f881e750ab9242e5bb287a849b218518731dc4fce8a5f4d09d63"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_prc_dt10p125/nodes.csv",
+      "bytes": 299296,
+      "sha256": "0eb8de5c4068bfbee808dfc617c0d28e1d1cb571854ab5863ac8f8cf97fbcc97"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_prc_dt10p125/pipes.csv",
+      "bytes": 358,
+      "sha256": "eaa056bc36370b4b69f9245a0868e8919fd5e9b42c7254dd9429956e0c7c1413"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_prc_dt10p125/timing.csv",
+      "bytes": 669,
+      "sha256": "5fbfb89485fd3507471c2a7e2623d47d2d514e337720f51d9889aaea2002297d"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_prc_dt11/nodes.csv",
+      "bytes": 298993,
+      "sha256": "2af0561e33856560e40d8fdee521684fa84e869a3446dade09cb1dcdb496da40"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_prc_dt11/pipes.csv",
+      "bytes": 360,
+      "sha256": "8542038c935c72c955723914bbe5ef7f0a4d9086445f925471c07bd06c3406ca"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_prc_dt11/timing.csv",
+      "bytes": 653,
+      "sha256": "f4504de2b5f8ccafd97bb2e76b781518efad8d06e22de3426d2b98d4c88e8c97"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_prc_dt18/nodes.csv",
+      "bytes": 298934,
+      "sha256": "6919c5c017c58a5e2170588207ea3dc16a7127469704d8f074d743918513ddad"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_prc_dt18/pipes.csv",
+      "bytes": 357,
+      "sha256": "d1ce01f35bc6e9e57c25ac8c037709ac5057152bc4e225d0589a7c9e77f9a23e"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_prc_dt18/timing.csv",
+      "bytes": 665,
+      "sha256": "5963c150e5d1f8e4887ca894f323c8beeae882978b2ac2f78c8c6517d71d91bf"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_prc_dt32/nodes.csv",
+      "bytes": 299028,
+      "sha256": "13c8880f092acd38f0e4ffcf163456daae96fea4c21df05d64818d5bace293f6"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_prc_dt32/pipes.csv",
+      "bytes": 355,
+      "sha256": "d58d9b647bfc422ab61b60653cb7d9f0828177c48c5859f6c5591318db14c077"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_prc_dt32/timing.csv",
+      "bytes": 663,
+      "sha256": "dddabb5a8c56522b98e5d5a965daf0928af2fd7249aa805f621ce9402dae1ecf"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_prc_dt4/nodes.csv",
+      "bytes": 298868,
+      "sha256": "18ed6113c65851bf389df0b8c6fd9086edcc2c04a679776ca8cf8680c78715a4"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_prc_dt4/pipes.csv",
+      "bytes": 362,
+      "sha256": "f702df891a7d1164dc9019bee23b165938596c9c7726fd08e40faf4afa5488a7"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_prc_dt4/timing.csv",
+      "bytes": 621,
+      "sha256": "b7786703b8efa93537861c25572ef28a8f0330c94be93ec07deb88bf301689ed"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_prc_dt5p75/nodes.csv",
+      "bytes": 299442,
+      "sha256": "01798d28e17b5ed8886a1c0545ff075b5c15e5aa114f755435a24fb85992c4b3"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_prc_dt5p75/pipes.csv",
+      "bytes": 363,
+      "sha256": "63db7993d1cdc37eeb04d9676e8c605711487625730f55123ee96ca97759479d"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_prc_dt5p75/timing.csv",
+      "bytes": 668,
+      "sha256": "6da31b01a0370373c1c7b8f0789bd373519a5fd7f1b1e23649d5ae076798a2b6"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_prc_dt5p96875/nodes.csv",
+      "bytes": 299321,
+      "sha256": "b9e8abd84263729734e6c95188cb27abf2c69e816bb5b8be2876626e969f1c85"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_prc_dt5p96875/pipes.csv",
+      "bytes": 363,
+      "sha256": "b288ee3133c335be9ce784c29fb14f2f16ea27fe59563646b4f983e1b6c3a73d"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_prc_dt5p96875/timing.csv",
+      "bytes": 673,
+      "sha256": "06df615e3f73d5ecf4981eafc315422c64b7a2750f00b0cdb50ae26c9cbf1fae"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_prc_dt6p0234375/nodes.csv",
+      "bytes": 299149,
+      "sha256": "dfcfd8726ef054f06ab38ebdaac5486b1d58d4690a4b75a1f5c3bec6cfc56338"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_prc_dt6p0234375/pipes.csv",
+      "bytes": 359,
+      "sha256": "e2b70f0491bae957df7162592e2d78d79aaeb3986cb2834e1d078e3f20b34a9c"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_prc_dt6p0234375/timing.csv",
+      "bytes": 673,
+      "sha256": "1af5670cac1e7f0bc9b4d833f86ad1c6ff35ada624a7513c38aa16c54d83cf85"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_prc_dt6p078125/nodes.csv",
+      "bytes": 299365,
+      "sha256": "8a2cb4eb9e9dbc005cfa5267ca13f4d82bb112ac614d0d2a984e4d08b80b4085"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_prc_dt6p078125/pipes.csv",
+      "bytes": 360,
+      "sha256": "98f02210c59449b1306abef4273cd1a334d4e7c272ebfd745ebcb11883492ace"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_prc_dt6p078125/timing.csv",
+      "bytes": 672,
+      "sha256": "9dcd50489a19983415712738acca6f3e052b2d3cd2fb7e981529c37bcc7f035e"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_prc_dt6p1875/nodes.csv",
+      "bytes": 298885,
+      "sha256": "9c43e51ccf9b97e6d0973f7c71d617d17bcf4f61ea3c63655c0c07f38dda5190"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_prc_dt6p1875/pipes.csv",
+      "bytes": 360,
+      "sha256": "952e3dae250fde199f9e28f7bebb1068c0baedecde3f0d9fb36cb7b19bf7e2fa"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_prc_dt6p1875/timing.csv",
+      "bytes": 671,
+      "sha256": "d4450ab2debf6bc3ab55b03c1d78be7b5c62b6d12015da7cab433688edc12bd9"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_prc_dt6p625/nodes.csv",
+      "bytes": 298903,
+      "sha256": "b9a3b37f45d4fb83d157bb08362483f28ca4eaa6661cdf568776795fa4ce4d45"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_prc_dt6p625/pipes.csv",
+      "bytes": 362,
+      "sha256": "4d5edba5947f174ca2c67fc429b3603f6704ec6551d5ea25a690014c72b75f0e"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_prc_dt6p625/timing.csv",
+      "bytes": 660,
+      "sha256": "9b58f8c3f90cb2104acbb0ed2143adad433fc084986aca9baffd2ee643d01618"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_prc_dt7p5/nodes.csv",
+      "bytes": 298912,
+      "sha256": "1e1abe1316af280d0281fcfb8e0098c2ffc3e211f79502c19f33bd63c18bbb0a"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_prc_dt7p5/pipes.csv",
+      "bytes": 360,
+      "sha256": "c953bdf8f205344b6efc3b3e3238dd87181896adc65e002241eccd51e377eef0"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_prc_dt7p5/timing.csv",
+      "bytes": 668,
+      "sha256": "718c00aca66f5a480472b235379d8a2e68972796cab4a08904a127dfbd8da96c"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_prc_dt9p25/nodes.csv",
+      "bytes": 299119,
+      "sha256": "13c9efaf283a088f8a29b9df9a9f636b8d64113aceee6aa5db36a2ae7ecc67a5"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_prc_dt9p25/pipes.csv",
+      "bytes": 360,
+      "sha256": "762472f1f2db380ea3903e73c35f8f0b36a28c72f84991eb251bbeb228605066"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_prc_dt9p25/timing.csv",
+      "bytes": 668,
+      "sha256": "d73c4a37c457e4898668b0961bf56e9f4c86e30d71dc8e69fb99b8aa85ae8230"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_prc_dt9p6875/nodes.csv",
+      "bytes": 299236,
+      "sha256": "81140b3929eaf8a612078f9f87b55b8ba3040439817bbdf31406b851a21f9905"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_prc_dt9p6875/pipes.csv",
+      "bytes": 361,
+      "sha256": "1bb7c77fe1bb3b7520f1bdd39f65238b949ce3042a219e09de71acbdd7839313"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_prc_dt9p6875/timing.csv",
+      "bytes": 657,
+      "sha256": "04113c29c5e9b93818a076e578e89891d0a946e11355c40ca77785c86a839304"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_prc_dt9p7421875/nodes.csv",
+      "bytes": 299303,
+      "sha256": "c1f93bc483da3a37cb2d30f2d23a478d91b9f5b41994ae8e80e6e5dbb18d6658"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_prc_dt9p7421875/pipes.csv",
+      "bytes": 360,
+      "sha256": "1384d4fdb4325247963f96c18e435ba7696b447055997d147b6437a78d9a3d51"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_prc_dt9p7421875/timing.csv",
+      "bytes": 668,
+      "sha256": "3484f9be6d563a3366832535022afdc064f714e37ce94f1541241cebb609f126"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_prc_dt9p796875/nodes.csv",
+      "bytes": 298918,
+      "sha256": "dcb207f983f7441606f91d8ecf5356aa3e8ee5079e191bc0accb6283f7bdb099"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_prc_dt9p796875/pipes.csv",
+      "bytes": 360,
+      "sha256": "300acdd5d57e31d519cc5b825dc13fdc1ec4569e6fc865cb6b1b840e2714d856"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_prc_dt9p796875/timing.csv",
+      "bytes": 668,
+      "sha256": "df255d430624a9e63bed3bebfa972a23a29942803b35877a42b410f7fa0d9640"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_prc_dt9p90625/nodes.csv",
+      "bytes": 299315,
+      "sha256": "46e6070d3c87111fb2fbf98c14fb6abd0541cb3e25bad78c611bfc88e61382e8"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_prc_dt9p90625/pipes.csv",
+      "bytes": 360,
+      "sha256": "df336b491ce47ab5b830dc20b316dae13231b8dce51f2c04d987fa7c21882676"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_prc_dt9p90625/timing.csv",
+      "bytes": 670,
+      "sha256": "4fb6ad1e11a56c0b4aecb3bb211fe71f64d5776ec23f7aa88dfc45acdacf914c"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_yow_dt128/nodes.csv",
+      "bytes": 298920,
+      "sha256": "29f436e9da32097beb19dccf5b254458aa9bce971fd3fb540e450cd959c3d52d"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_yow_dt128/pipes.csv",
+      "bytes": 364,
+      "sha256": "5f237efe4b6657d73ebdcc136f57a12783b45dbd7494b1709f178b0910819a48"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_yow_dt128/timing.csv",
+      "bytes": 779,
+      "sha256": "070cca7095f77d28a60f06ebf9c28f57e2f53c7dd18a64f56cd85228b3ce73ff"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_yow_dt130/nodes.csv",
+      "bytes": 298987,
+      "sha256": "2d5976bef6b5db327f277c9fda40f3e17e8e3e3a002531d0f1ad928b7bde467c"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_yow_dt130/pipes.csv",
+      "bytes": 364,
+      "sha256": "9bfe1607cc356a2e5a0d295c40aedbd4b3600dc22bbe7713a03de5dccd462a4b"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_yow_dt130/timing.csv",
+      "bytes": 790,
+      "sha256": "8ce0b8b03682db84abd6b7857a52062ef129d9ae0ba2aca5f1b9ba226602ed60"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_yow_dt161p5/nodes.csv",
+      "bytes": 299113,
+      "sha256": "79e6968eb2084f2a212f143ece4b492dbf40cc25ca09f0fcc20d123b43686ef1"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_yow_dt161p5/pipes.csv",
+      "bytes": 364,
+      "sha256": "d56e97145da7619e6cddc55a9660cc87fd820695ad9331081adad55c86975d39"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_yow_dt161p5/timing.csv",
+      "bytes": 790,
+      "sha256": "825539b16e07f712ad054bf971e2b087a1455f37a46da56822de2c2614c3b185"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_yow_dt177p25/nodes.csv",
+      "bytes": 299448,
+      "sha256": "fefabda6b8261cab30e7ae7b8ca86d043226b116302a4a3e7ae90ce42b7e523b"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_yow_dt177p25/pipes.csv",
+      "bytes": 364,
+      "sha256": "c2adb22d72b917b84226b2e9902238657fa2e456fe4b950140568453691a4db5"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_yow_dt177p25/timing.csv",
+      "bytes": 780,
+      "sha256": "fbdbf65d66b64f630093e7842cf694ac04154bdce1c46cdd18185804603cc0b6"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_yow_dt185p125/nodes.csv",
+      "bytes": 299349,
+      "sha256": "e0e654bd27c820f6c12fb1090c34b38b21e390914f9cd27a365107909eaa038c"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_yow_dt185p125/pipes.csv",
+      "bytes": 362,
+      "sha256": "fb2f6c1678d709f1ccfb9cbabebd4788b9f0acdfff44c61cc843d63583b2b667"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_yow_dt185p125/timing.csv",
+      "bytes": 793,
+      "sha256": "9d5df5a03a13f3267efa14d035f69e04951b72b07765f48f71c7e201b89f2de7"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_yow_dt189p0625/nodes.csv",
+      "bytes": 299299,
+      "sha256": "c31b5cd3867d4a80422eaebea463f5abaf0b1abc11e0b629d205dc4f5f04ac16"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_yow_dt189p0625/pipes.csv",
+      "bytes": 363,
+      "sha256": "248d6aaf80d5c4738020035639093a496b2f51aec45a2ce0c8b71bd95bd0ba37"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_yow_dt189p0625/timing.csv",
+      "bytes": 796,
+      "sha256": "9b5f3c7737e8d1f7b914f28ffcbb47245027a305694a45b2dc18bc1f567d80c3"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_yow_dt191p03125/nodes.csv",
+      "bytes": 299164,
+      "sha256": "295d3c2a5cd669e6120e2fec04ea1d5d1f90962ed8fbf590c1fc6820bfc88eb9"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_yow_dt191p03125/pipes.csv",
+      "bytes": 363,
+      "sha256": "229209112fcf409e40eb851ed29494950f7176b0fb9c8838bce9e6f7b484caf3"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_yow_dt191p03125/timing.csv",
+      "bytes": 796,
+      "sha256": "e3aefe4e03b77d39d3c5d31ff3b1728fb7bbeddbc1836bbaa012c6e3dc3300ac"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_yow_dt192p015625/nodes.csv",
+      "bytes": 299440,
+      "sha256": "1c7f5ef10b699615b0caae4c051a325535c9fd9b06e10eeea1b7143f5926eacf"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_yow_dt192p015625/pipes.csv",
+      "bytes": 363,
+      "sha256": "7036f4db93c8fd030bd8b5122596f03c17f483478d180ca11e46905c276e9d31"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_yow_dt192p015625/timing.csv",
+      "bytes": 798,
+      "sha256": "135c886c3fac96d785e72ed86dabb6cbde4f9d364e08156c03fc8f69d97c77c2"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_yow_dt193/nodes.csv",
+      "bytes": 299387,
+      "sha256": "de6a9c2222a4c3b6fbc07b4659fbfa3e01e020263932e36ebde2b9de36b82e9c"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_yow_dt193/pipes.csv",
+      "bytes": 364,
+      "sha256": "042144d7c57476a86f2bfa8ac7c236792e6d3fa786bbeea5a19ad61216b7f7b4"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_yow_dt193/timing.csv",
+      "bytes": 781,
+      "sha256": "36006ee3a598f10c5141527cd36fea0dceb8aeb4d2d9d49930590a6aadf5f419"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_yow_dt256/nodes.csv",
+      "bytes": 298812,
+      "sha256": "e8fa3f1a370b3dc9f82c69b1b8318f005e28ad2b03b2c22d5a7958e93000f9f1"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_yow_dt256/pipes.csv",
+      "bytes": 363,
+      "sha256": "0fcef16455a0532ee9fac047d5d7650727bb853c82f1a0d604f982be1c1beb0a"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_yow_dt256/timing.csv",
+      "bytes": 776,
+      "sha256": "b494241b11a9fec49a7de77a03262e349d2a0a08d070ee5f93a00baa79ffeb97"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_yow_dt32/nodes.csv",
+      "bytes": 299042,
+      "sha256": "f5b24664123f3231c428e9563f6b9a137ba5141606375949c88e619a8167f168"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_yow_dt32/pipes.csv",
+      "bytes": 362,
+      "sha256": "9371d32c8cefad62776755f0ac412ba218b97b679976ead373688ad730c28eeb"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_yow_dt32/timing.csv",
+      "bytes": 776,
+      "sha256": "3c1067ae6fc886ba32e6c2f7ada8a9f0351c728c8991323e1b4eeed9009770bf"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_yow_dt4/nodes.csv",
+      "bytes": 298929,
+      "sha256": "96c0c5ba6a5e82be699439fbf2648674b35a3357a6bec1e5853c8abdf74f83b5"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_yow_dt4/pipes.csv",
+      "bytes": 364,
+      "sha256": "4fdb9f1095a9a650c004a846172f41b0c19a2d3fb29a70eb7d2a6b576d0af0c1"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_yow_dt4/timing.csv",
+      "bytes": 740,
+      "sha256": "b4ddd31acc7f1b41eba45978696b18cdc5ac33e9c2df520fb7a30a1675123060"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_yow_dt64/nodes.csv",
+      "bytes": 298981,
+      "sha256": "9066f09d837a39d900d108c5b1d34d0a344f2010f7b73370671857a9e6f0deb3"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_yow_dt64/pipes.csv",
+      "bytes": 363,
+      "sha256": "a42c58cde376fe782f303f678ca1c30c7941dadeb593afd566654d3cd0f1d73d"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/h2_yow_dt64/timing.csv",
+      "bytes": 755,
+      "sha256": "cdd39c5b7ba35160a449a1768dec96c3d6cb71edb6855a80a6f5305ca5dab4fc"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_prc_dt10/nodes.csv",
+      "bytes": 298895,
+      "sha256": "ff9926cecf9c3fd9f29ed5639a2fad06efe26ee64d733a2ad56cb3bc6e85e773"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_prc_dt10/pipes.csv",
+      "bytes": 362,
+      "sha256": "86b8b2c7d229c8808a6aefc5aa098e167e593e4579875f8667a7bad6c07b18bf"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_prc_dt10/timing.csv",
+      "bytes": 666,
+      "sha256": "0e3911527ebbfd57133d656f07d1d80ffb548b3f5d3653190e3942de849f5403"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_prc_dt14p375/nodes.csv",
+      "bytes": 299440,
+      "sha256": "cf564650ce4fcb810584983727ed2354fda8ffbf92d169f23e1dae9165e9f768"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_prc_dt14p375/pipes.csv",
+      "bytes": 360,
+      "sha256": "80308e6a9314acf0c0998c4ae2a0e90b570a6ffd86d2a6d36de9224414fab83c"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_prc_dt14p375/timing.csv",
+      "bytes": 665,
+      "sha256": "33b3c1fa954bf5d7c8a025cd1c20f1c59e2b53d2e1439a764cfad7e4b5140c1b"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_prc_dt16p5625/nodes.csv",
+      "bytes": 298896,
+      "sha256": "ce82ff46e127c5e9fa786fc1e3f379c53b131ad798d12ee4fddb357c141c93eb"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_prc_dt16p5625/pipes.csv",
+      "bytes": 359,
+      "sha256": "ad57613b5a0f61722e8a54e0721def8db8798a3aeb8c2759ae341404ca8dbb75"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_prc_dt16p5625/timing.csv",
+      "bytes": 671,
+      "sha256": "249e559247fbd931660194dde6b69824575629acd3a1bc9dca8fc8170136a9ae"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_prc_dt17p65625/nodes.csv",
+      "bytes": 299358,
+      "sha256": "89e1907a2f3c65c047f72bd057990fdf722f35c51d8b06aa1929f94cfde98f71"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_prc_dt17p65625/pipes.csv",
+      "bytes": 360,
+      "sha256": "76fb95a2f35c11f38c938a8f403f6a34200c27cd5e868fa61c207664185adb39"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_prc_dt17p65625/timing.csv",
+      "bytes": 665,
+      "sha256": "411b7a4d2b51a782394ce8d6baf6833b6d46defce031177bd6acdf8c934b0c23"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_prc_dt18p203125/nodes.csv",
+      "bytes": 299155,
+      "sha256": "82b8f47c2988f24f47c4d3f0ed9d8fd5cf37e7f3fa93117d8242decb3090011d"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_prc_dt18p203125/pipes.csv",
+      "bytes": 359,
+      "sha256": "048a0740bcc093f4647c983aab8625cf4521c7c4b3d271c3e624c07604472d9f"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_prc_dt18p203125/timing.csv",
+      "bytes": 671,
+      "sha256": "af2eed72ba27257422059dd4af523fb413b13758d73aafbed7b038be9ff7386f"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_prc_dt18p33984375/nodes.csv",
+      "bytes": 299241,
+      "sha256": "736e186a20a55f47679f8a3725027a5197af634a6d5470b1a1b781f5175179d1"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_prc_dt18p33984375/pipes.csv",
+      "bytes": 357,
+      "sha256": "a5857613ac405a864f0d1cf184b7fc3094a1a137009d78edd5d96c0fe291156d"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_prc_dt18p33984375/timing.csv",
+      "bytes": 673,
+      "sha256": "0eaab2075f9aca420c1a1d27f3d18c080c8ed350830989f8ec8453cde1225e9f"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_prc_dt18p4765625/nodes.csv",
+      "bytes": 299366,
+      "sha256": "3729c20e10594fd366036aa86f5a91d6f9b4f8d2bae3e3675a0a269748c492a3"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_prc_dt18p4765625/pipes.csv",
+      "bytes": 359,
+      "sha256": "6adae15991771bb512abda706686500fd532f2a09ae4b421776babaffd5a24ec"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_prc_dt18p4765625/timing.csv",
+      "bytes": 672,
+      "sha256": "eefb03cd375791721cd4a83c19b60fb02695d9735b285b1159dabf09d0b8422b"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_prc_dt18p75/nodes.csv",
+      "bytes": 298957,
+      "sha256": "3dfe447f0d88bae4ba30a3efed2bdc68c9c08dac0d1042bb693db9936c2da403"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_prc_dt18p75/pipes.csv",
+      "bytes": 359,
+      "sha256": "3ff1a32aa8de19f49b1bdeb0616333f4949fa7113fa386f6ef906d55e6880195"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_prc_dt18p75/timing.csv",
+      "bytes": 643,
+      "sha256": "fba592ebac6cf3e50f414e7bd5459802b85e3a1de1f0016d491291798850365f"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_prc_dt20/nodes.csv",
+      "bytes": 298932,
+      "sha256": "efed575ab9d4b53547a0a7cfe0ebb995481cd99d50d4a591a0d2ef9a368ba4f3"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_prc_dt20/pipes.csv",
+      "bytes": 356,
+      "sha256": "10cf2b5cfa42f70ca3f05b72abb29dd092f19288cbb1530d0986ebc91ad35142"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_prc_dt20/timing.csv",
+      "bytes": 673,
+      "sha256": "57276df308f948378a31c235d02e276a8c24f41b92df1e833e7bee38e86e5c49"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_prc_dt27p5/nodes.csv",
+      "bytes": 299050,
+      "sha256": "d9e50efc09d9b80002f5dab4a9508d3d8af563dec8bbf45827455abe5ed98847"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_prc_dt27p5/pipes.csv",
+      "bytes": 354,
+      "sha256": "4579943e6e4b2e02306ad4fd3abead9dbfc3a88cc0458444e3faf3f61824a866"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_prc_dt27p5/timing.csv",
+      "bytes": 640,
+      "sha256": "5a4ed43c73bf62bdea27c9b6dd9a2c9ef519491336f7aec867cb71c80606f167"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_prc_dt29p375/nodes.csv",
+      "bytes": 299507,
+      "sha256": "72066fb4e413d76429d4392df538fc9651c8f4d77a00988cd69765bd57a422aa"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_prc_dt29p375/pipes.csv",
+      "bytes": 358,
+      "sha256": "285e57d539ce5bc2786e99ce32144f2fbc673fafaddb4bd039334d50ee554c87"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_prc_dt29p375/timing.csv",
+      "bytes": 660,
+      "sha256": "e60fc15e3ee0a22284cb49ec724515739cf1c593282199d0d205c94a9dfc6338"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_prc_dt30p3125/nodes.csv",
+      "bytes": 299286,
+      "sha256": "793baea7a5526cbcd55197fb8d17cb571d104dd2be5e4fc4eee631db12487749"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_prc_dt30p3125/pipes.csv",
+      "bytes": 356,
+      "sha256": "8521b552364ec1a10c00e2d03d4df0777bed562722b43c714777b1bf95ef7c17"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_prc_dt30p3125/timing.csv",
+      "bytes": 660,
+      "sha256": "62e39d7df03969db42f62e4fa64383b23f803aa1433e03f3f43674f65c84c18e"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_prc_dt30p78125/nodes.csv",
+      "bytes": 299277,
+      "sha256": "a1e2314804dce4393e92d3161d81f75e1d7aa09468dd5b432ccef086d31bed0b"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_prc_dt30p78125/pipes.csv",
+      "bytes": 356,
+      "sha256": "90768a2685ddcbf453d0929145fe354cb5d26f246aee288727ce57d035076816"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_prc_dt30p78125/timing.csv",
+      "bytes": 650,
+      "sha256": "42e71e7fcaa0b0546aea8d7aebb274ee6f1863f642a644953cb625b7d91e45f1"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_prc_dt31p015625/nodes.csv",
+      "bytes": 299321,
+      "sha256": "4d5a4f7a7d562b1cafdc4c24e37a6ae940987784fb02a1672a0e1702b57d27f3"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_prc_dt31p015625/pipes.csv",
+      "bytes": 354,
+      "sha256": "3063f2ff1752bae3a910b634acdf838fc6cf942bcc0d32d8f6d99cddc7dcc26a"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_prc_dt31p015625/timing.csv",
+      "bytes": 658,
+      "sha256": "4227be9646612cae2e1673f50e9cd7b959acf941319876d5013003021cceffaf"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_prc_dt31p25/nodes.csv",
+      "bytes": 299295,
+      "sha256": "9b52746a8f2bab3e100bd44e0401324c3770168cdc1c404a4d5a1289c629ff2f"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_prc_dt31p25/pipes.csv",
+      "bytes": 355,
+      "sha256": "22d419229ec22cfd679c54215a0ed2916a78879faf2369dcfed12f4c9eaf24ac"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_prc_dt31p25/timing.csv",
+      "bytes": 649,
+      "sha256": "f2c09be6e8fb035ca50d2d7be3485a6490c23f09fa73b12cb1015a19f0e294eb"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_prc_dt35/nodes.csv",
+      "bytes": 298947,
+      "sha256": "4fa39f6cb6aa3b0f1fd12b06ff76bd8c8440576c767d23d1b049c9691ef9da63"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_prc_dt35/pipes.csv",
+      "bytes": 355,
+      "sha256": "cd91ab239289dea3f0d9f4b8de0ddd030e4c90170e47e8f8463f870a7a4273b6"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_prc_dt35/timing.csv",
+      "bytes": 667,
+      "sha256": "41fb7d1c6791fd1372cb3245c17d3c3d14131e6700d622871217b64998f2eff5"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_prc_dt45/nodes.csv",
+      "bytes": 298957,
+      "sha256": "71c5e8eddc29ae4dbd79dad79117ce5cf838f76554a0a04e549467c11f1fc401"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_prc_dt45/pipes.csv",
+      "bytes": 352,
+      "sha256": "598952672f065ec87e231f491d7e45352ecd0b1947e95faa9202e54293becb57"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_prc_dt45/timing.csv",
+      "bytes": 666,
+      "sha256": "fc016ea125bf86b5f54c2cf26f344d8133ebb067343a26dbe7bfe7d8542393be"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_prc_dt50/nodes.csv",
+      "bytes": 298989,
+      "sha256": "b4ed2921ea1f4d138048ea2c0f562d4f1ce8da03b51ac8e907528862d9bc2223"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_prc_dt50/pipes.csv",
+      "bytes": 355,
+      "sha256": "402f6914a2ea78a46f3962d7210b7e2af81bc52468a99ed6251bc98c0fa94914"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_prc_dt50/timing.csv",
+      "bytes": 665,
+      "sha256": "17350b2307552a0a2743fe79bdecb8779873771604426af86dff49be2d2db466"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_prc_dt80/nodes.csv",
+      "bytes": 299080,
+      "sha256": "d34a18c044be8a83185bd467e68b28a7432efe3f458df075234bd51bc27dea9e"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_prc_dt80/pipes.csv",
+      "bytes": 353,
+      "sha256": "d5d6d98675d33beb8f698346ed3ca97c627cc719d4665345e58ee0b2f3b391b8"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_prc_dt80/timing.csv",
+      "bytes": 644,
+      "sha256": "1834bf281d19b34170af2882898acda833b4768ec70126bbc67b385ee1d1ceb5"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_yow_dt125/nodes.csv",
+      "bytes": 299358,
+      "sha256": "a2c66102b5e6c4917b13115256162199bfed8f5d62f51a66fd6c1b4f54cac611"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_yow_dt125/pipes.csv",
+      "bytes": 359,
+      "sha256": "43d0779327a74194701a62cea4d02d43ea46bf1ab3893f85ba73e177106cfc98"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_yow_dt125/timing.csv",
+      "bytes": 789,
+      "sha256": "88e3097806d3e5e8e5aa9d512dd35453e27043141ce90895cc654876fbe94fb2"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_yow_dt142p5/nodes.csv",
+      "bytes": 298986,
+      "sha256": "a14d8242e4266887960e75b5fc13f95ba06cf42e83d6f4ba600e9903091c114e"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_yow_dt142p5/pipes.csv",
+      "bytes": 359,
+      "sha256": "1f0713ed5b8b4721c8a3aa795f74382db1afbcee8efbe22896ba9581ed225958"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_yow_dt142p5/timing.csv",
+      "bytes": 780,
+      "sha256": "51aab746823c9265513bab6e9d5ba54859f5123b86f24f429f7459bdf1e22baf"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_yow_dt151p25/nodes.csv",
+      "bytes": 299205,
+      "sha256": "25b7dbb9ee0c7e7a33684c57255c38e39320a83783ce3a11c30e01fc3933234f"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_yow_dt151p25/pipes.csv",
+      "bytes": 360,
+      "sha256": "f673762812cd9f9a3bebdf324fbf29291f48a30a12d7ab753653fc4e63115b5a"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_yow_dt151p25/timing.csv",
+      "bytes": 792,
+      "sha256": "b8286e712f821f2ee8f906ba218233752c5b5e5e9a040e08255b7e5076cc4fcf"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_yow_dt153p4375/nodes.csv",
+      "bytes": 299189,
+      "sha256": "4056c5195a107f6b86464355357e2dea177d56008231dd8ce1e3b9e8c7085e44"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_yow_dt153p4375/pipes.csv",
+      "bytes": 361,
+      "sha256": "2b4d0233449687deb8bc94d5d0803381d003236c0e96ed27c3ec2814b9891724"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_yow_dt153p4375/timing.csv",
+      "bytes": 771,
+      "sha256": "d1bb659c6a896a89d0075fc099febc25f43ba76240bf1ec60c5e9646c52e3bd0"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_yow_dt154p53125/nodes.csv",
+      "bytes": 299303,
+      "sha256": "384b7e6d558ccb0e5cec19160617a379273e3df8abd53cfdfe50a5cde3d26820"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_yow_dt154p53125/pipes.csv",
+      "bytes": 360,
+      "sha256": "faadc51032daa8d0137b69b504de02574e0f8847d3e9284d9e0f12b60743f5ed"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_yow_dt154p53125/timing.csv",
+      "bytes": 784,
+      "sha256": "1950a97cd86b898ed9bb73880778f1680d3bb468680291871b6038ec9a7c08f2"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_yow_dt155p625/nodes.csv",
+      "bytes": 299442,
+      "sha256": "006fd8e70d7080232ccc881da251d77a00cc3a8439a73f303816e01a026e7d2b"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_yow_dt155p625/pipes.csv",
+      "bytes": 360,
+      "sha256": "0d468cab49754a7e2ec93b5162d264bc7f5a27ead3b409e083fc1a8e778b79e0"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_yow_dt155p625/timing.csv",
+      "bytes": 781,
+      "sha256": "8d73dc676ab6853d1150b2d0c566491c87cca2102df977c6a39a628064f88818"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_yow_dt160/nodes.csv",
+      "bytes": 299007,
+      "sha256": "7964d0f0064a00f2e629514b1c878e0d013ec054c5cba699fad2e24afc80316f"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_yow_dt160/pipes.csv",
+      "bytes": 361,
+      "sha256": "61e631cb8050a3c993fa00cb32642902a3c637207bc8091ea07bc8fe1af2150f"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_yow_dt160/timing.csv",
+      "bytes": 789,
+      "sha256": "817b3e0225ab9ce005389b55c4dbba1e1dcc22cc15c3568a952cdeba18220e10"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_yow_dt20/nodes.csv",
+      "bytes": 298987,
+      "sha256": "f81302205c4225bcc4c5bef6c5c8d975fd6bcd5032859e955b91a333e2098415"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_yow_dt20/pipes.csv",
+      "bytes": 359,
+      "sha256": "b9b10edb6375702664ad5502666ed60a60bf02aaa95193e718e77142c64f0b1c"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_yow_dt20/timing.csv",
+      "bytes": 792,
+      "sha256": "0cd0a48a74b8787344cc3b89f47344429b411a26876ac91283fe1e5a2cb15b1e"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_yow_dt80/nodes.csv",
+      "bytes": 299108,
+      "sha256": "8526e8530f09bb3c1f12d18e54245615eaede59b74cccae6a620725948d85a69"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_yow_dt80/pipes.csv",
+      "bytes": 361,
+      "sha256": "8be4e4ab33986644a13df04d1d1b6c6b3db9e12faf477f30a41052cb49247cec"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_yow_dt80/timing.csv",
+      "bytes": 775,
+      "sha256": "6ca573c3673184f5c5ef1301bc3c43cc3cc05992d879040b7f7f24bcbfaad0b0"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_yow_dt90/nodes.csv",
+      "bytes": 298943,
+      "sha256": "d4db11e0d8473b6362244060e3abc2252e8ee50e93d7ab3b4ad0897e24543694"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_yow_dt90/pipes.csv",
+      "bytes": 361,
+      "sha256": "34a24cdb34b80f7e76daf9a0750c5ee8b01472266d4700341b74b1257c469ebe"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen/ng_yow_dt90/timing.csv",
+      "bytes": 778,
+      "sha256": "b61c83f619c2c0fd14b50d6b346b7c5e588ec194fbdb526389b049ef0b3a38cb"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen_complete.json",
+      "bytes": 211,
+      "sha256": "d66a0b321a9d1f2e94180aeb010332e9a0b02a79903404f3eec3ec98ca37722c"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen_summary.csv",
+      "bytes": 32273,
+      "sha256": "6b9a035777e3685a4fcb1b8d98a731e93359915a52fdfdb5ec95ba5870194e72"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/screen_summary.json",
+      "bytes": 113780,
+      "sha256": "0bce98df0bc1354782d00c57cd798be030facd0796d43647c25f2b89f59cb171"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/selected_comparison.csv",
+      "bytes": 1138,
+      "sha256": "e79254bb3f3d6a2739114864ae8e0cb20b1669683797cea13aeaac8b8ca88a3f"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/timing_complete.json",
+      "bytes": 321,
+      "sha256": "5c66c350e486d29ecba3ee6ae3bd3946440b2a2c57c7ff31a622b3dd8288266c"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/timing_plan.json",
+      "bytes": 5573,
+      "sha256": "558fa8ff60501231c0d282b7fd0834c75b459e1fddbd7b5223fa473f0d472dde"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/timing_raw.csv",
+      "bytes": 48165,
+      "sha256": "0fce2f603bbb8ee56f327e085b8156d22ef2ccb76b85478d82dc1c01cebc64e6"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/timing_summary.json",
+      "bytes": 12809,
+      "sha256": "635fd6e4564e87b2c429da700f8a3dc061cb9c883a87b5fac776a21ffec918db"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/timing_warmups.json",
+      "bytes": 6558,
+      "sha256": "9b4f0760377b979b87704dc9bc06b73f5257cb44807eecc88338023f1e66d31e"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/tolerance_audit.json",
+      "bytes": 2028,
+      "sha256": "e00de44ec37fddef57f0fded04e7f380993369cd58978b6473cc45b98b62e5a2"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/verification_h2_final/verification.csv",
+      "bytes": 3195,
+      "sha256": "f513ef43c27037c899a4c9a59b20e4cd092ebb2be40b8693fac532f381e80a78"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/verification_ng_final/verification.csv",
+      "bytes": 3194,
+      "sha256": "c37db281e7c46d3ff2ac94ff4860ad9928de12f4d1c92fe2e59f9cdac21e0487"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/yow_prc_selected.pdf",
+      "bytes": 19358,
+      "sha256": "4c4f0d036e64cdaf8b9794047ca54684d024f1d087db703d2c5188496b24d64f"
+    },
+    {
+      "path": "evidence/yow_comparison_recorded/yow_prc_selected.png",
+      "bytes": 105806,
+      "sha256": "563ea75cfc943d742e1d8488d380ac78c5176fc6e380af48ab371e22bad4df78"
+    },
+    {
+      "path": "experiments/yow_comparison_20261208/README-implementation.txt",
+      "bytes": 2482,
+      "sha256": "19eac84fe9c8879c95ad205b476dcada78b09bc629bcb5f16834fe74cd2179c3"
+    },
+    {
+      "path": "experiments/yow_comparison_20261208/build.sh",
+      "bytes": 937,
+      "sha256": "2e037420cf7e70c9a033834d5379e7a082d46f8b419f6892264195d82eb3c886"
+    },
+    {
+      "path": "experiments/yow_comparison_20261208/campaign.py",
+      "bytes": 24094,
+      "sha256": "7de89551a5f734a062eb1a66f06f8c64c78cbe5b63a0e0e47002b828fc6cdb41"
+    },
+    {
+      "path": "experiments/yow_comparison_20261208/runner.cpp",
+      "bytes": 9869,
+      "sha256": "683dc6c3ce694793937957b5c7e6046a835d624e8f64d38383ecf4a9fb42ac67"
+    },
+    {
+      "path": "experiments/yow_comparison_20261208/verify_recorded.py",
+      "bytes": 2476,
+      "sha256": "4e0b45108f2377cdf33131240d664041744d3016a627c5e9a07ce333294d086d"
+    },
+    {
+      "path": "experiments/yow_comparison_20261208/yow.hpp",
+      "bytes": 10939,
+      "sha256": "bf2bad0a1982f89c44c40ffef3b072c9087429cfad0c69a6b83c6e0a197b8344"
+    }
+  ]
+}

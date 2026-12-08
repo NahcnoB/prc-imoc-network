@@ -1,0 +1,11 @@
+{
+  "base": "published v1.0.0, DOI 10.5281/zenodo.24941359",
+  "overlays": [
+    "refined_implicit",
+    "yow"
+  ],
+  "preserved_payload": "all numerical files from both overlays, byte-identical",
+  "technical_doc": "Author mathematical derivations and public numerical details; field observations/geometry/trajectories and digitized published curves omitted. Aggregate author-computed Catalan summaries retained; rerun needs external source article.",
+  "original_source_manifests": "provenance/v1.0.0, provenance/refined_implicit, provenance/yow",
+  "new_version_doi": "10.5281/zenodo.24965993"
+}

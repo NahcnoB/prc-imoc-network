@@ -1,0 +1,171 @@
+{
+  "created_utc": "2026-12-08T03:25:36.457959+00:00",
+  "status": "predeclared before new screening",
+  "study_type": "Post-hoc sensitivity to candidate spacing prompted by an independent review; original campaign preserved.",
+  "brackets": [
+    {
+      "fluid": "ng",
+      "criterion": "global",
+      "method": "prc",
+      "lower": 30.0,
+      "upper": 60.0
+    },
+    {
+      "fluid": "ng",
+      "criterion": "pipewise",
+      "method": "prc",
+      "lower": 18.0,
+      "upper": 20.0
+    },
+    {
+      "fluid": "h2",
+      "criterion": "global",
+      "method": "prc",
+      "lower": 9.75,
+      "upper": 10.0
+    },
+    {
+      "fluid": "h2",
+      "criterion": "pipewise",
+      "method": "prc",
+      "lower": 6.0,
+      "upper": 6.25
+    },
+    {
+      "fluid": "ng",
+      "criterion": "global",
+      "method": "box",
+      "lower": 80.0,
+      "upper": 160.0
+    },
+    {
+      "fluid": "ng",
+      "criterion": "pipewise",
+      "method": "box",
+      "lower": 20.0,
+      "upper": 40.0
+    },
+    {
+      "fluid": "h2",
+      "criterion": "global",
+      "method": "box",
+      "lower": 32.0,
+      "upper": 64.0
+    },
+    {
+      "fluid": "h2",
+      "criterion": "pipewise",
+      "method": "box",
+      "lower": 16.0,
+      "upper": 32.0
+    }
+  ],
+  "policy": {
+    "selection": "largest verified passing time step, never smallest screening runtime",
+    "bisection": "arithmetic midpoint of one verified pass and one verified fail",
+    "relative_width": "(dt_fail-dt_pass)/dt_pass <= 0.01 for every search",
+    "max_bisections": 12,
+    "expansion_if_needed": "double upper at most four times; halve lower at most four times",
+    "monotonicity": "Check all evaluated points for failure below a passing step. Any such event is reported; bisection then describes its local bracket, not a global admissibility theorem.",
+    "guard": "If a search has no valid bracket or does not meet the width target, do not silently label it converged."
+  },
+  "physics": "same 5km reaches, 8nodes 5pipes 3 prescribed-ratio compressors",
+  "duration_s": 86400,
+  "pressure": {
+    "mask": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "sampling_s": 60,
+    "norm": "RMS reference excursion from t=0 pooled over nodes/time",
+    "rms_gate_pct": 0.5,
+    "max_gate_pct": 2.0,
+    "sensitivity": "Also require reference discrepancy plus output-linear/quadratic indicator added to errors to pass; indicators are not rigorous bounds"
+  },
+  "mass": {
+    "primary": "common trapezoidal inventory-boundary-flux consistency max(abs(sum pipe residuals))/total initial inventory <=0.1%",
+    "sensitivity": "each pipe residual / its initial inventory <=0.1%",
+    "BE_check": "BEbox exactly balances right-end-time boundary flux; its common trapezoidal residual includes temporal quadrature error, not nonconservation"
+  },
+  "nonlinear": {
+    "box": "analytic sparse Newton; common kg/s tolerance 1e-9+1e-10*old/current prescribed flow scale; continuity and pressure constraints <=1e-5 Pa",
+    "PRC_MOC": "unchanged frozen original tolerances and diagnostics"
+  },
+  "reference_sensitivity": {
+    "ng": {
+      "original_path": "historical-work/public_convergence_20261012/ng/results/ng_dt0p0390625/nodes.csv",
+      "sha256": "8d7e6d093048e1f567f29ff3d656062717fc30a3af2e44774c7e1513a5f4cc84",
+      "rms_sensitivity_pa": 103.38142080973391,
+      "maximum_sensitivity_pa_rounded_up": 319
+    },
+    "h2": {
+      "original_path": "historical-work/public_convergence_20261012/h2/results/h2_dt0p03125/nodes.csv",
+      "sha256": "72b37d051bfa97439565caed1185e6843a01f4fa334d137cae2b315b201bcc83",
+      "rms_sensitivity_pa": 210.65802217430317,
+      "maximum_sensitivity_pa_rounded_up": 784
+    }
+  },
+  "source_sha256": {
+    "experiments/implicit_comparison/box.hpp": "216df9d4b5bcdb2913c971e317b447b857d4aa102d649f06b431d8bc9490e5e6",
+    "experiments/implicit_comparison/runner.cpp": "ca52cc9790e3b16a9b38be3d42b1d88fd35488f20071f355c7946a2729c59450",
+    "experiments/implicit_comparison/build.sh": "e3e073da7534ae3e3387ff46a09246da6f3e47ee95b463a8bd258d29f7a6766f",
+    "experiments/public_gas_mass_audit/source/src/gas.cpp": "6932d7e4adbabf573f96bf98fa47288dd33c6c7d70379cf4dfa19ba359eb1bea",
+    "experiments/public_gas_mass_audit/source/src/gas_io.cpp": "f6dd345b35f929f2d447749627e3705cc5d37bd6a5f5076c366afd97cf16ccc8",
+    "experiments/public_gas_mass_audit/source/include/v50/gas.hpp": "60a60fe4a78b3f28f06e078eadf239cb56dd48d5c7e04ddf5c2621d930dd1c4b"
+  },
+  "input_sha256": {
+    "h2/boundaries.csv": "67a8ffe3ff20555f1a715b9a3d4f4e6485ac04a2c191180c6db9c45d0da8332f",
+    "h2/compressor_ratios.csv": "1cf548490f1195e67f9f9c8a1909605350a9eee3f76b523b49d2bc1972afa320",
+    "h2/compressors.csv": "6079540ec41c754d852b7e548aece34eadb1b1d81e7d1d6ff37087690aea8805",
+    "h2/fluid.cfg": "8ee091eae23e840dc4d0e6c5dbfb931e1a808a03974e30c484e1f96f0378941c",
+    "h2/initial_profiles.csv": "3cadff8d3b9c8d813c97d6e9cb68926056da805f5127fbd53beed3ecc93290ce",
+    "h2/nodes.csv": "5859464db3e7650f265a83b0c38842d9e1ce14ee0495fb4593a3d7be9b9d3535",
+    "h2/pipes.csv": "7e1789159731c90e51801a05416a78c51868a53c1ee5a85a0c3e11451b9a2667",
+    "h2/shared_initial_conditions.json": "aa435afd5fd9a8c8c73ca14134dbda1d37d3b464639206c48b298721b0743079",
+    "ng/boundaries.csv": "3d8b2a5a65320d6f37dd39715d5e7b78abf0c74dc838cf13e70ce1342a8d825c",
+    "ng/compressor_ratios.csv": "1cf548490f1195e67f9f9c8a1909605350a9eee3f76b523b49d2bc1972afa320",
+    "ng/compressors.csv": "66fa29810009f28ff4e489cd705fa416ae9cf2f556153f644e97cc8776f8f2a6",
+    "ng/conversion_manifest.json": "a58946e83297c066d0c60f00dfefe0ac5c01bc082546616d3f4eb65cf04930f5",
+    "ng/fluid.cfg": "9d32c4a2f9827ad00e13fd49e7f573e3d6cc8fca3367a3bf1ed63ffb0a1e5583",
+    "ng/initial_profiles.csv": "3cadff8d3b9c8d813c97d6e9cb68926056da805f5127fbd53beed3ecc93290ce",
+    "ng/nodes.csv": "5859464db3e7650f265a83b0c38842d9e1ce14ee0495fb4593a3d7be9b9d3535",
+    "ng/pipes.csv": "9a90205631700069e32a922d995a734bf633b9b06677559d4d78ef15b7b65f28",
+    "ng/shared_initial_conditions.json": "60a2a75cde9aa9206a64d657855233b2b07b01b4ba4bd42facb01229c8ee3393",
+    "ng/source_original/bc.json": "810ac1a9f3c687891ff6a4aa560178d70deb00f3c203e2d42da11eb27c12ba19",
+    "ng/source_original/ic.json": "8b8dfd642128a1155449aa2dbaf8bac01c6e36dabcb7226d0ff715c513f374a1",
+    "ng/source_original/network.json": "cab5b6ab32f410309e2e1faf0cc0810aae0a36f530f533174db22702799db669",
+    "ng/source_original/params.json": "b645b3086197f54ef1f2722d510dfec6d57fef1bb79632c332ae24e49a252694"
+  },
+  "reference_sha256": {
+    "ng": "8d7e6d093048e1f567f29ff3d656062717fc30a3af2e44774c7e1513a5f4cc84",
+    "h2": "72b37d051bfa97439565caed1185e6843a01f4fa334d137cae2b315b201bcc83"
+  },
+  "copied_driver_sha256": {
+    "runner.cpp": "ca52cc9790e3b16a9b38be3d42b1d88fd35488f20071f355c7946a2729c59450",
+    "box.hpp": "216df9d4b5bcdb2913c971e317b447b857d4aa102d649f06b431d8bc9490e5e6",
+    "build.sh": "e3e073da7534ae3e3387ff46a09246da6f3e47ee95b463a8bd258d29f7a6766f"
+  },
+  "binary_sha256": "b9f27f26a3acb0a07a8bc2d3869bf7d1b41f246fd51d18106138f5adb690139e",
+  "binary_policy": "Exact original compiled binary reused; copied driver and solver source are unchanged.",
+  "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)\nTarget: arm64-apple-darwin25.6.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin\n",
+  "flags": "-O3 -DNDEBUG -std=c++17 -DEIGEN_DONT_PARALLELIZE",
+  "thread_environment": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1"
+  },
+  "timing": {
+    "blocks": 20,
+    "warmups": 1,
+    "seed": 2026120801,
+    "configurations": "All distinct refined selections and all eight original PRC/FDM selections, timed together.",
+    "scope": "initialization separately; time integration including all assembly,factorization,linear solves,nonlinear iterations,each-step checks and common per-pipe observer/native node sampling; exclude input parsing,60s alignment,file output",
+    "statistics": "Median and linearly interpolated IQR of within-block FDM/PRC time ratios; all blocks retained.",
+    "outputs": "Use local scratch; copy output and metadata to evidence only after timed campaign ends.",
+    "selection_freeze": "Write timing_plan.json after screening, before any warm-up/timing; quiet numerical-work window required."
+  }
+}

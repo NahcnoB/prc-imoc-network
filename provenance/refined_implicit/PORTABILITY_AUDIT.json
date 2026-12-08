@@ -1,0 +1,24 @@
+{
+  "status": "pass",
+  "platform": "darwin",
+  "level": "Clean temporary overlay build, four short hydraulic runs, verification oracle, curated integral reproduction, diagnostic output invariance, recorded-data analysis. Full historical campaign was not rerun for this portability audit.",
+  "checks": [
+    "Python syntax",
+    "clean overlay C++17 build",
+    "fresh prepare and frozen hydraulic/input/reference hash checks",
+    "four hydraulic smoke runs: NG/H2 x PRC/Implicit FDM, 120 s each",
+    "Implicit FDM independent algebraic/Fourier verification",
+    "all curated reference integrals exactly match historical terminal/initial/quadrature values",
+    "diagnostic driver build and byte-identical pressure/pipe smoke output",
+    "recorded-data report/figure regeneration",
+    "NumPy 1.x trapezoid fallback",
+    "no personal absolute path strings in distributed text"
+  ],
+  "check_count": 10,
+  "hydraulic_driver_identical": true,
+  "box_scheme_identical": true,
+  "binary_sha256": "b9f27f26a3acb0a07a8bc2d3869bf7d1b41f246fd51d18106138f5adb690139e",
+  "historical_binary_sha256": "b9f27f26a3acb0a07a8bc2d3869bf7d1b41f246fd51d18106138f5adb690139e",
+  "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)\nTarget: arm64-apple-darwin25.6.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin\n",
+  "not_tested": "Linux execution; portable Eigen lookup is implemented but not claimed tested on Linux."
+}
