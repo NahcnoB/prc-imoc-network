@@ -1,0 +1,93 @@
+{
+  "original_sha256": {
+    "network plan": "a99e399487e2c78d4d5e6eb4c35bd2c161f3d0a305f340c4a0a6a83842674da5",
+    "runner executable": "3f3b699cd728cfaa0f21bd14a6b339aad7b1a054a146fec609b50e6aefb5ba35",
+    "build script": "48974e06c70a4f58527d90156950838ca1821d8266dc8c38cfed625cd280cda8",
+    "original campaign driver": "c47e95cc8c0d3a53e926df642e1b4d9158505ea4b8940ef6a2225fa6a917864f",
+    "input and reference plan": "3e45abcaba9c8040057fd173dd533399fb95355a77b5941244ed8066ef4b265a",
+    "screening records": "51b98963c0559202fbc9f7691ea746b952e0c81cc539d49158ec8431966da56f",
+    "timing_records.json": "dbc3b96d1da7eca5b244a86f8c80587c4883be31e2aee9ff837bcea318e4fe1a"
+  },
+  "unchanged_files_sha256": {
+    "network/yow.hpp": "f487f230aa851a3fb760e982616e0b236fb0e12ad108eb9938c31718aa4cb908",
+    "network/runner.cpp": "3d354da7d8bb7319b9d3ab41e4283ec37146ac005c6b4d3b8a78aabb8b3afc8d",
+    "network/box.hpp": "85682da1a88d42ff9adcc3cbbebc4dce6a0b49a5bf52fef454418f67fc4edb2f",
+    "network/source/include/v50/gas_io.hpp": "c0ed15cd8944640b86874324200815deaef51757812f2fa0456911b74e89998d",
+    "network/source/include/v50/gas.hpp": "60a60fe4a78b3f28f06e078eadf239cb56dd48d5c7e04ddf5c2621d930dd1c4b",
+    "network/source/src/gas_main.cpp": "84323f6f6f64833c609557776e08450999b0a27358778f2b552e4a4c31ee6a1c",
+    "network/source/src/gas.cpp": "233ec66f6bd9d5919deaf2647c8f7855b097dbf152a5eef2ee658a8c0ceda6d6",
+    "network/source/src/gas_io.cpp": "f6dd345b35f929f2d447749627e3705cc5d37bd6a5f5076c366afd97cf16ccc8",
+    "reference/ng/nodes.csv": "8d7e6d093048e1f567f29ff3d656062717fc30a3af2e44774c7e1513a5f4cc84",
+    "inputs/ng/k2/compressors.csv": "66fa29810009f28ff4e489cd705fa416ae9cf2f556153f644e97cc8776f8f2a6",
+    "inputs/ng/k2/compressor_ratios.csv": "1cf548490f1195e67f9f9c8a1909605350a9eee3f76b523b49d2bc1972afa320",
+    "inputs/ng/k2/nodes.csv": "5859464db3e7650f265a83b0c38842d9e1ce14ee0495fb4593a3d7be9b9d3535",
+    "inputs/ng/k2/resampling.json": "1021349d20f7b16e6d746659000f57407de520f8991b298d78cbd4a24f78bda4",
+    "inputs/ng/k2/boundaries.csv": "3d8b2a5a65320d6f37dd39715d5e7b78abf0c74dc838cf13e70ce1342a8d825c",
+    "inputs/ng/k2/fluid.cfg": "9d32c4a2f9827ad00e13fd49e7f573e3d6cc8fca3367a3bf1ed63ffb0a1e5583",
+    "inputs/ng/k2/pipes.csv": "9a90205631700069e32a922d995a734bf633b9b06677559d4d78ef15b7b65f28",
+    "inputs/ng/k2/initial_profiles.csv": "5355ba575b7dab370132255521d8f9db83f33038ff85b0a5b48254b7ca62c4bf",
+    "inputs/ng/k2/shared_initial_conditions.json": "60a2a75cde9aa9206a64d657855233b2b07b01b4ba4bd42facb01229c8ee3393",
+    "inputs/ng/k8/compressors.csv": "66fa29810009f28ff4e489cd705fa416ae9cf2f556153f644e97cc8776f8f2a6",
+    "inputs/ng/k8/compressor_ratios.csv": "1cf548490f1195e67f9f9c8a1909605350a9eee3f76b523b49d2bc1972afa320",
+    "inputs/ng/k8/nodes.csv": "5859464db3e7650f265a83b0c38842d9e1ce14ee0495fb4593a3d7be9b9d3535",
+    "inputs/ng/k8/resampling.json": "a338851fecb45b4e007de8a2daf4314523bc3b69aff075a6d377c5545cb633d2",
+    "inputs/ng/k8/boundaries.csv": "3d8b2a5a65320d6f37dd39715d5e7b78abf0c74dc838cf13e70ce1342a8d825c",
+    "inputs/ng/k8/fluid.cfg": "9d32c4a2f9827ad00e13fd49e7f573e3d6cc8fca3367a3bf1ed63ffb0a1e5583",
+    "inputs/ng/k8/pipes.csv": "9c1b7d1da42c37097c0fe270c25034d0212ddc731a667583a60353ee52e0331d",
+    "inputs/ng/k8/initial_profiles.csv": "b4464ad3b1654c3862f00202872147ce387f2a359de6cb92436eaf8e92a8d5dc",
+    "inputs/ng/k8/shared_initial_conditions.json": "60a2a75cde9aa9206a64d657855233b2b07b01b4ba4bd42facb01229c8ee3393",
+    "reference/h2/nodes.csv": "72b37d051bfa97439565caed1185e6843a01f4fa334d137cae2b315b201bcc83",
+    "inputs/h2/k2/compressors.csv": "6079540ec41c754d852b7e548aece34eadb1b1d81e7d1d6ff37087690aea8805",
+    "inputs/h2/k2/compressor_ratios.csv": "1cf548490f1195e67f9f9c8a1909605350a9eee3f76b523b49d2bc1972afa320",
+    "inputs/h2/k2/nodes.csv": "5859464db3e7650f265a83b0c38842d9e1ce14ee0495fb4593a3d7be9b9d3535",
+    "inputs/h2/k2/resampling.json": "8daf3558154b18bf333132ec302b5aeeff20b41242b0ecc74eda8af2fc08bc37",
+    "inputs/h2/k2/boundaries.csv": "67a8ffe3ff20555f1a715b9a3d4f4e6485ac04a2c191180c6db9c45d0da8332f",
+    "inputs/h2/k2/fluid.cfg": "8ee091eae23e840dc4d0e6c5dbfb931e1a808a03974e30c484e1f96f0378941c",
+    "inputs/h2/k2/pipes.csv": "7e1789159731c90e51801a05416a78c51868a53c1ee5a85a0c3e11451b9a2667",
+    "inputs/h2/k2/initial_profiles.csv": "5355ba575b7dab370132255521d8f9db83f33038ff85b0a5b48254b7ca62c4bf",
+    "inputs/h2/k2/shared_initial_conditions.json": "aa435afd5fd9a8c8c73ca14134dbda1d37d3b464639206c48b298721b0743079",
+    "inputs/h2/k8/compressors.csv": "6079540ec41c754d852b7e548aece34eadb1b1d81e7d1d6ff37087690aea8805",
+    "inputs/h2/k8/compressor_ratios.csv": "1cf548490f1195e67f9f9c8a1909605350a9eee3f76b523b49d2bc1972afa320",
+    "inputs/h2/k8/nodes.csv": "5859464db3e7650f265a83b0c38842d9e1ce14ee0495fb4593a3d7be9b9d3535",
+    "inputs/h2/k8/resampling.json": "82d99ac375ee3cab77fbb6183a12f63f0c4f1c724648e5c8eefdf2864a7ede96",
+    "inputs/h2/k8/boundaries.csv": "67a8ffe3ff20555f1a715b9a3d4f4e6485ac04a2c191180c6db9c45d0da8332f",
+    "inputs/h2/k8/fluid.cfg": "8ee091eae23e840dc4d0e6c5dbfb931e1a808a03974e30c484e1f96f0378941c",
+    "inputs/h2/k8/pipes.csv": "31cdf60adf99f9d907f92e5598049f548f0461aa3b3f427e08a9ad9f7535c373",
+    "inputs/h2/k8/initial_profiles.csv": "b4464ad3b1654c3862f00202872147ce387f2a359de6cb92436eaf8e92a8d5dc",
+    "inputs/h2/k8/shared_initial_conditions.json": "aa435afd5fd9a8c8c73ca14134dbda1d37d3b464639206c48b298721b0743079"
+  },
+  "protocol": {
+    "methods": {
+      "prc": "original PRC",
+      "yow": "conventional iMOC, Koo2022 Eq12",
+      "box": "Implicit FDM, backward-Euler box"
+    },
+    "fixed_mesh": "Primary dx5000m, (4,14,2,12,16) reaches; additional dx1250m at CFL1,4. No cross-grid cost selection.",
+    "pressure_criteria_percent": [
+      [
+        0.25,
+        1.0
+      ],
+      [
+        0.5,
+        2.0
+      ],
+      [
+        1.0,
+        4.0
+      ]
+    ],
+    "pressure_denominator": "RMS pressure excursion of the reference at nodes2,3,4,5, 0..24h each60s",
+    "pressure_only": true,
+    "pressure_acceptance": "Primary uses raw error plus archived reference sensitivity plus linear/quadratic alignment indicator; raw-only winners also retained separately.",
+    "actual_match": "max(norms)/min(norms)-1<=0.05 for BOTH RMS and maximum",
+    "inventory_gate": false,
+    "inventory": "Retained as diagnostics, not a pressure acceptance condition.",
+    "sampling": "Same stored fine reference, linear alignment; quadratic alignment and stored reference uncertainty also reported.",
+    "time_steps": "dt=CFL*dx/c; identical last partial step to24h; both nominal dt and native times verified",
+    "timing": "One warmup+20 randomized serial blocks for every successful configuration, same integration+nodal recording+pipewise observer; parsing/setup/output excluded; method stage clocks disabled.",
+    "optimization": "Shared source/work caches, accepted residual reuse, PRC one-factor three-RHS and pattern-checked sparse/dense junction solves. Comparators analytic global Newton with constant-pattern SparseLU; no claim of optimal solvers.",
+    "finite_search": true,
+    "seed": 2026120920
+  }
+}

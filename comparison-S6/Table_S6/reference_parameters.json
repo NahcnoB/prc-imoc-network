@@ -1,0 +1,18 @@
+{
+  "speeds_m_s": {
+    "ng": 371.6704307178358,
+    "h2": 1091.190501297383
+  },
+  "reference_sensitivity": {
+    "ng": {
+      "sha256": "8d7e6d093048e1f567f29ff3d656062717fc30a3af2e44774c7e1513a5f4cc84",
+      "rms_sensitivity_pa": 103.38142080973391,
+      "maximum_sensitivity_pa_rounded_up": 319
+    },
+    "h2": {
+      "sha256": "72b37d051bfa97439565caed1185e6843a01f4fa334d137cae2b315b201bcc83",
+      "rms_sensitivity_pa": 210.65802217430317,
+      "maximum_sensitivity_pa_rounded_up": 784
+    }
+  }
+}

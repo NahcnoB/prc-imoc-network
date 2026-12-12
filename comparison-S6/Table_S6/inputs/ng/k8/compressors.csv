@@ -1,0 +1,4 @@
+compressor_id,start_node,end_node,initial_mass_flow_kg_s,allow_reverse_flow
+1,1,6,300.0,false
+2,2,7,233.76156165557106,false
+3,4,8,150.0,false
