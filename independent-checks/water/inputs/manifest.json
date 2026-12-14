@@ -1,0 +1,18 @@
+{
+  "commit": "0b5c562518372f45aa3248c58544da0cd23d3368",
+  "kind": "upstream numerical data, not measurements",
+  "files": [
+    {
+      "path": "TNET3.inp",
+      "source_url": "https://github.com/gandresr/ptsnet/blob/0b5c562518372f45aa3248c58544da0cd23d3368/publication/networks/TNET3.inp",
+      "sha256": "235a6a943d6dacf9d60c8215bbace1eac9e40fee50ead27fd2075a72c968f9c0",
+      "bytes": 41776
+    },
+    {
+      "path": "UPSTREAM_LICENSE.txt",
+      "source_url": "https://github.com/gandresr/ptsnet/blob/0b5c562518372f45aa3248c58544da0cd23d3368/LICENSE.txt",
+      "sha256": "f0510d3b9d1223c45e8fdd2b49270ec8734fff491c7f7d1b948ee70162e1ceff",
+      "bytes": 1210
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+CFL 1, comp vs prc, max probe head difference [m] 7.560174708487466e-12
+CFL 1, comp vs prc, max final all-point H,Q differences [m,m^3/s] 7.945635616124491e-08 1.0797729377287624e-10
+CFL 1, comp vs moc, max probe head difference [m] 3.24803295370657e-10
+CFL 1, comp vs moc, max final all-point H,Q differences [m,m^3/s] 7.95170080891694e-08 1.0785844439809011e-10
+Nominal max CFL 2 prc number of characteristics 5014 max residual [m^3/s] 3.7591999825503652e-16
+Nominal max CFL 2 comp number of characteristics 5014 max residual [m^3/s] 1.978428030969951e-16
+Nominal max CFL 16 prc number of characteristics 5014 max residual [m^3/s] 1.8435570453036176e-15
+Nominal max CFL 16 comp number of characteristics 5014 max residual [m^3/s] 7.704639922656708e-17
